@@ -1,0 +1,25 @@
+name: Test Android notification
+on:
+  push:
+    paths:
+      - ".github/workflows/notification-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  send-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send test notification to ntfy
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "NTFY_TOPIC secret is missing"
+            exit 1
+          fi
+          curl --fail --silent --show-error \
+            -H "Title: Market Impact Monitor test" \
+            -H "Priority: default" \
+            -d "Success: GitHub Actions can send notifications to your Android ntfy subscription. This is a delivery test, not a market alert." \
+            "https://ntfy.sh/$NTFY_TOPIC"
