@@ -110,15 +110,26 @@ def match_investments(text):
     for investment in CONFIG["investments"]:
         if any(has_term(text, keyword.lower()) for keyword in investment["keywords"]):
             matched.append(investment["symbol"])
-    broad = [
+    semiconductor_terms = [
         "semiconductor export control", "chip export restriction", "chip supply chain",
         "taiwan strait", "taiwan earthquake", "semiconductor equipment export",
         "advanced semiconductor export", "chipmaking equipment"
     ]
-    if any(term in text for term in broad):
+    if any(term in text for term in semiconductor_terms):
         for symbol in ("ASML", "TSMC", "AMAT"):
             if symbol not in matched:
                 matched.append(symbol)
+    # VWCE is a broad global-equity ETF: macro and index-level events can affect it,
+    # but this is not a constituent-level holdings feed.
+    global_market_terms = [
+        "global equities", "global stock markets", "world stock market", "ftse russell",
+        "ftse all-world", "vanguard etf", "global recession", "global inflation",
+        "federal reserve rate", "fed rate decision", "ecb rate decision",
+        "european central bank", "us treasury yields", "global trade tariffs",
+        "global equity index", "equity market selloff", "market-wide risk-off"
+    ]
+    if any(term in text for term in global_market_terms) and "VWCE" not in matched:
+        matched.append("VWCE")
     return matched
 
 def domain_of(url):
@@ -382,11 +393,17 @@ def main():
         event["detected_at"] = iso(NOW)
         new_events.append(event)
     new_events.sort(key=lambda item: (item["impact_score"], item["published_at"]), reverse=True)
+    significant_sent = 0
+    significant_limit = int(SETTINGS.get("alerts", {}).get("max_significant_notifications_per_run", 5))
     for event in new_events:
         if event["severity"] == "CRITICAL" and SETTINGS.get("alerts", {}).get("critical", True):
             notify(event)
         elif event["severity"] == "SIGNIFICANT" and SETTINGS.get("alerts", {}).get("significant", True):
-            notify(event)
+            if significant_sent < significant_limit:
+                notify(event)
+                significant_sent += 1
+            else:
+                print("Significant alert rate limit reached; remaining items stay in dashboard history.")
     all_events = sorted(old_events + new_events, key=lambda item: item.get("published_at", ""), reverse=True)
     all_events = all_events[:SETTINGS.get("max_events", CONFIG.get("max_events", 500))]
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
