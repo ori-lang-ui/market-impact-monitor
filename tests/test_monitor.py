@@ -63,6 +63,24 @@ class MonitorRulesTests(unittest.TestCase):
         self.assertIn("factories", summary)
         self.assertIn("automated headline-based explanation", summary)
 
+
+    def test_notification_explains_direct_and_indirect_holding_exposure(self):
+        direct = {
+            "title": "ASML announces a new EUV system",
+            "summary": "ASML Holding reports a technology milestone.",
+            "symbols": ["ASML", "AMAT"],
+            "source_type": "News discovery feed"
+        }
+        exposures = monitor.exposure_assessment(direct)
+        by_symbol = {item["symbol"]: item for item in exposures}
+        self.assertEqual(by_symbol["ASML"]["impact_type"], "DIRECT")
+        self.assertEqual(by_symbol["AMAT"]["impact_type"], "INDIRECT")
+        self.assertIn("not confirmed", by_symbol["AMAT"]["reason"])
+
+    def test_sec_filing_is_direct_exposure(self):
+        event = {"title": "Company SEC filing", "symbols": ["TSMC"], "source_type": "SEC filing"}
+        self.assertEqual(monitor.exposure_assessment(event)[0]["impact_type"], "DIRECT")
+
     def test_primary_source_is_identified(self):
         quality, note, bonus = monitor.source_quality("sec.gov")
         self.assertEqual(quality, "Primary")
