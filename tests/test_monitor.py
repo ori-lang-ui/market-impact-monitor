@@ -34,7 +34,7 @@ class MonitorRulesTests(unittest.TestCase):
         }
         result = monitor.assess_event(event)
         self.assertEqual(result["severity"], "SIGNIFICANT")
-        self.assertEqual(result["direction"], "negative")
+        self.assertEqual(result["direction"], "uncertain")  # event category alone does not establish company-specific direction
         self.assertIn("geopolitical_or_export_control", [x["category"] for x in result["matched_signals"]])
 
     def test_low_information_headline_is_not_overstated(self):
