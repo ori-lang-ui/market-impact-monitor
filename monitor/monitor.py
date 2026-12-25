@@ -101,10 +101,10 @@ def parse_date(entry):
 
 def normalized_title(title):
     title = clean(title).lower()
-    title = re.sub(r"\\s[-|–—:·]\\s(?:reuters|bloomberg|cnbc|financial times|simply wall st|marketwatch|yahoo finance|the register|techcrunch).*$", "", title)
-    title = re.sub(r"\\b(updated|live updates?)\\b", " ", title)
+    title = re.sub(r"\s[-|–—:·]\s(?:reuters|bloomberg|cnbc|financial times|simply wall st|marketwatch|yahoo finance|the register|techcrunch).*$", "", title)
+    title = re.sub(r"\b(updated|live updates?)\b", " ", title)
     title = re.sub(r"[^a-z0-9]+", " ", title)
-    return re.sub(r"\\s+", " ", title).strip()
+    return re.sub(r"\s+", " ", title).strip()
 
 def canonical_url(url):
     if not url or not str(url).strip():
