@@ -402,13 +402,50 @@ def assess_event(event):
         }
     }
 
+def plain_language_summary(event):
+    """Create a short, cautious explanation suitable for a phone notification."""
+    names = {"VWCE": "your global-market ETF", "ASML": "ASML", "TSMC": "TSMC", "AMAT": "Applied Materials"}
+    exposure = ", ".join(names.get(s, s) for s in event.get("symbols", [])) or "the monitored investments"
+    categories = {item.get("category") for item in event.get("matched_signals", [])}
+    explanations = {
+        "geopolitical_or_export_control": "This concerns government policy, trade restrictions or geopolitical tensions that could affect customers or semiconductor supply chains. The actual effect depends on which products and companies are covered.",
+        "operational_disruption": "This reports a possible interruption to making or delivering products. If confirmed and prolonged, it could delay sales, reduce output or increase costs.",
+        "earnings_or_guidance": "This concerns business results or management's outlook. It may show whether sales, profits or expectations are improving or weakening; the full report is needed to judge the change.",
+        "capital_and_capacity": "This concerns investment in factories, equipment or production capacity. It may support future growth, but requires substantial spending and does not guarantee enough future demand.",
+        "orders_and_demand": "This concerns customer demand or orders. Stronger orders can support future revenue, while weaker orders or cancellations can signal that customers are spending less.",
+        "regulatory_or_legal": "This concerns a legal or regulatory matter. The financial effect depends on the decision, possible penalties or restrictions, and whether it changes what the company can do.",
+        "technology_or_product": "This concerns a technology or product development. It could strengthen the company's position, but commercial success depends on performance, production costs and customer adoption.",
+        "corporate_transaction": "This concerns a partnership, acquisition or other major deal. It could create opportunities, but also brings execution, integration and financing risks.",
+        "fund_or_index": "This concerns the ETF, its provider or the index it follows. It could affect costs, what the fund owns or how closely it tracks its benchmark."
+    }
+    matched = [explanations[key] for key in explanations if key in categories]
+    if event.get("source_type") == "SEC filing" and not matched:
+        meaning = "A company has submitted a document to the US securities regulator. A filing is an official disclosure, but the filing notice alone does not tell us whether the news is good or bad."
+    elif matched:
+        meaning = " ".join(matched[:2])
+    else:
+        meaning = "This headline has been linked to a monitored investment, but the available information is not detailed enough to explain its likely business effect confidently."
+    direction_text = {
+        "positive": "The wording contains a potentially favourable signal, but this does not prove the investment will benefit.",
+        "negative": "The wording contains a potentially unfavourable signal, but the actual financial damage is not established.",
+        "mixed": "The wording contains both favourable and unfavourable signals, so the overall effect is unclear.",
+        "uncertain": "The direction is unclear from the available headline and summary."
+    }.get(event.get("direction", "uncertain"), "The direction is unclear.")
+    return (
+        f"IN SIMPLE TERMS — {exposure}: {meaning}\\n"
+        f"WHY IT MATTERS — {direction_text}\\n"
+        "IMPORTANT — This is an automated headline-based explanation, not a verified full-article analysis. Open the source before acting."
+    )
+
 def notify(event):
     title = f"{event['severity']}: {event['title']}"
     body = (
-        f"{', '.join(event['symbols'])} | Screening score {event['impact_score']}/100 | "
-        f"{event['direction'].upper()} | Confidence {event['confidence']}/100\n"
-        f"Source quality: {event['source_quality']}\n"
-        f"{event.get('summary', '')[:420]}\n{event['url']}"
+        f"{plain_language_summary(event)}\\n\\n"
+        f"DETAILS — {', '.join(event['symbols'])} | Screening score {event['impact_score']}/100 | "
+        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\\n"
+        f"Source quality: {event['source_quality']}\\n"
+        f"Headline: {event.get('title', '')}\\n"
+        f"Original source: {event['url']}"
     )
     topic = os.getenv("NTFY_TOPIC")
     token = os.getenv("NTFY_TOKEN")
