@@ -432,19 +432,19 @@ def plain_language_summary(event):
         "uncertain": "The direction is unclear from the available headline and summary."
     }.get(event.get("direction", "uncertain"), "The direction is unclear.")
     return (
-        f"IN SIMPLE TERMS — {exposure}: {meaning}\\n"
-        f"WHY IT MATTERS — {direction_text}\\n"
+        f"IN SIMPLE TERMS — {exposure}: {meaning}\n"
+        f"WHY IT MATTERS — {direction_text}\n"
         "IMPORTANT — This is an automated headline-based explanation, not a verified full-article analysis. Open the source before acting."
     )
 
 def notify(event):
     title = f"{event['severity']}: {event['title']}"
     body = (
-        f"{plain_language_summary(event)}\\n\\n"
+        f"{plain_language_summary(event)}\n\n"
         f"DETAILS — {', '.join(event['symbols'])} | Screening score {event['impact_score']}/100 | "
-        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\\n"
-        f"Source quality: {event['source_quality']}\\n"
-        f"Headline: {event.get('title', '')}\\n"
+        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\n"
+        f"Source quality: {event['source_quality']}\n"
+        f"Headline: {event.get('title', '')}\n"
         f"Original source: {event['url']}"
     )
     topic = os.getenv("NTFY_TOPIC")
