@@ -50,6 +50,19 @@ class MonitorRulesTests(unittest.TestCase):
         ]
         self.assertEqual(len(monitor.deduplicate_events(items)), 2)
 
+    def test_plain_language_alert_explains_event_and_limits(self):
+        event = {
+            "symbols": ["TSMC"],
+            "matched_signals": [{"category": "capital_and_capacity"}],
+            "direction": "uncertain",
+            "source_type": "News discovery feed"
+        }
+        summary = monitor.plain_language_summary(event)
+        self.assertIn("IN SIMPLE TERMS", summary)
+        self.assertIn("TSMC", summary)
+        self.assertIn("factories", summary)
+        self.assertIn("automated headline-based explanation", summary)
+
     def test_primary_source_is_identified(self):
         quality, note, bonus = monitor.source_quality("sec.gov")
         self.assertEqual(quality, "Primary")
