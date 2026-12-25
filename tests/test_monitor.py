@@ -27,6 +27,29 @@ class MonitorRulesTests(unittest.TestCase):
         self.assertEqual(len(result), 1)
         self.assertEqual(result[0]["source_quality"], "Established media")
 
+
+    def test_tracking_parameters_do_not_change_canonical_url(self):
+        a = "https://example.com/story?id=12&utm_source=feed#section"
+        b = "https://example.com/story?id=12"
+        self.assertEqual(monitor.canonical_url(a), monitor.canonical_url(b))
+
+    def test_near_identical_headlines_are_deduplicated(self):
+        items = [
+            {"title": "TSMC announces major expansion of advanced chip capacity", "symbols": ["TSMC"], "source_quality": "Aggregator", "summary": ""},
+            {"title": "TSMC announces major expansion in advanced chip capacity", "symbols": ["TSMC"], "source_quality": "Established media", "summary": "Details from a stronger source."}
+        ]
+        result = monitor.deduplicate_events(items)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["source_quality"], "Established media")
+        self.assertTrue(result[0]["summary"])
+
+    def test_unrelated_headlines_are_not_merged(self):
+        items = [
+            {"title": "ASML raises annual guidance after strong orders", "symbols": ["ASML"], "source_quality": "Established media"},
+            {"title": "ASML faces new export restrictions in China", "symbols": ["ASML"], "source_quality": "Established media"}
+        ]
+        self.assertEqual(len(monitor.deduplicate_events(items)), 2)
+
     def test_primary_source_is_identified(self):
         quality, note, bonus = monitor.source_quality("sec.gov")
         self.assertEqual(quality, "Primary")
