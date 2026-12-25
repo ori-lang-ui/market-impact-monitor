@@ -402,6 +402,28 @@ def assess_event(event):
         }
     }
 
+def exposure_assessment(event):
+    """Explain which monitored holdings are directly named or only thematically exposed."""
+    text = (event.get("title", "") + " " + event.get("summary", "")).lower()
+    result = []
+    for symbol in event.get("symbols", []):
+        investment = next((item for item in CONFIG["investments"] if item["symbol"] == symbol), None)
+        direct = bool(investment and any(has_term(text, keyword.lower()) for keyword in investment["keywords"]))
+        if event.get("source_type") == "SEC filing" and symbol in event.get("symbols", []):
+            direct = True
+        if direct:
+            reason = "The headline or summary explicitly identifies this company or fund."
+            impact_type = "DIRECT"
+        elif symbol == "VWCE":
+            reason = "The story matched a broad-market or index theme relevant to the global ETF; exposure through individual fund holdings has not been verified."
+            impact_type = "INDIRECT"
+        else:
+            reason = "The story matched a related semiconductor, supply-chain, regulatory or geopolitical theme; this company-specific exposure is not confirmed."
+            impact_type = "INDIRECT"
+        result.append({"symbol": symbol, "impact_type": impact_type, "reason": reason})
+    return result
+
+
 def plain_language_summary(event):
     """Create a short, cautious explanation suitable for a phone notification."""
     names = {"VWCE": "your global-market ETF", "ASML": "ASML", "TSMC": "TSMC", "AMAT": "Applied Materials"}
@@ -439,12 +461,17 @@ def plain_language_summary(event):
 
 def notify(event):
     title = f"{event['severity']}: {event['title']}"
+    exposure_lines = "\\n".join(
+        f"- {item['symbol']} — {item['impact_type']}: {item['reason']}"
+        for item in exposure_assessment(event)
+    ) or "- No specific holding identified."
     body = (
-        f"{plain_language_summary(event)}\n\n"
+        f"AFFECTED INVESTMENTS\\n{exposure_lines}\\n\\n"
+        f"{plain_language_summary(event)}\\n\\n"
         f"DETAILS — {', '.join(event['symbols'])} | Screening score {event['impact_score']}/100 | "
-        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\n"
-        f"Source quality: {event['source_quality']}\n"
-        f"Headline: {event.get('title', '')}\n"
+        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\\n"
+        f"Source quality: {event['source_quality']}\\n"
+        f"Headline: {event.get('title', '')}\\n"
         f"Original source: {event['url']}"
     )
     topic = os.getenv("NTFY_TOPIC")
