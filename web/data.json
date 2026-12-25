@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:41:36.826173+00:00",
+  "updated_at": "2026-12-25T16:42:41.745796+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 10
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 7
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 13
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -89,10 +89,10 @@
     ],
     "errors": [],
     "new_events_this_run": 40,
-    "candidates_this_run": 143,
+    "candidates_this_run": 145,
     "deduplicated_candidates": 88,
-    "unique_candidates_this_run": 55,
-    "historical_records_before_pruning": 302,
+    "unique_candidates_this_run": 57,
+    "historical_records_before_pruning": 303,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -4406,6 +4406,59 @@
           "No AI provider configured; this is preliminary triage only."
         ]
       }
+    },
+    {
+      "id": "9cf1d575a15acb8483773035",
+      "title": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas - Construction Review",
+      "summary": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLVBJa3NzSW1hSk5WLXNOTDJaTjNJVVFobkRDdFlSYVJUOWlBcHljblV4Vnh4dlBUTGw2VmtaZWR4Ym93MkRoWV9lTzVKUUVnZzhPblhDWUlXaVBENnMyZ3Y5eHpGR0xLQ0JtanNkRDNtWXpSSmFwUmdja3ZuSFBzU29zUWZjWlp4NlBPcW1TRDd1b3dXZEFiSzB0U0xod1o4M25tRzNaVWdXZ0NxR3pHcnh4cVJRVzVOQjBGbEFyYnBWQQ?oc=5",
+      "published_at": "2026-12-23T04:06:22+00:00",
+      "publisher": "constructionreviewonline.com",
+      "publisher_name": "Construction Review",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 36,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "corporate_transaction",
+          "matched_terms": [
+            "acquires"
+          ],
+          "weight": 28
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas Construction Review",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 36,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: corporate_transaction",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-25T16:42:41.745796+00:00"
     },
     {
       "id": "c06b5db80d1e95eaddcd",
