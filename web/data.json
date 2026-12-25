@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:44:01.922055+00:00",
+  "updated_at": "2026-12-25T08:51:54.294547+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 8
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 8
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -88,10 +88,10 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 43,
-    "candidates_this_run": 142,
-    "deduplicated_candidates": 87,
-    "unique_candidates_this_run": 55,
+    "new_events_this_run": 42,
+    "candidates_this_run": 144,
+    "deduplicated_candidates": 88,
+    "unique_candidates_this_run": 56,
     "historical_records_before_pruning": 301,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
@@ -10611,6 +10611,59 @@
         ]
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00"
+    },
+    {
+      "id": "1f7524371bb6810941239737",
+      "title": "Vanguard FTSE All-World High Div Yld ETF (VHYD.L) stock price, news, quote and history - Yahoo Finance UK",
+      "summary": "Vanguard FTSE All-World High Div Yld ETF (VHYD.L) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DQ25SS2hfNkduNE8wRkJWZ0plNlVnbXo2TGQxWlp4cmtPU3FsZm1BS0FZdUR3QzhDaHZGcDV0MERPS255aGl2YVBBaDdwRFNRMEtheg?oc=5",
+      "published_at": "2026-12-18T16:35:07+00:00",
+      "publisher": "uk.finance.yahoo.com",
+      "publisher_name": "Yahoo Finance UK",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Vanguard FTSE All-World High Div Yld ETF (VHYD.L) stock price, news, quote and history Yahoo Finance UK",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-25T08:51:54.294547+00:00"
     },
     {
       "id": "44a6e4f600bccd5e6dd87950",
