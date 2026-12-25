@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:23:14.447062+00:00",
+  "updated_at": "2026-12-25T07:44:01.922055+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 7
       },
       {
         "name": "ASML official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 15
+        "items_matched": 14
       },
       {
         "name": "US BIS official policy search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 42,
+    "new_events_this_run": 43,
     "candidates_this_run": 142,
     "deduplicated_candidates": 87,
     "unique_candidates_this_run": 55,
-    "historical_records_before_pruning": 300,
+    "historical_records_before_pruning": 301,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -7034,6 +7034,59 @@
           "No AI provider configured; this is preliminary triage only."
         ]
       }
+    },
+    {
+      "id": "85cbf5021592e7b14b66d41c",
+      "title": "ASML Shares Fall 3%: U.S. Congress Approves Tighter Export Controls on AI Chips - Oninvest",
+      "summary": "ASML Shares Fall 3%: U.S. Congress Approves Tighter Export Controls on AI Chips Oninvest",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWFZcVg2NUJTbGpQVXotaHFPcEhZcGFtVXVzOXZOUlVqQWxMRHNrZzZqUzFHWDY0QW91QzBSSm5FWmpYcm8tLTA3TmdfUTFZMUtuV1gwNU5CbEhVUmlGNUl5eDlVeVlraWhOSk1XcVpQaC1HVWRsMXlTWU9xQnFvR3ZYMHp2blBkTkxxUXZ5a3ZFSmNwcDZjNURiUm9vYUNQdy1YZUhKTXM3M2pn?oc=5",
+      "published_at": "2026-12-22T09:51:37+00:00",
+      "publisher": "en.oninvest.com",
+      "publisher_name": "Oninvest",
+      "source_type": "News discovery feed",
+      "source_feed": "ASML company and market news",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ASML Shares Fall 3%: U.S. Congress Approves Tighter Export Controls on AI Chips Oninvest",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-25T07:44:01.922055+00:00"
     },
     {
       "id": "71370df903183e4d1633",
