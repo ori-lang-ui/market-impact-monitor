@@ -1,22 +1,184 @@
 {
-  "lookback_hours": 72,
-  "max_events": 300,
+  "lookback_hours": 168,
+  "max_events": 500,
   "investments": [
-    {"symbol":"VWCE","name":"Vanguard FTSE All-World UCITS ETF","isin":"IE00BK5BQT80","keywords":["VWCE","Vanguard FTSE All-World","FTSE All-World UCITS ETF"],"themes":["global equities","index composition","fund costs","tracking error","fund flows","Vanguard"]},
-    {"symbol":"ASML","name":"ASML Holding","keywords":["ASML","EUV lithography","high-NA EUV"],"themes":["lithography","semiconductor equipment","export controls","China restrictions","chip manufacturing capacity","orders","backlog"]},
-    {"symbol":"TSMC","name":"Taiwan Semiconductor Manufacturing Company","keywords":["TSMC","Taiwan Semiconductor Manufacturing","Taiwan Semiconductor"],"themes":["foundry","advanced nodes","2nm","3nm","CoWoS","packaging","Taiwan geopolitics","capacity","capital expenditure"]},
-    {"symbol":"AMAT","name":"Applied Materials","keywords":["Applied Materials","AMAT"],"themes":["semiconductor equipment","deposition","etch","materials engineering","export controls","China restrictions","orders","backlog"]}
+    {
+      "symbol": "VWCE",
+      "name": "Vanguard FTSE All-World UCITS ETF",
+      "isin": "IE00BK5BQT80",
+      "keywords": [
+        "VWCE",
+        "Vanguard FTSE All-World",
+        "FTSE All-World UCITS ETF",
+        "Vanguard FTSE All World"
+      ],
+      "themes": [
+        "fund provider announcements",
+        "index methodology",
+        "FTSE Russell rebalancing",
+        "fund costs",
+        "tracking difference",
+        "global equity market",
+        "largest index constituents",
+        "ETF flows"
+      ]
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "keywords": [
+        "ASML",
+        "EUV lithography",
+        "high-NA EUV",
+        "ASML Holding"
+      ],
+      "themes": [
+        "lithography",
+        "semiconductor equipment",
+        "export controls",
+        "China restrictions",
+        "chip manufacturing capacity",
+        "orders",
+        "backlog",
+        "High-NA EUV"
+      ]
+    },
+    {
+      "symbol": "TSMC",
+      "name": "Taiwan Semiconductor Manufacturing Company",
+      "keywords": [
+        "TSMC",
+        "Taiwan Semiconductor Manufacturing",
+        "Taiwan Semiconductor"
+      ],
+      "themes": [
+        "foundry",
+        "advanced nodes",
+        "2nm",
+        "3nm",
+        "CoWoS",
+        "advanced packaging",
+        "Taiwan geopolitics",
+        "capacity",
+        "capital expenditure"
+      ]
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "keywords": [
+        "Applied Materials",
+        "AMAT"
+      ],
+      "themes": [
+        "semiconductor equipment",
+        "deposition",
+        "etch",
+        "materials engineering",
+        "export controls",
+        "China restrictions",
+        "orders",
+        "backlog"
+      ]
+    }
   ],
   "rss_feeds": [
-    {"name":"ASML Newsroom search","url":"https://news.google.com/rss/search?q=ASML+when:7d&hl=en-US&gl=US&ceid=US:en"},
-    {"name":"TSMC News search","url":"https://news.google.com/rss/search?q=TSMC+OR+%22Taiwan+Semiconductor%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
-    {"name":"Applied Materials News search","url":"https://news.google.com/rss/search?q=%22Applied+Materials%22+semiconductor+when:7d&hl=en-US&gl=US&ceid=US:en"},
-    {"name":"VWCE and Vanguard News search","url":"https://news.google.com/rss/search?q=VWCE+OR+%22Vanguard+FTSE+All-World%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
-    {"name":"Semiconductor industry search","url":"https://news.google.com/rss/search?q=semiconductor+export+controls+OR+EUV+OR+chip+equipment+when:7d&hl=en-US&gl=US&ceid=US:en"}
+    {
+      "name": "ASML company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=ASML+OR+%22EUV+lithography%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "ASML official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Aasml.com%2Fen%2Fnews+OR+site%3Aasml.com%2Fen%2Finvestors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "TSMC company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=TSMC+OR+%22Taiwan+Semiconductor+Manufacturing%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "TSMC official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Atsmc.com+news+OR+investor+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Applied Materials company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=%22Applied+Materials%22+semiconductor+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Applied Materials official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Aappliedmaterials.com+news+OR+investors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "VWCE and Vanguard fund news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=VWCE+OR+%22Vanguard+FTSE+All-World%22+OR+%22FTSE+All-World+UCITS%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Vanguard and FTSE Russell official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Avanguard.co.uk+FTSE+All-World+OR+site%3Aftserussell.com+All-World+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Semiconductor export controls and regulation",
+      "type": "Policy and regulatory discovery",
+      "url": "https://news.google.com/rss/search?q=semiconductor+export+controls+OR+chip+equipment+export+restriction+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "US BIS official policy search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Abis.gov+semiconductor+OR+advanced+computing+export+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "European Commission technology and trade policy",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Aec.europa.eu+semiconductor+OR+chips+OR+export+controls+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Taiwan official semiconductor and industrial policy",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Agov.tw+semiconductor+OR+TSMC+OR+chip+industry+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Reuters semiconductor sector coverage",
+      "type": "Established-media discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com+semiconductor+OR+ASML+OR+TSMC+OR+%22Applied+Materials%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Financial Times semiconductor sector coverage",
+      "type": "Established-media discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Aft.com+semiconductor+OR+ASML+OR+TSMC+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Semiconductor industry capacity and demand",
+      "type": "Industry discovery feed",
+      "url": "https://news.google.com/rss/search?q=semiconductor+fab+capacity+OR+wafer+equipment+orders+OR+chip+demand+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Taiwan Strait and semiconductor supply chain risk",
+      "type": "Geopolitical discovery feed",
+      "url": "https://news.google.com/rss/search?q=Taiwan+Strait+OR+Taiwan+earthquake+semiconductor+supply+chain+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    }
   ],
   "sec_companies": [
-    {"name":"ASML Holding N.V.","cik":"0000937966","symbol":"ASML"},
-    {"name":"Taiwan Semiconductor Manufacturing Co. Ltd.","cik":"0001046179","symbol":"TSMC"},
-    {"name":"Applied Materials, Inc.","cik":"0000006951","symbol":"AMAT"}
+    {
+      "name": "ASML Holding N.V.",
+      "cik": "0000937966",
+      "symbol": "ASML"
+    },
+    {
+      "name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
+      "cik": "0001046179",
+      "symbol": "TSMC"
+    },
+    {
+      "name": "Applied Materials, Inc.",
+      "cik": "0000006951",
+      "symbol": "AMAT"
+    }
   ]
 }
