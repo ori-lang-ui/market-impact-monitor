@@ -1,184 +1,417 @@
-import os, json, re, hashlib, time
+import os
+import re
+import json
+import hashlib
+import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import quote_plus
-import requests, feedparser
+from urllib.parse import urlparse
+
+import requests
+import feedparser
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parents[1]
-CONFIG = json.loads((Path(__file__).with_name('config.json')).read_text())
-SETTINGS = json.loads((Path(__file__).with_name('settings.json')).read_text())
-DATA_PATH = ROOT / 'web' / 'data.json'
-USER_AGENT = os.getenv('SEC_USER_AGENT', 'MarketImpactMonitor contact admin@example.com')
-TIMEOUT = 20
+CONFIG = json.loads((Path(__file__).with_name("config.json")).read_text())
+SETTINGS = json.loads((Path(__file__).with_name("settings.json")).read_text())
+DATA_PATH = ROOT / "web" / "data.json"
+USER_AGENT = os.getenv("SEC_USER_AGENT", "MarketImpactMonitor contact admin@example.com")
+TIMEOUT = 25
+NOW = datetime.now(timezone.utc)
 
-POSITIVE = {'beats','record','growth','expansion','approval','wins','award','investment','capacity increase','strong demand','upgrade','partnership'}
-NEGATIVE = {'misses','cut','cuts','decline','weak demand','delay','ban','restriction','sanction','investigation','recall','downgrade','warning','loss','disruption','earthquake','export control'}
-HIGH_SIGNAL = {'earnings','guidance','forecast','capital expenditure','capex','export control','sanction','regulation','license','license revocation','geopolitical','earthquake','fire','shutdown','capacity','fab','factory','acquisition','merger','lawsuit','investigation','重大'}
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": "MarketImpactMonitor/2.0 (+research dashboard)"})
+retry = Retry(total=3, backoff_factor=1, status_forcelist=[429, 500, 502, 503, 504], allowed_methods=["GET"])
+SESSION.mount("https://", HTTPAdapter(max_retries=retry))
 
+# These are transparent screening rules, not a statistical price-impact model.
+SIGNALS = {
+    "geopolitical_or_export_control": {
+        "weight": 42,
+        "terms": ["export control", "export restriction", "export ban", "entity list", "sanctions", "sanctioned", "license revoked", "licence revoked", "taiwan strait", "military exercise", "trade restriction", "chip controls"]
+    },
+    "operational_disruption": {
+        "weight": 42,
+        "terms": ["earthquake", "fire at", "factory fire", "fab shutdown", "production halted", "production halt", "power outage", "water shortage", "production disruption", "supply disruption", "force majeure", "evacuation"]
+    },
+    "earnings_or_guidance": {
+        "weight": 34,
+        "terms": ["earnings", "quarterly results", "annual results", "revenue guidance", "raises guidance", "cuts guidance", "lowers guidance", "profit warning", "outlook", "forecast"]
+    },
+    "capital_and_capacity": {
+        "weight": 25,
+        "terms": ["capital expenditure", "capex", "new fab", "new factory", "capacity expansion", "capacity increase", "construction starts", "mass production", "production ramp"]
+    },
+    "orders_and_demand": {
+        "weight": 24,
+        "terms": ["order intake", "orders", "backlog", "cancels order", "order cancellation", "weak demand", "strong demand", "book-to-bill"]
+    },
+    "regulatory_or_legal": {
+        "weight": 30,
+        "terms": ["antitrust", "competition authority", "regulator", "investigation", "lawsuit", "litigation", "recall", "fine", "penalty", "regulatory approval", "license approval"]
+    },
+    "technology_or_product": {
+        "weight": 20,
+        "terms": ["high-na euv", "high na euv", "2nm", "1.4nm", "advanced packaging", "cowos", "new process node", "breakthrough", "technology milestone"]
+    },
+    "corporate_transaction": {
+        "weight": 28,
+        "terms": ["acquisition", "acquires", "merger", "takeover", "divestment", "joint venture", "strategic partnership"]
+    },
+    "fund_or_index": {
+        "weight": 24,
+        "terms": ["expense ratio", "management fee", "index rebalancing", "index composition", "tracking difference", "fund closure", "fund merger", "etf flows", "ftse all-world"]
+    }
+}
+
+POSITIVE = ["raises guidance", "strong demand", "record revenue", "record profit", "beats estimates", "capacity expansion", "wins contract", "approval granted", "order growth", "raises forecast"]
+NEGATIVE = ["cuts guidance", "weak demand", "misses estimates", "profit warning", "production halted", "export ban", "sanctions", "license revoked", "earthquake", "fire at", "order cancellation", "revenue decline", "recall"]
+HIGH_CRED_DOMAINS = ["reuters.com", "ft.com", "bloomberg.com", "wsj.com", "nikkei.com", "cnbc.com"]
+INDUSTRY_DOMAINS = ["digitimes.com", "thelec.net", "semiengineering.com", "eetimes.com", "anandtech.com", "tomshardware.com"]
+OFFICIAL_DOMAINS = ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com", "sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]
 
 def iso(dt):
-    if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
     return dt.astimezone(timezone.utc).isoformat()
 
+def clean(value):
+    value = re.sub(r"<[^>]+>", " ", str(value or ""))
+    value = value.replace("&nbsp;", " ").replace("&#39;", "'").replace("&amp;", "&")
+    return re.sub(r"\s+", " ", value).strip()
+
 def parse_date(entry):
-    for key in ('published','updated','created'):
-        val = entry.get(key)
-        if val:
+    for key in ("published", "updated", "created"):
+        value = entry.get(key)
+        if value:
             try:
-                dt = parsedate_to_datetime(val)
-                if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
+                dt = parsedate_to_datetime(value)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
                 return dt.astimezone(timezone.utc)
-            except Exception: pass
-    for key in ('published_parsed','updated_parsed'):
+            except Exception:
+                pass
+    for key in ("published_parsed", "updated_parsed"):
         if entry.get(key):
             return datetime.fromtimestamp(time.mktime(entry[key]), timezone.utc)
-    return datetime.now(timezone.utc)
-
-def clean(s):
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', str(s or ''))).strip()
+    return NOW
 
 def event_id(url, title):
-    return hashlib.sha256((url.strip() or title.strip()).encode()).hexdigest()[:20]
+    return hashlib.sha256((url.strip() or title.strip()).encode("utf-8")).hexdigest()[:24]
+
+def has_term(text, term):
+    return re.search(r"(?<![a-z0-9])" + re.escape(term.lower()) + r"(?![a-z0-9])", text) is not None
 
 def match_investments(text):
-    t = text.lower()
+    text = text.lower()
     matched = []
-    for inv in CONFIG['investments']:
-        if any(k.lower() in t for k in inv['keywords']): matched.append(inv['symbol'])
-    # Broad sector events can affect several monitored semiconductor names.
-    sector_terms = ['semiconductor export control','chip export restriction','semiconductor equipment export','taiwan strait','taiwan earthquake','chip supply chain']
-    if any(x in t for x in sector_terms):
-        for s in ('ASML','TSMC','AMAT'):
-            if s not in matched: matched.append(s)
+    for investment in CONFIG["investments"]:
+        if any(has_term(text, keyword.lower()) for keyword in investment["keywords"]):
+            matched.append(investment["symbol"])
+    broad = [
+        "semiconductor export control", "chip export restriction", "chip supply chain",
+        "taiwan strait", "taiwan earthquake", "semiconductor equipment export",
+        "advanced semiconductor export", "chipmaking equipment"
+    ]
+    if any(term in text for term in broad):
+        for symbol in ("ASML", "TSMC", "AMAT"):
+            if symbol not in matched:
+                matched.append(symbol)
     return matched
 
-def credibility(url):
-    host = re.sub(r'^www\.', '', requests.utils.urlparse(url).netloc.lower())
-    if host.endswith('sec.gov'): return ('High','Regulatory filing / US regulator')
-    if any(x in host for x in ['asml.com','tsmc.com','appliedmaterials.com','vanguard.com','investor.gov','bis.gov','commerce.gov','ec.europa.eu','consilium.europa.eu','gov.tw']): return ('High','Official company or government source')
-    if any(x in host for x in ['reuters.com','ft.com','bloomberg.com','wsj.com','nikkei.com','cnbc.com']): return ('High','Established financial journalism')
-    if any(x in host for x in ['semiengineering.com',' eetimes.com','tomshardware.com','anandtech.com']): return ('Medium','Technology / industry publication')
-    if 'news.google.com' in host: return ('Unrated','News aggregator; original publisher must be checked')
-    return ('Unrated','Publisher not yet independently assessed')
+def domain_of(url):
+    try:
+        return urlparse(url).netloc.lower().removeprefix("www.")
+    except Exception:
+        return ""
 
-def source_publisher(url, fallback):
-    host = re.sub(r'^www\.', '', requests.utils.urlparse(url).netloc.lower())
-    return host or fallback
+def domain_matches(host, domains):
+    return any(host == d or host.endswith("." + d) for d in domains)
+
+def source_quality(host):
+    if domain_matches(host, ["sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]):
+        return "Primary", "Official regulator or government source", 18
+    if domain_matches(host, ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com"]):
+        return "Primary", "Company, fund provider or index-owner source", 18
+    if domain_matches(host, HIGH_CRED_DOMAINS):
+        return "Established media", "Established financial news publisher; verify the underlying document", 12
+    if domain_matches(host, INDUSTRY_DOMAINS):
+        return "Industry media", "Specialist semiconductor / technology publisher", 7
+    if "news.google.com" in host:
+        return "Aggregator", "News aggregator; original publisher attribution may be available separately", 0
+    return "Unverified", "Publisher has not been independently assessed by this rule set", 0
 
 def fetch_rss():
-    out=[]
-    for feed_cfg in CONFIG['rss_feeds']:
+    events, errors, feed_stats = [], [], []
+    for feed_cfg in CONFIG["rss_feeds"]:
         try:
-            parsed=feedparser.parse(feed_cfg['url'])
-            for e in parsed.entries[:100]:
-                title=clean(e.get('title')); summary=clean(e.get('summary') or e.get('description'))
-                url=e.get('link','').strip()
-                source=e.get('source', {})
-                publisher_url=source.get('href','') if isinstance(source, dict) else ''
-                if not title or not url: continue
-                published=parse_date(e)
-                text=title+' '+summary
-                symbols=match_investments(text)
-                if not symbols: continue
-                out.append({'id':event_id(url,title),'title':title,'summary':summary[:1800],'url':url,'published_at':iso(published),'publisher':source_publisher(publisher_url or url,feed_cfg['name']),'source_type':'News search / RSS','symbols':symbols})
-        except Exception as ex:
-            print('RSS error',feed_cfg['name'],str(ex))
-    return out
+            response = SESSION.get(feed_cfg["url"], timeout=TIMEOUT)
+            response.raise_for_status()
+            parsed = feedparser.parse(response.content)
+            count = 0
+            for entry in parsed.entries[:100]:
+                title = clean(entry.get("title"))
+                summary = clean(entry.get("summary") or entry.get("description"))
+                url = entry.get("link", "").strip()
+                if not title or not url:
+                    continue
+                published = parse_date(entry)
+                full_text = title + " " + summary
+                symbols = match_investments(full_text)
+                if not symbols:
+                    continue
+                source = entry.get("source", {})
+                source_name = clean(source.get("title", "")) if isinstance(source, dict) else ""
+                source_url = source.get("href", "") if isinstance(source, dict) else ""
+                publisher_host = domain_of(source_url) or domain_of(url)
+                publisher = publisher_host or source_name or feed_cfg["name"]
+                quality, quality_note, _ = source_quality(publisher_host)
+                events.append({
+                    "id": event_id(url, title),
+                    "title": title,
+                    "summary": summary[:2400],
+                    "url": url,
+                    "published_at": iso(published),
+                    "publisher": publisher,
+                    "publisher_name": source_name or publisher,
+                    "source_type": feed_cfg.get("type", "News discovery feed"),
+                    "source_feed": feed_cfg["name"],
+                    "symbols": symbols,
+                    "source_quality": quality,
+                    "source_quality_note": quality_note
+                })
+                count += 1
+            feed_stats.append({"name": feed_cfg["name"], "status": "ok", "items_matched": count})
+            if getattr(parsed, "bozo", False):
+                errors.append(feed_cfg["name"] + ": feed parse warning")
+        except Exception as exc:
+            errors.append(feed_cfg["name"] + ": " + str(exc)[:240])
+            feed_stats.append({"name": feed_cfg["name"], "status": "error", "items_matched": 0})
+    return events, errors, feed_stats
 
 def fetch_sec():
-    out=[]
-    headers={'User-Agent':USER_AGENT,'Accept-Encoding':'gzip, deflate','Host':'www.sec.gov'}
-    for co in CONFIG['sec_companies']:
+    events, errors = [], []
+    for company in CONFIG["sec_companies"]:
         try:
-            u=f"https://data.sec.gov/submissions/CIK{co['cik']}.json"
-            r=requests.get(u,headers={'User-Agent':USER_AGENT},timeout=TIMEOUT); r.raise_for_status(); data=r.json()
-            rec=data.get('filings',{}).get('recent',{})
-            n=len(rec.get('accessionNumber',[]))
-            for i in range(min(n,80)):
-                form=rec.get('form',[''])[i]
-                if form not in {'6-K','20-F','8-K','10-Q','10-K','SC 13D','SC 13G','4'}: continue
-                filed=rec.get('filingDate',[''])[i]
-                try: dt=datetime.strptime(filed,'%Y-%m-%d').replace(tzinfo=timezone.utc)
-                except: continue
-                acc=rec['accessionNumber'][i].replace('-',''); doc=rec.get('primaryDocument',[''])[i]
-                url=f"https://www.sec.gov/Archives/edgar/data/{int(co['cik'])}/{acc}/{doc}"
-                title=f"{co['name']} filed {form} ({filed})"
-                out.append({'id':event_id(url,title),'title':title,'summary':f"SEC filing form {form}. The filing itself is the primary source; review the linked document for the full disclosure.",'url':url,'published_at':iso(dt),'publisher':'sec.gov','source_type':'SEC filing','symbols':[co['symbol']],'filing_type':form})
-        except Exception as ex: print('SEC error',co['symbol'],str(ex))
-    return out
+            url = f"https://data.sec.gov/submissions/CIK{company['cik']}.json"
+            response = SESSION.get(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip, deflate"}, timeout=TIMEOUT)
+            response.raise_for_status()
+            recent = response.json().get("filings", {}).get("recent", {})
+            count = len(recent.get("accessionNumber", []))
+            for i in range(min(count, 100)):
+                form = recent.get("form", [""])[i]
+                if form not in {"6-K", "20-F", "8-K", "10-Q", "10-K", "SC 13D", "SC 13G", "4"}:
+                    continue
+                filed = recent.get("filingDate", [""])[i]
+                try:
+                    published = datetime.strptime(filed, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+                except Exception:
+                    continue
+                accession = recent["accessionNumber"][i].replace("-", "")
+                document = recent.get("primaryDocument", [""])[i]
+                filing_url = f"https://www.sec.gov/Archives/edgar/data/{int(company['cik'])}/{accession}/{document}"
+                title = f"{company['name']} filed SEC form {form} ({filed})"
+                events.append({
+                    "id": event_id(filing_url, title),
+                    "title": title,
+                    "summary": f"SEC filing form {form}. The filing is a primary disclosure source. The form type alone does not establish whether the information is positive or negative.",
+                    "url": filing_url,
+                    "published_at": iso(published),
+                    "publisher": "sec.gov",
+                    "publisher_name": "U.S. Securities and Exchange Commission",
+                    "source_type": "SEC filing",
+                    "source_feed": "SEC EDGAR submissions",
+                    "symbols": [company["symbol"]],
+                    "filing_type": form,
+                    "source_quality": "Primary",
+                    "source_quality_note": "Official regulatory filing; read the filing before interpreting it"
+                })
+        except Exception as exc:
+            errors.append("SEC " + company["symbol"] + ": " + str(exc)[:240])
+    return events, errors
 
-def score_event(e):
-    text=(e.get('title','')+' '+e.get('summary','')).lower()
-    neg=sum(1 for w in NEGATIVE if w in text); pos=sum(1 for w in POSITIVE if w in text)
-    signals=sum(1 for w in HIGH_SIGNAL if w in text)
-    official=e.get('publisher','').endswith('sec.gov') or e.get('source_type')=='SEC filing'
-    # Transparent heuristic baseline, not a financial prediction.
-    score=min(100, 12 + 15*signals + 8*max(neg,pos) + (12 if official else 0))
-    if score>=70: severity='CRITICAL'
-    elif score>=40: severity='SIGNIFICANT'
-    else: severity='ROUTINE'
-    direction='negative' if neg>pos else ('positive' if pos>neg else 'uncertain')
-    return score,severity,direction
-
-def ai_enrich(event):
-    """Optional OpenAI-compatible endpoint. Empty config means no generated analysis."""
-    api_key=os.getenv('AI_API_KEY'); base=os.getenv('AI_BASE_URL','https://api.openai.com/v1').rstrip('/'); model=os.getenv('AI_MODEL','gpt-4o-mini')
-    if not api_key: return None
-    prompt={
-      'task':'Analyse this reported event for investment monitoring. Use only the supplied facts. Do not invent details, dates, sources, financial figures, or causal certainty. If evidence is insufficient, say so. Separate facts from interpretation. Do not recommend buying or selling.',
-      'required_json_fields':['what_happened','financial_relevance','short_term_implications','long_term_implications','direction','impact_score_0_100','confidence_0_100','facts','interpretation','limitations'],
-      'event':{k:event.get(k) for k in ['title','summary','url','published_at','publisher','symbols','source_type']}
+def assess_event(event):
+    text = (event.get("title", "") + " " + event.get("summary", "")).lower()
+    categories = []
+    strongest = 0
+    for category, rule in SIGNALS.items():
+        hits = [term for term in rule["terms"] if term in text]
+        if hits:
+            categories.append({"category": category, "matched_terms": hits[:5], "weight": rule["weight"]})
+            strongest = max(strongest, rule["weight"])
+    host = domain_of(event.get("url", ""))
+    quality, quality_note, source_bonus = source_quality(host)
+    # Publisher metadata from the RSS source element is preferred to the Google redirect host.
+    publisher_quality, publisher_note, publisher_bonus = source_quality(domain_of("https://" + event.get("publisher", "")))
+    if publisher_quality != "Unverified" and publisher_quality != "Aggregator":
+        quality, quality_note, source_bonus = publisher_quality, publisher_note, publisher_bonus
+    elif event.get("source_quality"):
+        quality, quality_note = event["source_quality"], event.get("source_quality_note", "")
+        source_bonus = {"Primary": 18, "Established media": 12, "Industry media": 7}.get(quality, 0)
+    positive_hits = [term for term in POSITIVE if term in text]
+    negative_hits = [term for term in NEGATIVE if term in text]
+    if positive_hits and not negative_hits:
+        direction = "positive"
+    elif negative_hits and not positive_hits:
+        direction = "negative"
+    elif positive_hits and negative_hits:
+        direction = "mixed"
+    else:
+        direction = "uncertain"
+    # A company filing by itself is not evidence of a material price-impact event.
+    filing_adjustment = 0
+    if event.get("source_type") == "SEC filing":
+        form = event.get("filing_type", "")
+        filing_adjustment = 5 if form in {"8-K", "6-K"} else 0
+    score = min(100, 8 + strongest + source_bonus + filing_adjustment)
+    if len(categories) >= 2:
+        score = min(100, score + 8)
+    if direction == "mixed":
+        score = max(8, score - 3)
+    if not categories and not event.get("filing_type"):
+        score = min(score, 20)
+    # Confidence describes evidence quality/completeness, not probability of a share move.
+    confidence = 25
+    if quality == "Primary":
+        confidence += 35
+    elif quality == "Established media":
+        confidence += 25
+    elif quality == "Industry media":
+        confidence += 15
+    if categories:
+        confidence += 10
+    if event.get("summary") and len(event["summary"]) > 180:
+        confidence += 5
+    confidence = min(75, confidence)
+    severity = "CRITICAL" if score >= 78 else "SIGNIFICANT" if score >= 52 else "ROUTINE"
+    return {
+        "impact_score": score,
+        "severity": severity,
+        "direction": direction,
+        "confidence": confidence,
+        "source_quality": quality,
+        "source_quality_note": quality_note,
+        "matched_signals": categories,
+        "analysis_mode": "Transparent rule-based screening",
+        "analysis": {
+            "what_happened": event.get("summary") or event.get("title", ""),
+            "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+            "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+            "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+            "direction": direction,
+            "impact_score_0_100": score,
+            "confidence_0_100": confidence,
+            "facts": [
+                "Collected headline and publisher metadata; open the source for the complete disclosure.",
+                "Matched monitored exposure: " + ", ".join(event.get("symbols", []))
+            ],
+            "interpretation": [
+                "Matched screening categories: " + (", ".join(x["category"] for x in categories) if categories else "none; low-information headline"),
+                "Impact score is a prioritisation heuristic, not a forecast or probability."
+            ],
+            "limitations": [
+                "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+                "A positive or negative keyword is not proof of a positive or negative financial impact.",
+                "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+            ]
+        }
     }
-    try:
-      r=requests.post(base+'/chat/completions',headers={'Authorization':'Bearer '+api_key,'Content-Type':'application/json'},json={'model':model,'temperature':0.1,'response_format':{'type':'json_object'},'messages':[{'role':'system','content':'Return valid JSON only. Be conservative and evidence-bound.'},{'role':'user','content':json.dumps(prompt)}]},timeout=45)
-      r.raise_for_status(); content=r.json()['choices'][0]['message']['content']; return json.loads(content)
-    except Exception as ex:
-      print('AI analysis unavailable:',str(ex)); return None
 
 def notify(event):
-    title=f"{event['severity']}: {event['title']}"
-    body=f"{', '.join(event['symbols'])} · Impact {event['impact_score']}/100 · {event['direction'].upper()}\n{event.get('what_happened') or event.get('summary','')[:350]}\n{event['url']}"
-    ntfy=os.getenv('NTFY_TOPIC'); token=os.getenv('NTFY_TOKEN')
-    if ntfy:
-      headers={'Title':title,'Priority':'urgent' if event['severity']=='CRITICAL' else 'high' if event['severity']=='SIGNIFICANT' else 'default','Tags':'chart_with_upwards_trend' if event['direction']=='positive' else 'warning'}
-      if token: headers['Authorization']='Bearer '+token
-      try: requests.post('https://ntfy.sh/'+ntfy,data=body.encode(),headers=headers,timeout=15).raise_for_status()
-      except Exception as ex: print('ntfy error',str(ex))
-    tg=os.getenv('TELEGRAM_BOT_TOKEN'); chat=os.getenv('TELEGRAM_CHAT_ID')
-    if tg and chat:
-      try: requests.post(f'https://api.telegram.org/bot{tg}/sendMessage',json={'chat_id':chat,'text':title+'\n'+body,'disable_web_page_preview':True},timeout=15).raise_for_status()
-      except Exception as ex: print('Telegram error',str(ex))
+    title = f"{event['severity']}: {event['title']}"
+    body = (
+        f"{', '.join(event['symbols'])} | Screening score {event['impact_score']}/100 | "
+        f"{event['direction'].upper()} | Confidence {event['confidence']}/100\n"
+        f"Source quality: {event['source_quality']}\n"
+        f"{event.get('summary', '')[:420]}\n{event['url']}"
+    )
+    topic = os.getenv("NTFY_TOPIC")
+    token = os.getenv("NTFY_TOKEN")
+    if topic:
+        headers = {
+            "Title": title,
+            "Priority": "urgent" if event["severity"] == "CRITICAL" else "high",
+            "Tags": "warning" if event["direction"] == "negative" else "newspaper"
+        }
+        if token:
+            headers["Authorization"] = "Bearer " + token
+        try:
+            SESSION.post("https://ntfy.sh/" + topic, data=body.encode(), headers=headers, timeout=TIMEOUT).raise_for_status()
+        except Exception as exc:
+            print("ntfy notification error:", str(exc))
+    bot, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+    if bot and chat:
+        try:
+            SESSION.post(f"https://api.telegram.org/bot{bot}/sendMessage",
+                         json={"chat_id": chat, "text": title + "\n" + body, "disable_web_page_preview": True},
+                         timeout=TIMEOUT).raise_for_status()
+        except Exception as exc:
+            print("Telegram notification error:", str(exc))
 
 def main():
-    now=datetime.now(timezone.utc); cutoff=now-timedelta(hours=CONFIG['lookback_hours'])
-    old={'events':[]}
+    old = {"events": []}
     if DATA_PATH.exists():
-      try: old=json.loads(DATA_PATH.read_text())
-      except: pass
-    seen={e['id'] for e in old.get('events',[])}
-    candidates=fetch_rss()+fetch_sec()
-    unique={e['id']:e for e in candidates}
-    events=old.get('events',[])
-    for e in unique.values():
-      try: pub=datetime.fromisoformat(e['published_at'].replace('Z','+00:00'))
-      except: pub=now
-      if pub<cutoff or e['id'] in seen: continue
-      score,sev,direction=score_event(e)
-      ai=ai_enrich(e) if score>=35 else None
-      if ai:
-        e['analysis']=ai
-        score=max(0,min(100,int(ai.get('impact_score_0_100',score))))
-        direction=ai.get('direction',direction)
-        sev='CRITICAL' if score>=70 else 'SIGNIFICANT' if score>=40 else 'ROUTINE'
-      e.update({'impact_score':score,'severity':sev,'direction':direction,'confidence':(ai or {}).get('confidence_0_100',35),'analysis_mode':'AI-assisted' if ai else 'Rule-based preliminary screening','credibility':credibility(e['url'])[0],'credibility_note':credibility(e['url'])[1],'detected_at':iso(now)})
-      if not ai:
-        e['analysis']={'what_happened':e['summary'] or 'The headline was detected; inspect the original source for details.','financial_relevance':'Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.','short_term_implications':'Not assessed automatically; verify the original report and market reaction.','long_term_implications':'Not assessed automatically; evaluate against company filings and operating results.','direction':direction,'impact_score_0_100':score,'confidence_0_100':35,'facts':['Headline and source URL were collected.'],'interpretation':['Severity is a transparent keyword-based screening estimate, not a validated financial model.'],'limitations':['No AI provider configured; this is preliminary triage only.']}
-      events.insert(0,e)
-      if (sev=='CRITICAL' and SETTINGS.get('alerts',{}).get('critical',True)) or (sev=='SIGNIFICANT' and SETTINGS.get('alerts',{}).get('significant',True)): notify(e)
-    events=sorted(events,key=lambda x:x.get('published_at',''),reverse=True)[:SETTINGS.get('max_events',CONFIG['max_events'])]
-    DATA_PATH.parent.mkdir(parents=True,exist_ok=True)
-    DATA_PATH.write_text(json.dumps({'updated_at':iso(now),'events':events},ensure_ascii=False,indent=2))
-    print(f"Saved {len(events)} events; {len(unique)} unique candidates; {sum(1 for e in events if e.get('severity')=='CRITICAL')} critical in history")
+        try:
+            old = json.loads(DATA_PATH.read_text())
+        except Exception as exc:
+            print("Existing event history could not be parsed:", str(exc))
+    old_events = old.get("events", [])
+    seen = {event.get("id") for event in old_events}
+    rss_events, rss_errors, feed_stats = fetch_rss()
+    sec_events, sec_errors = fetch_sec()
+    candidates = {event["id"]: event for event in rss_events + sec_events}
+    cutoff = NOW - timedelta(hours=CONFIG.get("lookback_hours", 168))
+    new_events = []
+    stale_count = 0
+    for event in candidates.values():
+        try:
+            published = datetime.fromisoformat(event["published_at"].replace("Z", "+00:00"))
+        except Exception:
+            published = NOW
+        if published < cutoff:
+            stale_count += 1
+            continue
+        if event["id"] in seen:
+            continue
+        event.update(assess_event(event))
+        event["detected_at"] = iso(NOW)
+        new_events.append(event)
+    new_events.sort(key=lambda item: (item["impact_score"], item["published_at"]), reverse=True)
+    for event in new_events:
+        if event["severity"] == "CRITICAL" and SETTINGS.get("alerts", {}).get("critical", True):
+            notify(event)
+        elif event["severity"] == "SIGNIFICANT" and SETTINGS.get("alerts", {}).get("significant", True):
+            notify(event)
+    all_events = sorted(old_events + new_events, key=lambda item: item.get("published_at", ""), reverse=True)
+    all_events = all_events[:SETTINGS.get("max_events", CONFIG.get("max_events", 500))]
+    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "updated_at": iso(NOW),
+        "system": {
+            "mode": "free-rule-based",
+            "ai_api_enabled": False,
+            "rss_feeds_ok": sum(1 for item in feed_stats if item["status"] == "ok"),
+            "rss_feeds_total": len(feed_stats),
+            "feed_status": feed_stats,
+            "errors": rss_errors + sec_errors,
+            "new_events_this_run": len(new_events),
+            "candidates_this_run": len(candidates),
+            "stale_candidates_ignored": stale_count,
+            "last_run_status": "partial" if rss_errors or sec_errors else "ok"
+        },
+        "events": all_events
+    }
+    DATA_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2))
+    print("Monitor run complete")
+    print(f"RSS feeds healthy: {payload['system']['rss_feeds_ok']}/{payload['system']['rss_feeds_total']}")
+    print(f"Candidates: {len(candidates)} | new events: {len(new_events)} | stale ignored: {stale_count}")
+    print(f"History retained: {len(all_events)}")
+    if payload["system"]["errors"]:
+        print("Collection warnings:")
+        for error in payload["system"]["errors"]:
+            print(" -", error)
 
-if __name__=='__main__': main()
+if __name__ == "__main__":
+    main()
