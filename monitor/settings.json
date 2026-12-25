@@ -1,0 +1,7 @@
+{
+  "alerts": {"critical": true, "significant": true, "routine_daily_digest": true},
+  "check_interval_minutes": 30,
+  "daily_digest_utc_hour": 7,
+  "timezone": "Europe/Madrid",
+  "max_events": 300
+}

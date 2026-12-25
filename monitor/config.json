@@ -1,0 +1,22 @@
+{
+  "lookback_hours": 72,
+  "max_events": 300,
+  "investments": [
+    {"symbol":"VWCE","name":"Vanguard FTSE All-World UCITS ETF","isin":"IE00BK5BQT80","keywords":["VWCE","Vanguard FTSE All-World","FTSE All-World UCITS ETF"],"themes":["global equities","index composition","fund costs","tracking error","fund flows","Vanguard"]},
+    {"symbol":"ASML","name":"ASML Holding","keywords":["ASML","EUV lithography","high-NA EUV"],"themes":["lithography","semiconductor equipment","export controls","China restrictions","chip manufacturing capacity","orders","backlog"]},
+    {"symbol":"TSMC","name":"Taiwan Semiconductor Manufacturing Company","keywords":["TSMC","Taiwan Semiconductor Manufacturing","Taiwan Semiconductor"],"themes":["foundry","advanced nodes","2nm","3nm","CoWoS","packaging","Taiwan geopolitics","capacity","capital expenditure"]},
+    {"symbol":"AMAT","name":"Applied Materials","keywords":["Applied Materials","AMAT"],"themes":["semiconductor equipment","deposition","etch","materials engineering","export controls","China restrictions","orders","backlog"]}
+  ],
+  "rss_feeds": [
+    {"name":"ASML Newsroom search","url":"https://news.google.com/rss/search?q=ASML+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"name":"TSMC News search","url":"https://news.google.com/rss/search?q=TSMC+OR+%22Taiwan+Semiconductor%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"name":"Applied Materials News search","url":"https://news.google.com/rss/search?q=%22Applied+Materials%22+semiconductor+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"name":"VWCE and Vanguard News search","url":"https://news.google.com/rss/search?q=VWCE+OR+%22Vanguard+FTSE+All-World%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"name":"Semiconductor industry search","url":"https://news.google.com/rss/search?q=semiconductor+export+controls+OR+EUV+OR+chip+equipment+when:7d&hl=en-US&gl=US&ceid=US:en"}
+  ],
+  "sec_companies": [
+    {"name":"ASML Holding N.V.","cik":"0000937966","symbol":"ASML"},
+    {"name":"Taiwan Semiconductor Manufacturing Co. Ltd.","cik":"0001046179","symbol":"TSMC"},
+    {"name":"Applied Materials, Inc.","cik":"0000006951","symbol":"AMAT"}
+  ]
+}

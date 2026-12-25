@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101a2b"><meta name="description" content="Evidence-led monitoring of material developments affecting VWCE, ASML, TSMC and Applied Materials.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <title>Market Impact Monitor</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#top"><span class="brandmark">M</span><span>MARKET IMPACT <b>MONITOR</b></span></a><div class="top-actions"><span id="updated" class="muted">Waiting for first data sync</span><button id="installBtn" class="ghost hidden">Install app</button><button id="refreshBtn" class="ghost">Refresh</button></div></header>
+<main id="top" class="shell">
+  <section class="intro"><div><div class="eyebrow">PERSONAL INVESTMENT INTELLIGENCE</div><h1>See what could move<br><span>your investments.</span></h1><p>Evidence-led monitoring. Material developments only. No buy or sell signals.</p></div><div class="status-card"><span class="pulse"></span><div><b id="systemStatus">Monitoring dashboard</b><small>Scheduled checks · UTC</small></div></div></section>
+  <section class="portfolio-grid" id="portfolio">
+    <article class="holding"><div class="ticker">VWCE <span class="fund">ETF</span></div><h2>Vanguard FTSE All-World</h2><p>IE00BK5BQT80</p><div class="holding-foot"><span>Global equity exposure</span><span class="dot neutral"></span></div></article>
+    <article class="holding"><div class="ticker">ASML <span class="fund">EQUITY</span></div><h2>ASML Holding</h2><p>Semiconductor lithography</p><div class="holding-foot"><span>Netherlands</span><span class="dot neutral"></span></div></article>
+    <article class="holding"><div class="ticker">TSMC <span class="fund">EQUITY</span></div><h2>Taiwan Semiconductor</h2><p>Semiconductor foundry</p><div class="holding-foot"><span>Taiwan</span><span class="dot neutral"></span></div></article>
+    <article class="holding"><div class="ticker">AMAT <span class="fund">EQUITY</span></div><h2>Applied Materials</h2><p>Semiconductor equipment</p><div class="holding-foot"><span>United States</span><span class="dot neutral"></span></div></article>
+  </section>
+  <section class="metrics"><div class="metric"><span>CRITICAL</span><b id="criticalCount">—</b><small>Material risk / opportunity</small></div><div class="metric"><span>SIGNIFICANT</span><b id="significantCount">—</b><small>Worth reviewing</small></div><div class="metric"><span>ROUTINE</span><b id="routineCount">—</b><small>Daily digest</small></div><div class="metric"><span>EVENT HISTORY</span><b id="totalCount">—</b><small>Collected developments</small></div></section>
+  <section class="toolbar"><div><div class="eyebrow">EVENT INTELLIGENCE</div><h2>Latest developments</h2></div><div class="filters"><select id="severityFilter"><option value="ALL">All severity</option><option>CRITICAL</option><option>SIGNIFICANT</option><option>ROUTINE</option></select><select id="tickerFilter"><option value="ALL">All investments</option><option>VWCE</option><option>ASML</option><option>TSMC</option><option>AMAT</option></select><input id="searchInput" type="search" placeholder="Search events"></div></section>
+  <div id="events" class="events"><div class="empty">Loading event history…</div></div>
+  <section class="settings" id="settings"><div><div class="eyebrow">DELIVERY PREFERENCES</div><h2>Notification settings</h2><p>Actual delivery is configured through your GitHub repository secrets.</p></div><div class="settings-grid"><label><input type="checkbox" id="criticalToggle" checked> Critical alerts</label><label><input type="checkbox" id="significantToggle" checked> Significant alerts</label><label><input type="checkbox" id="routineToggle"> Daily routine digest</label><label>Delivery channel <select id="channelSelect"><option value="ntfy">ntfy</option><option value="telegram">Telegram</option><option value="both">Both</option></select></label><button id="saveSettings" class="primary">Save preferences on this device</button></div></section>
+  <footer><span>MARKET IMPACT MONITOR · PERSONAL RESEARCH TOOL</span><span>Not investment advice. Verify original disclosures before acting.</span></footer>
+</main><script src="app.js"></script>
+</body></html>
