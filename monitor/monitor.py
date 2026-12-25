@@ -461,17 +461,17 @@ def plain_language_summary(event):
 
 def notify(event):
     title = f"{event['severity']}: {event['title']}"
-    exposure_lines = "\\n".join(
+    exposure_lines = "\n".join(
         f"- {item['symbol']} — {item['impact_type']}: {item['reason']}"
         for item in exposure_assessment(event)
     ) or "- No specific holding identified."
     body = (
-        f"AFFECTED INVESTMENTS\\n{exposure_lines}\\n\\n"
-        f"{plain_language_summary(event)}\\n\\n"
+        f"AFFECTED INVESTMENTS\n{exposure_lines}\n\n"
+        f"{plain_language_summary(event)}\n\n"
         f"DETAILS — {', '.join(event['symbols'])} | Screening score {event['impact_score']}/100 | "
-        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\\n"
-        f"Source quality: {event['source_quality']}\\n"
-        f"Headline: {event.get('title', '')}\\n"
+        f"{event['direction'].upper()} | Evidence confidence {event['confidence']}/100\n"
+        f"Source quality: {event['source_quality']}\n"
+        f"Headline: {event.get('title', '')}\n"
         f"Original source: {event['url']}"
     )
     topic = os.getenv("NTFY_TOPIC")
