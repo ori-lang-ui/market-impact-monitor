@@ -19,6 +19,22 @@
   <section class="metrics"><div class="metric"><span>CRITICAL</span><b id="criticalCount">—</b><small>Material risk / opportunity</small></div><div class="metric"><span>SIGNIFICANT</span><b id="significantCount">—</b><small>Worth reviewing</small></div><div class="metric"><span>ROUTINE</span><b id="routineCount">—</b><small>Daily digest</small></div><div class="metric"><span>EVENT HISTORY</span><b id="totalCount">—</b><small>Collected developments</small></div></section>
   <section class="toolbar"><div><div class="eyebrow">EVENT INTELLIGENCE</div><h2>Latest developments</h2><p class="event-meta">Scores prioritise items for human review; they are not probabilities or forecasts. Primary-source verification is essential.</p></div><div class="filters"><select id="severityFilter"><option value="ALL">All severity</option><option>CRITICAL</option><option>SIGNIFICANT</option><option>ROUTINE</option></select><select id="tickerFilter"><option value="ALL">All investments</option><option>VWCE</option><option>ASML</option><option>TSMC</option><option>AMAT</option></select><input id="searchInput" type="search" placeholder="Search events"></div></section>
   <div id="events" class="events"><div class="empty">Loading event history…</div></div>
+
+  <section class="research-mandate" id="research">
+    <div class="eyebrow">GLOBAL EQUITY RESEARCH · INSTITUTIONAL FRAMEWORK</div>
+    <div class="research-heading"><div><h2>Global opportunity research</h2><p>A disciplined framework to compare companies across markets — without confusing an excellent business with an attractive stock.</p></div><span class="research-status">FRAMEWORK ACTIVE · LIVE VALUATION DATA NOT CONNECTED</span></div>
+    <div class="research-grid">
+      <article><span>20%</span><b>Financial quality</b><small>ROIC, margins, cash conversion, leverage and balance-sheet resilience.</small></article>
+      <article><span>20%</span><b>Growth potential</b><small>Evidence-backed revenue, earnings and free-cash-flow growth over 1–10 years.</small></article>
+      <article><span>20%</span><b>Valuation</b><small>DCF, reverse DCF, peer multiples, historical ranges and margin of safety.</small></article>
+      <article><span>15%</span><b>Competitive advantage</b><small>Switching costs, IP, scale, network effects, pricing power and durability.</small></article>
+      <article><span>15%</span><b>Risk profile</b><small>Balance-sheet, execution, technology, governance, regulatory and geopolitical risks.</small></article>
+      <article><span>10%</span><b>Macro & industry</b><small>Rates, currencies, policy, cyclicality, supply chains and end-market demand.</small></article>
+    </div>
+    <div class="research-integrity"><b>Research integrity gate</b><p>No global winner, price target or expected return is published until current price, market capitalisation, audited financials, consensus estimates and valuation inputs are available with dated sources. The current free/no-API build does not yet have a comprehensive global financial-data feed or constituent-level VWCE look-through. It therefore cannot honestly claim to have screened the world's market or calculated an intrinsic value. News screening scores are not investment scores.</p></div>
+    <div class="research-foot"><span>Coverage mandate: North America · Europe · UK · Japan · South Korea · Taiwan · China · Emerging markets</span><span>Decision rule: no forced recommendation</span></div>
+  </section>
+
   <section class="settings" id="settings"><div><div class="eyebrow">DELIVERY PREFERENCES</div><h2>Notification settings</h2><p>These controls are saved on this device only. Server-side alert rules are configured in monitor/settings.json in GitHub.</p></div><div class="settings-grid"><label><input type="checkbox" id="criticalToggle" checked> Critical alerts</label><label><input type="checkbox" id="significantToggle" checked> Significant alerts</label><label><input type="checkbox" id="routineToggle"> Daily routine digest</label><label>Delivery channel <select id="channelSelect"><option value="ntfy">ntfy</option><option value="telegram">Telegram</option><option value="both">Both</option></select></label><button id="saveSettings" class="primary">Save preferences on this device</button></div></section>
   <footer><span>MARKET IMPACT MONITOR · PERSONAL RESEARCH TOOL</span><span>Not investment advice. Verify original disclosures before acting.</span></footer>
 </main><script src="app.js"></script>
