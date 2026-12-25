@@ -18,6 +18,15 @@ class MonitorRulesTests(unittest.TestCase):
         self.assertIn("ASML", matched)
         self.assertIn("AMAT", matched)
 
+    def test_duplicate_syndicated_headlines_collapse_to_best_source(self):
+        items = [
+            {"title": "ASML announces major technology breakthrough - Reuters", "symbols": ["ASML"], "source_quality": "Aggregator", "summary": "Short"},
+            {"title": "ASML announces major technology breakthrough", "symbols": ["ASML"], "source_quality": "Established media", "summary": "Longer source summary"}
+        ]
+        result = monitor.deduplicate_events(items)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["source_quality"], "Established media")
+
     def test_primary_source_is_identified(self):
         quality, note, bonus = monitor.source_quality("sec.gov")
         self.assertEqual(quality, "Primary")
