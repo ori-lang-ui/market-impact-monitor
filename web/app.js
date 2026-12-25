@@ -48,7 +48,7 @@ async function load(){
   if(sys.rss_feeds_total){
    $('#systemStatus').textContent=sys.last_run_status==='ok'?'Collection healthy':'Collection partially degraded';
    const details=$('#systemDetails');
-   if(details)details.textContent=sys.rss_feeds_ok+'/'+sys.rss_feeds_total+' RSS feeds healthy · '+(sys.new_events_this_run||0)+' new events in last run · Free rule-based mode';
+   if(details)details.textContent=sys.rss_feeds_ok+'/'+sys.rss_feeds_total+' RSS feeds healthy · '+(sys.candidates_this_run||0)+' raw candidates · '+(sys.deduplicated_candidates||0)+' duplicates removed · '+(sys.new_events_this_run||0)+' new records · Free rule-based mode';
   }else{$('#systemStatus').textContent='Data feed connected';}
   render();
  }catch(e){
