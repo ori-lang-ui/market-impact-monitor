@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:54:37.668716+00:00",
+  "updated_at": "2026-12-25T05:28:19.478199+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 43,
-    "candidates_this_run": 143,
+    "new_events_this_run": 44,
+    "candidates_this_run": 144,
     "deduplicated_candidates": 88,
-    "unique_candidates_this_run": 55,
-    "historical_records_before_pruning": 485,
+    "unique_candidates_this_run": 56,
+    "historical_records_before_pruning": 303,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -4754,52 +4754,6 @@
       "detected_at": "2026-12-25T03:39:42.741205+00:00"
     },
     {
-      "id": "4e911b98eadbe6f2d556fc07",
-      "title": "Taiwan Semiconductor Manufacturing Co. Ltd. filed SEC form 6-K (2026-12-23)",
-      "summary": "SEC filing form 6-K. The filing is a primary disclosure source. The form type alone does not establish whether the information is positive or negative.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "publisher": "sec.gov",
-      "publisher_name": "U.S. Securities and Exchange Commission",
-      "source_type": "SEC filing",
-      "source_feed": "SEC EDGAR submissions",
-      "symbols": [
-        "TSMC"
-      ],
-      "filing_type": "6-K",
-      "source_quality": "Primary",
-      "source_quality_note": "Official regulator or government source",
-      "impact_score": 31,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 60,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "SEC filing form 6-K. The filing is a primary disclosure source. The form type alone does not establish whether the information is positive or negative.",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "uncertain",
-        "impact_score_0_100": 31,
-        "confidence_0_100": 60,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00"
-    },
-    {
       "id": "b8e5a110301080287554",
       "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights - NewsBreak: Local News & Alerts",
       "summary": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights &nbsp;&nbsp; NewsBreak: Local News & Alerts",
@@ -7386,6 +7340,61 @@
       }
     },
     {
+      "id": "9783aea8f8cdbfbcd6932c48",
+      "title": "US lawmakers approve broad chip export restrictions | Daily Sabah - Daily Sabah",
+      "summary": "US lawmakers approve broad chip export restrictions | Daily Sabah Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3d6WFZNdkd2WGFtUVpRcDUtRmVvQUhrYjlGOTROVnNpZXlOb2w3Mk9mSnlidnlOZWg2WkpSTTlyQ2E5R09ycjJmTTZuYXYzcUFLdTdHaFNIV2RhS1lVYllQbHlGNzhPYWY1dmFja1NhWGJvS2FldHJ2VkpqR1J5U1J2TFpUZUhTNFExUnE3dEktb0ZRYnVkNGRQd9IBoAFBVV95cUxOQVlBeHhJZ0w2bUlzR3ZKcE5SZnhZQy1mWUhMRlNRcXdiODBISFIxeGd0UG1vWm9wVFJhX3RJWlVwX24xeVNqdzFTa1ZkWGw2LWlldGw3cjVycGVnb3h6UXlaazI4REpzRXVfQm1teTNBdk1PaDdLM3l2MWV5UTRQSmlOekZqbV9yblFnVXA2eWlaODcyOUEzZHV2Z09uRjhv?oc=5",
+      "published_at": "2026-12-22T08:41:00+00:00",
+      "publisher": "dailysabah.com",
+      "publisher_name": "Daily Sabah",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export restriction"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "US lawmakers approve broad chip export restrictions | Daily Sabah Daily Sabah",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-25T05:28:19.478199+00:00"
+    },
+    {
       "id": "4149d6b9ff6da311f2b918f3",
       "title": "Alchip Technologies Buys NT$577 Million of Machinery, Equipment from TSMC - marketscreener.com",
       "summary": "Alchip Technologies Buys NT$577 Million of Machinery, Equipment from TSMC marketscreener.com",
@@ -7545,44 +7554,6 @@
       }
     },
     {
-      "id": "b5736239a835591759c9",
-      "title": "ASML to continue expansion plans despite new US bill on China sales - TradingView",
-      "summary": "ASML to continue expansion plans despite new US bill on China sales &nbsp;&nbsp; StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3p5eHlxdDhQcURaVVJOdTV0aXVzOUxCcEtlQW1JU0prb1NqMkp2SHFDRXB0MXNoMDhLeFZCeE5FQ0lZZzJPVURKbXJnNE9OLWR4WnhOQUhMamIzVURNTG5OZEp5UkJlRDZBeFdacVVfOTlhYlM5YWt3VDFPUGg5M1N4NVE3S3Qxb1VFalExVXQxbnl3cURkUUZSd1IwOUx1YUFaVEdkdGJrTG5odnAwZTZKVlAxeGJQYld0a1JoX3ZlMXBYNWhLVVF1SU9zVmFSckI0?oc=5",
-      "published_at": "2026-12-22T08:00:15+00:00",
-      "publisher": "tradingview.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "positive",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML to continue expansion plans despite new US bill on China sales &nbsp;&nbsp; TradingView",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "positive",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
       "id": "2b92f6ee7861ed943a2d",
       "title": "Key facts: ASML faces possible China curbs; buyback ends; EU urges US to rethink MATCH Act - TradingView",
       "summary": "Key facts: ASML faces possible China curbs; buyback ends; EU urges US to rethink MATCH Act &nbsp;&nbsp; TradingView",
@@ -7714,7 +7685,7 @@
     {
       "id": "48503444b0a5caa9d292328d",
       "title": "ASML to continue expansion plans despite new US bill on China sales - Reuters",
-      "summary": "ASML to continue expansion plans despite new US bill on China sales &nbsp;&nbsp; Reuters",
+      "summary": "ASML to continue expansion plans despite new US bill on China sales &nbsp;&nbsp; StreetInsider",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
       "published_at": "2026-12-22T07:28:22+00:00",
       "publisher": "reuters.com",
