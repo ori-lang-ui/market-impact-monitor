@@ -6,7 +6,8 @@ import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlsplit, urlunsplit, parse_qsl, urlencode
+from difflib import SequenceMatcher
 
 import requests
 import feedparser
@@ -100,29 +101,67 @@ def parse_date(entry):
 
 def normalized_title(title):
     title = clean(title).lower()
-    title = re.sub(r"\s[-|–—:]\s(?:reuters|bloomberg|cnbc|financial times|simply wall st|marketwatch|yahoo finance).*$", "", title)
+    title = re.sub(r"\\s[-|–—:·]\\s(?:reuters|bloomberg|cnbc|financial times|simply wall st|marketwatch|yahoo finance|the register|techcrunch).*$", "", title)
+    title = re.sub(r"\\b(updated|live updates?)\\b", " ", title)
     title = re.sub(r"[^a-z0-9]+", " ", title)
-    return re.sub(r"\s+", " ", title).strip()
+    return re.sub(r"\\s+", " ", title).strip()
+
+def canonical_url(url):
+    try:
+        parts = urlsplit((url or "").strip())
+        host = parts.netloc.lower().removeprefix("www.")
+        path = re.sub(r"/+$", "", parts.path) or "/"
+        ignored = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid", "ocid", "ref"}
+        query = urlencode(sorted((k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k.lower() not in ignored))
+        return urlunsplit((parts.scheme.lower(), host, path, query, ""))
+    except Exception:
+        return (url or "").strip()
 
 def event_id(url, title):
-    # Stable headline identity avoids unique opaque Google News redirect tokens.
+    # Keep historical identity stable while removing tracking parameters and publisher suffixes.
     identity = normalized_title(title)
     return hashlib.sha256(identity.encode("utf-8")).hexdigest()[:24]
 
+def title_similarity(left, right):
+    a, b = normalized_title(left), normalized_title(right)
+    if not a or not b:
+        return 0.0
+    if a == b:
+        return 1.0
+    ta, tb = set(a.split()), set(b.split())
+    overlap = len(ta & tb) / max(1, len(ta | tb))
+    return max(SequenceMatcher(None, a, b).ratio(), overlap)
+
 def deduplicate_events(events):
-    chosen = {}
+    # Prefer primary disclosures, then established media, then specialist outlets.
     rank = {"Primary": 4, "Established media": 3, "Industry media": 2, "Aggregator": 1, "Unverified": 0}
+    chosen = []
     for event in events:
-        key = normalized_title(event.get("title", ""))
-        if not key:
+        title = event.get("title", "")
+        symbols = set(event.get("symbols", []))
+        url_key = canonical_url(event.get("url", ""))
+        match_index = None
+        for index, current in enumerate(chosen):
+            same_exposure = bool(symbols & set(current.get("symbols", [])))
+            same_url = bool(url_key and url_key == canonical_url(current.get("url", "")))
+            near_title = same_exposure and title_similarity(title, current.get("title", "")) >= 0.86
+            if same_url or near_title:
+                match_index = index
+                break
+        if match_index is None:
+            chosen.append(event)
             continue
-        key += "|" + ",".join(sorted(event.get("symbols", [])))
-        current = chosen.get(key)
-        if current is None or rank.get(event.get("source_quality", "Unverified"), 0) > rank.get(current.get("source_quality", "Unverified"), 0):
-            chosen[key] = event
-        elif current and not current.get("summary") and event.get("summary"):
-            current["summary"] = event["summary"]
-    return list(chosen.values())
+        current = chosen[match_index]
+        current_rank = rank.get(current.get("source_quality", "Unverified"), 0)
+        incoming_rank = rank.get(event.get("source_quality", "Unverified"), 0)
+        # Keep the stronger source record but enrich it with the most complete summary and combined exposure.
+        preferred, secondary = (event, current) if incoming_rank > current_rank else (current, event)
+        merged = dict(preferred)
+        if len(secondary.get("summary", "")) > len(merged.get("summary", "")):
+            merged["summary"] = secondary["summary"]
+        merged["symbols"] = sorted(set(current.get("symbols", [])) | set(event.get("symbols", [])))
+        chosen[match_index] = merged
+    return chosen
 
 def has_term(text, term):
     return re.search(r"(?<![a-z0-9])" + re.escape(term.lower()) + r"(?![a-z0-9])", text) is not None
@@ -449,6 +488,8 @@ def main():
             "new_events_this_run": len(new_events),
             "candidates_this_run": len(raw_candidates),
             "deduplicated_candidates": len(raw_candidates) - len(deduped_candidates),
+            "unique_candidates_this_run": len(deduped_candidates),
+            "historical_records_before_pruning": len(old_events) + len(new_events),
             "stale_candidates_ignored": stale_count,
             "last_run_status": "partial" if rss_errors or sec_errors else "ok"
         },
