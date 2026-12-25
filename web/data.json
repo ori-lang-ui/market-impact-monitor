@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:42:41.745796+00:00",
+  "updated_at": "2026-12-25T17:37:37.951553+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 7
+        "items_matched": 6
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 40,
-    "candidates_this_run": 145,
+    "new_events_this_run": 38,
+    "candidates_this_run": 144,
     "deduplicated_candidates": 88,
-    "unique_candidates_this_run": 57,
-    "historical_records_before_pruning": 303,
+    "unique_candidates_this_run": 56,
+    "historical_records_before_pruning": 302,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
