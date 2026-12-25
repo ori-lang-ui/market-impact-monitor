@@ -13,6 +13,8 @@ A free, rule-based investment event monitor for:
 - Collects news discovery results from Google News RSS queries covering each company, official-domain searches, policy/regulatory topics, established financial media and semiconductor industry themes.
 - Retrieves recent SEC EDGAR filing records for ASML, TSMC and Applied Materials.
 - Uses transparent, inspectable keyword rules to classify event categories, source quality, direction and screening priority.
+- Deduplicates repeated and lightly rewritten headlines, strips common tracking parameters when comparing source URLs, and prefers higher-quality source records while retaining the fullest summary.
+- Displays the requested global-equity research scorecard (20/20/20/15/15/10) and an explicit evidence gate for any future stock ranking.
 - Stores event history in web/data.json (a JSON file committed to this repository; not a separate database).
 - Sends Critical and Significant alerts to ntfy and/or Telegram; routine items go to the daily digest.
 - Publishes a mobile-friendly Progressive Web App through GitHub Pages.
@@ -21,6 +23,12 @@ A free, rule-based investment event monitor for:
 
 The application uses no paid AI API and does not require an AI key. GitHub Actions, GitHub Pages and ntfy have free usage options subject to their current plan limits and policies. There is no guarantee that third-party free tiers or scheduled job availability will remain unchanged.
 
+## Global equity research mandate
+
+The dashboard now includes the institutional comparison framework requested: financial quality (20%), growth (20%), valuation (20%), competitive advantage (15%), risk (15%), and macro/industry positioning (10%). These are research weights, not live company scores. The system deliberately does not nominate a global winner, publish price targets, estimate expected returns, or run a DCF without current, dated financial statements, market prices, share counts, debt/cash, cash-flow forecasts and defensible discount-rate assumptions. It would be misleading to manufacture those inputs from headlines.
+
+The current free/no-API edition remains an event-monitoring system for VWCE, ASML, TSMC and Applied Materials. It is not yet a comprehensive global equity screener. Expanding it into a defensible global stock-selection platform requires structured, regularly refreshed financial and valuation data across exchanges, plus primary-source verification and analyst review. No AI API is used.
+
 ## Reliability boundaries — read this
 
 This is a screening and research aid, not an investment adviser, financial terminal, price forecast or buy/sell signal.
@@ -28,7 +36,7 @@ This is a screening and research aid, not an investment adviser, financial termi
 - Google News RSS is a discovery layer. It is not the original publisher and can omit, delay, duplicate or misattribute information.
 - SEC filing metadata is a primary-source record, but a filing form alone does not tell you whether the disclosure is good or bad.
 - Publisher quality is a coarse domain classification, not a fact-check.
-- Impact scores prioritise manual review. They are not probabilities, expected returns or calibrated estimates of share-price impact.
+- Impact scores prioritise manual review. They are not probabilities, expected returns, global equity research scores or calibrated estimates of share-price impact.
 - Direction is inferred from explicit headline/summary phrases; neutral or ambiguous items remain uncertain.
 - The system does not fetch full article text, verify every claim, calculate valuation effects or compare information with market expectations.
 - VWCE coverage includes ETF/index/provider and broad global-market themes. It does not yet download the current official ETF holdings file and perform constituent-level look-through. A broad market event may be relevant to VWCE without being directly attributable to the fund.
