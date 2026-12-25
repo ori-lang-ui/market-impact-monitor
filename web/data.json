@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:39:28.579546+00:00",
+  "updated_at": "2026-12-25T12:50:34.325209+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 7
+        "items_matched": 8
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 38,
-    "candidates_this_run": 139,
+    "new_events_this_run": 42,
+    "candidates_this_run": 144,
     "deduplicated_candidates": 88,
-    "unique_candidates_this_run": 51,
-    "historical_records_before_pruning": 298,
+    "unique_candidates_this_run": 56,
+    "historical_records_before_pruning": 302,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -3900,6 +3900,59 @@
           "No AI provider configured; this is preliminary triage only."
         ]
       }
+    },
+    {
+      "id": "f6fbd1fbb23cfc59dbfed1a1",
+      "title": "Invesco FTSE All-World UCITS ETF (Dist) | IE0000QLH0G6 | A3D7QY - extraETF",
+      "summary": "Invesco FTSE All-World UCITS ETF (Dist) | IE0000QLH0G6 | A3D7QY extraETF",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00M0M3QWlsUnFBVnpKV3ZhTFE2WURmbGE4ZzB4TE9MV3RMWV9GdlRnMVNHRW5pQjRlWFNjdEpGN0tLQ2RocVhSVHdRSlRYNV8telFYNkEwc2xWb2tO?oc=5",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "publisher": "extraetf.com",
+      "publisher_name": "extraETF",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Invesco FTSE All-World UCITS ETF (Dist) | IE0000QLH0G6 | A3D7QY extraETF",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-25T12:50:34.325209+00:00"
     },
     {
       "id": "13374efc39885bc5d85d",
