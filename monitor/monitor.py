@@ -98,8 +98,31 @@ def parse_date(entry):
             return datetime.fromtimestamp(time.mktime(entry[key]), timezone.utc)
     return NOW
 
+def normalized_title(title):
+    title = clean(title).lower()
+    title = re.sub(r"\s[-|–—:]\s(?:reuters|bloomberg|cnbc|financial times|simply wall st|marketwatch|yahoo finance).*$", "", title)
+    title = re.sub(r"[^a-z0-9]+", " ", title)
+    return re.sub(r"\s+", " ", title).strip()
+
 def event_id(url, title):
-    return hashlib.sha256((url.strip() or title.strip()).encode("utf-8")).hexdigest()[:24]
+    # Stable headline identity avoids unique opaque Google News redirect tokens.
+    identity = normalized_title(title)
+    return hashlib.sha256(identity.encode("utf-8")).hexdigest()[:24]
+
+def deduplicate_events(events):
+    chosen = {}
+    rank = {"Primary": 4, "Established media": 3, "Industry media": 2, "Aggregator": 1, "Unverified": 0}
+    for event in events:
+        key = normalized_title(event.get("title", ""))
+        if not key:
+            continue
+        key += "|" + ",".join(sorted(event.get("symbols", [])))
+        current = chosen.get(key)
+        if current is None or rank.get(event.get("source_quality", "Unverified"), 0) > rank.get(current.get("source_quality", "Unverified"), 0):
+            chosen[key] = event
+        elif current and not current.get("summary") and event.get("summary"):
+            current["summary"] = event["summary"]
+    return list(chosen.values())
 
 def has_term(text, term):
     return re.search(r"(?<![a-z0-9])" + re.escape(term.lower()) + r"(?![a-z0-9])", text) is not None
@@ -173,6 +196,9 @@ def fetch_rss():
                 symbols = match_investments(full_text)
                 if not symbols:
                     continue
+                # Ignore generic ticker mentions without a recognisable event signal.
+                if not any(term in full_text.lower() for rule in SIGNALS.values() for term in rule["terms"]):
+                    continue
                 source = entry.get("source", {})
                 source_name = clean(source.get("title", "")) if isinstance(source, dict) else ""
                 source_url = source.get("href", "") if isinstance(source, dict) else ""
@@ -213,7 +239,8 @@ def fetch_sec():
             count = len(recent.get("accessionNumber", []))
             for i in range(min(count, 100)):
                 form = recent.get("form", [""])[i]
-                if form not in {"6-K", "20-F", "8-K", "10-Q", "10-K", "SC 13D", "SC 13G", "4"}:
+                # Routine Form 4 insider filings create noise without transaction-size analysis.
+                if form not in {"6-K", "20-F", "8-K", "10-Q", "10-K", "SC 13D", "SC 13G"}:
                     continue
                 filed = recent.get("filingDate", [""])[i]
                 try:
@@ -375,7 +402,9 @@ def main():
     seen = {event.get("id") for event in old_events}
     rss_events, rss_errors, feed_stats = fetch_rss()
     sec_events, sec_errors = fetch_sec()
-    candidates = {event["id"]: event for event in rss_events + sec_events}
+    raw_candidates = rss_events + sec_events
+    deduped_candidates = deduplicate_events(raw_candidates)
+    candidates = {event["id"]: event for event in deduped_candidates}
     cutoff = NOW - timedelta(hours=CONFIG.get("lookback_hours", 168))
     new_events = []
     stale_count = 0
@@ -404,7 +433,8 @@ def main():
                 significant_sent += 1
             else:
                 print("Significant alert rate limit reached; remaining items stay in dashboard history.")
-    all_events = sorted(old_events + new_events, key=lambda item: item.get("published_at", ""), reverse=True)
+    all_events = deduplicate_events(old_events + new_events)
+    all_events = sorted(all_events, key=lambda item: item.get("published_at", ""), reverse=True)
     all_events = all_events[:SETTINGS.get("max_events", CONFIG.get("max_events", 500))]
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     payload = {
@@ -417,7 +447,8 @@ def main():
             "feed_status": feed_stats,
             "errors": rss_errors + sec_errors,
             "new_events_this_run": len(new_events),
-            "candidates_this_run": len(candidates),
+            "candidates_this_run": len(raw_candidates),
+            "deduplicated_candidates": len(raw_candidates) - len(deduped_candidates),
             "stale_candidates_ignored": stale_count,
             "last_run_status": "partial" if rss_errors or sec_errors else "ok"
         },
