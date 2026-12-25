@@ -1,79 +1,96 @@
 # Market Impact Monitor
 
-A personal, evidence-led monitoring dashboard for:
+A free, rule-based investment event monitor for:
 
 - Vanguard FTSE All-World UCITS ETF (VWCE, ISIN IE00BK5BQT80)
 - ASML Holding (ASML)
 - Taiwan Semiconductor Manufacturing Company (TSMC)
 - Applied Materials (AMAT)
 
-The project uses GitHub Actions for scheduled collection, GitHub Pages for an Android-installable PWA dashboard, a JSON event history committed to the repository, and optional ntfy / Telegram push delivery. An optional OpenAI-compatible API can provide structured AI assessments. Without an AI key, the app clearly labels its output as preliminary rule-based screening.
+## What it does
 
-## Important reliability boundary
+- Runs automatically about every 30 minutes using GitHub Actions (GitHub may delay scheduled jobs).
+- Collects news discovery results from Google News RSS queries covering each company, official-domain searches, policy/regulatory topics, established financial media and semiconductor industry themes.
+- Retrieves recent SEC EDGAR filing records for ASML, TSMC and Applied Materials.
+- Uses transparent, inspectable keyword rules to classify event categories, source quality, direction and screening priority.
+- Stores event history in web/data.json (a JSON file committed to this repository; not a separate database).
+- Sends Critical and Significant alerts to ntfy and/or Telegram; routine items go to the daily digest.
+- Publishes a mobile-friendly Progressive Web App through GitHub Pages.
 
-This is a personal research aid, not a financial data terminal. Google News RSS is used as a discovery layer, not treated as a primary source. SEC filing records link to SEC documents. Always open the original publisher/source and verify important facts. A headline keyword score is not a forecast or investment recommendation. Free-tier feeds, GitHub scheduled workflows, and AI APIs have availability/rate limits; scheduled GitHub Actions can be delayed.
+## Cost
 
-## Deploy (free-tier target)
+The application uses no paid AI API and does not require an AI key. GitHub Actions, GitHub Pages and ntfy have free usage options subject to their current plan limits and policies. There is no guarantee that third-party free tiers or scheduled job availability will remain unchanged.
 
-1. Create a **public** GitHub repository named `market-impact-monitor` (GitHub Pages is available for free on public repositories).
-2. Upload/push the complete contents of this folder to the repository's `main` branch.
-3. In repository Settings → Pages, choose **GitHub Actions** as the build/deployment source.
-4. In Settings → Secrets and variables → Actions, add the secrets below.
-5. In Settings → Actions → General, allow workflows to read and write repository contents (the monitor commits `web/data.json`).
-6. Run Actions → **Market news monitor** → Run workflow once.
-7. Wait for **Deploy dashboard to GitHub Pages** to complete. The Pages URL appears in the deployment job. Open it in Chrome on Android → menu → Add to Home screen / Install app.
+## Reliability boundaries — read this
 
-### Required repository secret
+This is a screening and research aid, not an investment adviser, financial terminal, price forecast or buy/sell signal.
 
-- `SEC_USER_AGENT`: identify the app and provide a monitored contact email, e.g. `MarketImpactMonitor contact your-email@example.com`. SEC asks automated clients to identify themselves. Replace the example with your own contact email.
+- Google News RSS is a discovery layer. It is not the original publisher and can omit, delay, duplicate or misattribute information.
+- SEC filing metadata is a primary-source record, but a filing form alone does not tell you whether the disclosure is good or bad.
+- Publisher quality is a coarse domain classification, not a fact-check.
+- Impact scores prioritise manual review. They are not probabilities, expected returns or calibrated estimates of share-price impact.
+- Direction is inferred from explicit headline/summary phrases; neutral or ambiguous items remain uncertain.
+- The system does not fetch full article text, verify every claim, calculate valuation effects or compare information with market expectations.
+- VWCE coverage includes ETF/index/provider and broad global-market themes. It does not yet download the current official ETF holdings file and perform constituent-level look-through. A broad market event may be relevant to VWCE without being directly attributable to the fund.
+- SEC monitoring currently covers the three US-registered issuer filing records listed in monitor/config.json; it is not complete coverage of every exchange, regulator or filing jurisdiction.
+- Scheduled GitHub workflows may be delayed or temporarily unavailable. Notifications are best-effort, not guaranteed emergency alerts.
 
-### Choose one notification service
+Always open the collected source, verify the original disclosure and assess whether the information is new and already reflected in market prices.
 
-**ntfy (simple Android push):** install the ntfy Android app, subscribe to a long, hard-to-guess private topic, and set:
-- `NTFY_TOPIC`: your topic name (keep it private; anyone who knows it may be able to publish/subscribe depending on topic settings).
-- `NTFY_TOKEN`: optional if using an ntfy account/access token.
+## Screening methodology
 
-**Telegram:** create a bot with BotFather, start a private chat with it, obtain your chat ID, and set:
-- `TELEGRAM_BOT_TOKEN`
-- `TELEGRAM_CHAT_ID`
+Each newly detected event is assessed using:
 
-Never put any token in source code or `web/data.json`.
+1. Exposure match: exact company / fund / sector terms associate the item with one or more monitored holdings. Ticker matching uses word boundaries to reduce accidental matches.
+2. Event categories: explicit phrases identify geopolitical/export-control, operational disruption, earnings/guidance, capital/capacity, demand/orders, legal/regulatory, technology and fund/index events.
+3. Source-quality bonus: official company/regulator domains receive the highest source bonus; established financial media and specialist industry media receive smaller bonuses; unknown and aggregator domains receive no bonus.
+4. Impact score: a deterministic prioritisation heuristic based on the strongest matched category, source-quality bonus and multiple-category corroboration.
+5. Direction: positive, negative, mixed or uncertain based on explicit phrases. This is not a forecast.
+6. Evidence confidence: a coarse measure of source category and collected description completeness, not a probability that the event will move a stock.
 
-### Optional AI assessment
+Default severity thresholds:
+- Critical: score ≥78
+- Significant: score ≥52
+- Routine: score <52
 
-Set:
-- `AI_API_KEY` (repository secret)
-- `AI_BASE_URL` (repository variable; defaults to `https://api.openai.com/v1`)
-- `AI_MODEL` (repository variable; defaults to `gpt-4o-mini`)
+These thresholds are configurable in monitor/settings.json. Significant notifications are capped per run to avoid notification bursts; all collected items remain in dashboard history. Critical alerts are not subject to that cap.
 
-Use a provider/model whose terms and free-tier limits you have checked. The code sends only candidate news items with preliminary scores of at least 35 for AI review. If the provider is unavailable, the event remains marked as rule-based preliminary screening. AI output is not treated as verified fact.
+## Setup and operations
 
-## Monitoring cadence and alerts
+1. Use a public repository if you want GitHub Pages on the free GitHub plan.
+2. In Settings → Pages, select GitHub Actions as the deployment source.
+3. In Settings → Actions → General, allow workflows to read and write repository contents (the monitor commits web/data.json).
+4. Add repository secret SEC_USER_AGENT with a real contact email, e.g. MarketImpactMonitor contact you@example.com.
+5. Add NTFY_TOPIC for Android ntfy delivery. Use a long, hard-to-guess topic and do not publish it. NTFY_TOKEN is optional if your ntfy setup requires authentication.
+6. Optionally add Telegram secrets TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID.
+7. Run Actions → Market news monitor → Run workflow once.
+8. Check Actions → Monitor quality checks and ensure the tests pass.
+9. Check web/data.json for system.last_run_status, feed health and collection warnings.
+10. Open the GitHub Pages URL. On Android Chrome, use the browser menu → Install app / Add to Home screen.
 
-- The scheduled workflow runs twice per hour, approximately every 30 minutes. GitHub may delay scheduled jobs.
-- `monitor/settings.json` documents intended alert preferences and cadence. Change the workflow cron in `.github/workflows/monitor.yml` to change actual cadence.
-- Critical and significant notifications are sent immediately when a new event is detected, provided a notification secret is configured.
-- Routine events are included in the daily digest workflow (07:00 UTC), provided a notification secret is configured.
-- Alert severity defaults: Critical ≥70; Significant ≥40; Routine <40. These are screening thresholds, not calibrated financial risk probabilities.
-- Existing event IDs are used to avoid repeat alerts. Event history is capped at 300 entries by default.
+### Secrets
 
-## Android installation
+- SEC_USER_AGENT: required for SEC access etiquette; include a monitored contact email.
+- NTFY_TOPIC: optional notification topic.
+- NTFY_TOKEN: optional ntfy access token.
+- TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID: optional Telegram delivery.
 
-This is a Progressive Web App (PWA), not a Play Store APK. Open the published HTTPS Pages URL in Chrome on Android and choose Install app or Add to Home screen. Push alerts are delivered by ntfy or Telegram, not by browser web-push. The PWA dashboard refreshes its event feed when opened/refreshed; the backend runs independently.
+Never put secrets in source files, commits, screenshots or web/data.json.
 
-## Data sources and limitations
+## Schedule
 
-- SEC EDGAR submissions API for ASML, TSMC and Applied Materials filings.
-- Google News RSS search feeds as a discovery layer for the four holdings and semiconductor-sector themes. The displayed publisher/credibility must be checked against the original article.
-- Add official company IR RSS feeds and government/regulator feeds in `monitor/config.json` as you validate their stable URLs.
-- VWCE is an ETF share class; this first version monitors news discovery around the ETF and Vanguard, not a full constituents-level look-through or live NAV/price feed.
+- Monitor: cron 7,37 * * * * (roughly every 30 minutes).
+- Routine digest: cron 0 7 * * * (07:00 UTC).
+- Change the cron expressions in .github/workflows/monitor.yml and .github/workflows/daily-digest.yml to change cadence.
+
+## Android and notifications
+
+The dashboard is a Progressive Web App, not a native APK. Open its HTTPS GitHub Pages URL in Chrome on Android and choose Install app / Add to Home screen. Push alerts are delivered by ntfy or Telegram, not browser web-push. Dashboard notification controls are stored locally on the current device; actual server-side alert settings live in monitor/settings.json.
 
 ## Local test
 
-```bash
-cd monitor
-python -m pip install -r requirements.txt
-SEC_USER_AGENT='MarketImpactMonitor contact your-email@example.com' python monitor.py
-```
+Run: python -m pip install -r monitor/requirements.txt
+Then: SEC_USER_AGENT='MarketImpactMonitor contact you@example.com' python monitor/monitor.py
+Then: python -m unittest discover -s tests -v
 
-The output is written to `web/data.json`.
+The monitor writes web/data.json. The test suite checks matching, source classification and basic scoring behavior.
