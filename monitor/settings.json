@@ -1,7 +1,17 @@
 {
-  "alerts": {"critical": true, "significant": true, "routine_daily_digest": true},
+  "alerts": {
+    "critical": true,
+    "significant": true,
+    "routine_daily_digest": true
+  },
   "check_interval_minutes": 30,
   "daily_digest_utc_hour": 7,
   "timezone": "Europe/Madrid",
-  "max_events": 300
+  "max_events": 500,
+  "screening": {
+    "critical_threshold": 78,
+    "significant_threshold": 52,
+    "minimum_confidence_display": 0,
+    "ai_api_enabled": false
+  }
 }
