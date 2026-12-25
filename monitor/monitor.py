@@ -130,7 +130,8 @@ def title_similarity(left, right):
         return 1.0
     ta, tb = set(a.split()), set(b.split())
     overlap = len(ta & tb) / max(1, len(ta | tb))
-    return max(SequenceMatcher(None, a, b).ratio(), overlap)
+    ratio = SequenceMatcher(None, a, b).ratio()
+    return max(overlap, ratio if ratio >= 0.92 else 0.0)
 
 def deduplicate_events(events):
     # Prefer primary disclosures, then established media, then specialist outlets.
