@@ -285,7 +285,10 @@ def assess_event(event):
     if event.get("summary") and len(event["summary"]) > 180:
         confidence += 5
     confidence = min(75, confidence)
-    severity = "CRITICAL" if score >= 78 else "SIGNIFICANT" if score >= 52 else "ROUTINE"
+    thresholds = SETTINGS.get("screening", {})
+    critical_threshold = int(thresholds.get("critical_threshold", 78))
+    significant_threshold = int(thresholds.get("significant_threshold", 52))
+    severity = "CRITICAL" if score >= critical_threshold else "SIGNIFICANT" if score >= significant_threshold else "ROUTINE"
     return {
         "impact_score": score,
         "severity": severity,
