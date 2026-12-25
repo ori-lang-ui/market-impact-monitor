@@ -2,7 +2,8 @@
   "alerts": {
     "critical": true,
     "significant": true,
-    "routine_daily_digest": true
+    "routine_daily_digest": true,
+    "max_significant_notifications_per_run": 5
   },
   "check_interval_minutes": 30,
   "daily_digest_utc_hour": 7,
