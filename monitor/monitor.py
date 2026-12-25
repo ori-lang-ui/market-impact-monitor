@@ -107,8 +107,10 @@ def normalized_title(title):
     return re.sub(r"\\s+", " ", title).strip()
 
 def canonical_url(url):
+    if not url or not str(url).strip():
+        return ""
     try:
-        parts = urlsplit((url or "").strip())
+        parts = urlsplit(str(url).strip())
         host = parts.netloc.lower().removeprefix("www.")
         path = re.sub(r"/+$", "", parts.path) or "/"
         ignored = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid", "ocid", "ref"}
