@@ -1,0 +1,56 @@
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "monitor"))
+import monitor
+
+
+class MonitorRulesTests(unittest.TestCase):
+    def test_company_ticker_uses_word_boundaries(self):
+        self.assertIn("AMAT", monitor.match_investments("AMAT announced a new product"))
+        self.assertNotIn("AMAT", monitor.match_investments("small materials supplier"))
+
+    def test_semiconductor_geopolitical_event_matches_relevant_holdings(self):
+        matched = monitor.match_investments("Taiwan Strait tensions threaten semiconductor supply chain")
+        self.assertIn("TSMC", matched)
+        self.assertIn("ASML", matched)
+        self.assertIn("AMAT", matched)
+
+    def test_primary_source_is_identified(self):
+        quality, note, bonus = monitor.source_quality("sec.gov")
+        self.assertEqual(quality, "Primary")
+        self.assertGreater(bonus, 0)
+
+    def test_export_control_news_is_significant_for_established_media(self):
+        event = {
+            "title": "New semiconductor export control restrictions announced",
+            "summary": "New restrictions apply to advanced chipmaking equipment.",
+            "url": "https://www.reuters.com/world/example",
+            "publisher": "reuters.com",
+            "source_type": "News discovery feed",
+            "symbols": ["ASML", "AMAT"]
+        }
+        result = monitor.assess_event(event)
+        self.assertEqual(result["severity"], "SIGNIFICANT")
+        self.assertEqual(result["direction"], "negative")
+        self.assertIn("geopolitical_or_export_control", [x["category"] for x in result["matched_signals"]])
+
+    def test_low_information_headline_is_not_overstated(self):
+        event = {
+            "title": "Company shares trade higher in afternoon session",
+            "summary": "Market commentary.",
+            "url": "https://example.com/story",
+            "publisher": "example.com",
+            "source_type": "News discovery feed",
+            "symbols": ["ASML"]
+        }
+        result = monitor.assess_event(event)
+        self.assertEqual(result["severity"], "ROUTINE")
+        self.assertEqual(result["direction"], "uncertain")
+        self.assertLessEqual(result["impact_score"], 20)
+
+
+if __name__ == "__main__":
+    unittest.main()
