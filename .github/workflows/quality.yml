@@ -1,0 +1,25 @@
+name: Monitor quality checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - "monitor/**"
+      - "tests/**"
+      - ".github/workflows/quality.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r monitor/requirements.txt
+      - name: Compile Python files
+        run: python -m py_compile monitor/monitor.py monitor/digest.py tests/test_monitor.py
+      - name: Run screening tests
+        run: python -m unittest discover -s tests -v
