@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:00:44.376651+00:00",
+  "updated_at": "2026-12-26T00:55:27.435207+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 11
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 10
       },
       {
         "name": "Applied Materials official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -89,9 +89,9 @@
     ],
     "errors": [],
     "new_events_this_run": 37,
-    "candidates_this_run": 143,
-    "deduplicated_candidates": 87,
-    "unique_candidates_this_run": 56,
+    "candidates_this_run": 147,
+    "deduplicated_candidates": 88,
+    "unique_candidates_this_run": 59,
     "historical_records_before_pruning": 305,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
