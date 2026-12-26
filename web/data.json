@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:03:18.505196+00:00",
+  "updated_at": "2026-12-26T11:33:41.526988+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 35,
+    "new_events_this_run": 33,
     "candidates_this_run": 145,
     "deduplicated_candidates": 89,
     "unique_candidates_this_run": 56,
-    "historical_records_before_pruning": 307,
+    "historical_records_before_pruning": 306,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
