@@ -1,117 +1,100 @@
 {
-  "updated_at": "2026-12-26T15:35:12.096868+00:00",
+  "updated_at": "2026-12-26T16:06:16.652663+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
-    "rss_feeds_ok": 0,
+    "rss_feeds_ok": 16,
     "rss_feeds_total": 16,
     "feed_status": [
       {
         "name": "ASML company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 8
       },
       {
         "name": "ASML official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "TSMC company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 12
       },
       {
         "name": "TSMC official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Applied Materials company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 8
       },
       {
         "name": "Applied Materials official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "VWCE and Vanguard fund news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Semiconductor export controls and regulation",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 13
       },
       {
         "name": "US BIS official policy search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "European Commission technology and trade policy",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Taiwan official semiconductor and industrial policy",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Reuters semiconductor sector coverage",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 1
       },
       {
         "name": "Financial Times semiconductor sector coverage",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Semiconductor industry capacity and demand",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 2
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       }
     ],
-    "errors": [
-      "ASML company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=ASML+OR+%22EUV+lithography%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "ASML official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aasml.com%2Fen%2Fnews+OR+site%3Aasml.com%2Fen%2Finvestors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 50",
-      "TSMC company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=TSMC+OR+%22Taiwan+Semiconductor+Manufacturing%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error response",
-      "TSMC official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Atsmc.com+news+OR+investor+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Applied Materials company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Applied+Materials%22+semiconductor+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Applied Materials official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aappliedmaterials.com+news+OR+investors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'",
-      "VWCE and Vanguard fund news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=VWCE+OR+%22Vanguard+FTSE+All-World%22+OR+%22FTSE+All-World+UCITS%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many",
-      "Vanguard and FTSE Russell official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Avanguard.co.uk+FTSE+All-World+OR+site%3Aftserussell.com+All-World+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('to",
-      "Semiconductor export controls and regulation: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+export+controls+OR+chip+equipment+export+restriction+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many ",
-      "US BIS official policy search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Abis.gov+semiconductor+OR+advanced+computing+export+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
-      "European Commission technology and trade policy: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aec.europa.eu+semiconductor+OR+chips+OR+export+controls+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 ",
-      "Taiwan official semiconductor and industrial policy: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Agov.tw+semiconductor+OR+TSMC+OR+chip+industry+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error res",
-      "Reuters semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Areuters.com+semiconductor+OR+ASML+OR+TSMC+OR+%22Applied+Materials%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('",
-      "Financial Times semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aft.com+semiconductor+OR+ASML+OR+TSMC+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Semiconductor industry capacity and demand: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+fab+capacity+OR+wafer+equipment+orders+OR+chip+demand+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many",
-      "Taiwan Strait and semiconductor supply chain risk: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Taiwan+Strait+OR+Taiwan+earthquake+semiconductor+supply+chain+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 e"
-    ],
-    "new_events_this_run": 1,
-    "candidates_this_run": 95,
-    "deduplicated_candidates": 82,
-    "unique_candidates_this_run": 13,
-    "historical_records_before_pruning": 275,
+    "errors": [],
+    "new_events_this_run": 34,
+    "candidates_this_run": 144,
+    "deduplicated_candidates": 89,
+    "unique_candidates_this_run": 55,
+    "historical_records_before_pruning": 308,
     "stale_candidates_ignored": 12,
-    "last_run_status": "partial"
+    "last_run_status": "ok"
   },
   "events": [
     {
