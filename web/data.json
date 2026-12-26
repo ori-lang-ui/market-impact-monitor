@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:03:49.914077+00:00",
+  "updated_at": "2026-12-26T12:46:42.240754+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 7
+        "items_matched": 8
       },
       {
         "name": "ASML official-domain search",
@@ -88,15 +88,68 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 33,
-    "candidates_this_run": 144,
+    "new_events_this_run": 34,
+    "candidates_this_run": 145,
     "deduplicated_candidates": 89,
-    "unique_candidates_this_run": 55,
-    "historical_records_before_pruning": 306,
+    "unique_candidates_this_run": 56,
+    "historical_records_before_pruning": 307,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "9277f669e728920abcd0a9fa",
+      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML) - Seeking Alpha",
+      "summary": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML) Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjNlTHBSc3pnb0ljNWNmMTN0akhnbUtmQVhPcnhqdG9lVjlLYjJHdHlBeUNsN25sVEVDYzZlRHBUSDFseENLUXB3b3Rsa3V6RlhQbXRoUDdDbUR6T3NERmE3S0Vqdm5JZFU4OGNrU3ZPNnBoNUNET2NXRkxZT1MwRzlNZGN0V3RpS19qcVd4T2RZdzhLYWFBYkVXREZSbV83UENxaFlDdw?oc=5",
+      "published_at": "2026-12-26T12:11:19+00:00",
+      "publisher": "seekingalpha.com",
+      "publisher_name": "Seeking Alpha",
+      "source_type": "News discovery feed",
+      "source_feed": "ASML company and market news",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "chip controls"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML) Seeking Alpha",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-26T12:46:42.240754+00:00"
+    },
     {
       "id": "708abf63e60422e4dd5a6909",
       "title": "US Semiconductor Export Control Act Slows China's AI Chase… US Lead Could Widen by 2.5 Months - BigGo Finance",
