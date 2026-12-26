@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:55:27.435207+00:00",
+  "updated_at": "2026-12-26T01:54:54.899486+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 7
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -88,15 +88,68 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 37,
+    "new_events_this_run": 39,
     "candidates_this_run": 147,
     "deduplicated_candidates": 88,
     "unique_candidates_this_run": 59,
-    "historical_records_before_pruning": 305,
+    "historical_records_before_pruning": 307,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "15407111176e978778fdab17",
+      "title": "Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027 - TradingView",
+      "summary": "Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN00wTVplTmNuSUdselliYXYtTnNyaFJBYXRRaVE1ODdCZnZwTlk0Ym1YeDNxeURMVV9aMlRhT0d1SDNFRnp5dGx1ZFN5UE03Q3ViM1E4SU4tMHhoTmhTYXczOHZBcG84SmZqOW5UdFpaZ0p6UzNQV3l0a3gwbWpWVjZwTTNBMk5oa3pmem40Wjd0U0JKMDQxd0ZEeFlDUFRKdmFickpKTXd4YzRGZ18yeTRhZS1ycUtHTkdvRVJ1NG1xVWxzempJOTRfVi03eGNhWFl6RzlRemF1a0lfMUZQYWE2UWFpdw?oc=5",
+      "published_at": "2026-12-26T01:00:00+00:00",
+      "publisher": "tradingview.com",
+      "publisher_name": "TradingView",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 28,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "technology_or_product",
+          "matched_terms": [
+            "2nm"
+          ],
+          "weight": 20
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027 TradingView",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 28,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: technology_or_product",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-26T01:54:54.899486+00:00"
+    },
     {
       "id": "53ce3a39cb6121e34a162e3f",
       "title": "China warns of impact of tighter US semiconductor export controls - سانا",
