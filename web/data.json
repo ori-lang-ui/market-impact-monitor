@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:39:05.453655+00:00",
+  "updated_at": "2026-12-27T21:32:32.913561+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 11
       },
       {
         "name": "US BIS official policy search",
@@ -89,9 +89,9 @@
     ],
     "errors": [],
     "new_events_this_run": 32,
-    "candidates_this_run": 150,
+    "candidates_this_run": 149,
     "deduplicated_candidates": 90,
-    "unique_candidates_this_run": 60,
+    "unique_candidates_this_run": 59,
     "historical_records_before_pruning": 311,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
