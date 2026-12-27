@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:03:44.193618+00:00",
+  "updated_at": "2026-12-27T18:42:49.495250+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 8
       },
       {
         "name": "ASML official-domain search",
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 12
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 8
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 7
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 11
+        "items_matched": 10
       },
       {
         "name": "US BIS official policy search",
@@ -89,8 +89,8 @@
     ],
     "errors": [],
     "new_events_this_run": 31,
-    "candidates_this_run": 147,
-    "deduplicated_candidates": 91,
+    "candidates_this_run": 144,
+    "deduplicated_candidates": 88,
     "unique_candidates_this_run": 56,
     "historical_records_before_pruning": 310,
     "stale_candidates_ignored": 12,
