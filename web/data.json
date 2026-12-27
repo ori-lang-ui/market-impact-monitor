@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:04:50.255994+00:00",
+  "updated_at": "2026-12-27T22:38:16.410509+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 10
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 13
       },
       {
         "name": "US BIS official policy search",
@@ -88,15 +88,125 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 29,
-    "candidates_this_run": 141,
-    "deduplicated_candidates": 88,
-    "unique_candidates_this_run": 53,
-    "historical_records_before_pruning": 308,
+    "new_events_this_run": 33,
+    "candidates_this_run": 151,
+    "deduplicated_candidates": 91,
+    "unique_candidates_this_run": 60,
+    "historical_records_before_pruning": 312,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "67eb2cd1e411d2407ce0a236",
+      "title": "Trump Won't Sign Semiconductor Export Control Bill to China - 조선일보",
+      "summary": "Trump Won't Sign Semiconductor Export Control Bill to China 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2dqcGEyeHEySFpiZTZ5LUxzOXFPbm1QUjJVYmE4NzJTb0NUQkc3bUprb0s5b05xRVVuYU5sTk1NYXM1eGNXT1lkcUVUdWNuajdtbGVPQ3RSSWx3Wlg0aEJHQ3g3S1hqNkJrelNXWEk5QUhzaTBZVW1ZUXBjV2pxUTg0ck4?oc=5",
+      "published_at": "2026-12-27T22:18:45+00:00",
+      "publisher": "chosun.com",
+      "publisher_name": "조선일보",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Trump Won't Sign Semiconductor Export Control Bill to China 조선일보",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-27T22:38:16.410509+00:00"
+    },
+    {
+      "id": "4fa48413e2eb77391fdc9f5a",
+      "title": "Trump Declines to Sign Advanced Semiconductor Export Control Bill Targeting China, but Allows It to Become Law Without Signature - BigGo Finance",
+      "summary": "Trump Declines to Sign Advanced Semiconductor Export Control Bill Targeting China, but Allows It to Become Law Without Signature BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVENTWG14enpRMURXbDJqVlVnekhEY1BNVHRUTUdLVnVlRDA3UWVzenNtMlhnUENQNE1uS1RqVnEybXpqa2VNRkNFUXZ1bjZKTGpTMkpkZ1k2eGJ3cFUtOXFhVW56MVFrckoxQTRfSEhsMkpsNFE?oc=5",
+      "published_at": "2026-12-27T22:05:44+00:00",
+      "publisher": "finance.biggo.com",
+      "publisher_name": "BigGo Finance",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Trump Declines to Sign Advanced Semiconductor Export Control Bill Targeting China, but Allows It to Become Law Without Signature BigGo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-27T22:38:16.410509+00:00"
+    },
     {
       "id": "9277f669e728920abcd0a9fa",
       "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML) - Seeking Alpha",
