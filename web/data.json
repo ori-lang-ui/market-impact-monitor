@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:42:45.809800+00:00",
+  "updated_at": "2026-12-27T09:37:42.215226+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 9
       },
       {
         "name": "Applied Materials official-domain search",
@@ -89,9 +89,9 @@
     ],
     "errors": [],
     "new_events_this_run": 33,
-    "candidates_this_run": 150,
-    "deduplicated_candidates": 90,
-    "unique_candidates_this_run": 60,
+    "candidates_this_run": 149,
+    "deduplicated_candidates": 91,
+    "unique_candidates_this_run": 58,
     "historical_records_before_pruning": 311,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
@@ -5420,7 +5420,7 @@
     {
       "id": "ff4c7018ad3885377f9fc34a",
       "title": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation (VHYA.L) - Yahoo Finance Singapore",
-      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation (VHYA.L) Yahoo Finance Singapore",
+      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation (VHYG.L) holdings Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15YmFhV2tvWGt0blYwc3pfYmgzNlhJOG5ZdnVDRkIwT0Z5eXpOMllJaW1wTER6ZTBMakV1TVZ0Y0ZRdlZPZldvNzVmSXZhWGsyQjk1WA?oc=5",
       "published_at": "2026-12-23T00:08:05+00:00",
       "publisher": "sg.finance.yahoo.com",
