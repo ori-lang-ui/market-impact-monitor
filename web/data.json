@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T22:38:16.410509+00:00",
+  "updated_at": "2026-12-27T23:31:15.681836+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
-    "rss_feeds_ok": 16,
+    "rss_feeds_ok": 15,
     "rss_feeds_total": 16,
     "feed_status": [
       {
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 9
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 13
+        "items_matched": 12
       },
       {
         "name": "US BIS official policy search",
@@ -78,8 +78,8 @@
       },
       {
         "name": "Semiconductor industry capacity and demand",
-        "status": "ok",
-        "items_matched": 3
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -87,14 +87,16 @@
         "items_matched": 0
       }
     ],
-    "errors": [],
-    "new_events_this_run": 33,
-    "candidates_this_run": 151,
-    "deduplicated_candidates": 91,
-    "unique_candidates_this_run": 60,
+    "errors": [
+      "Semiconductor industry capacity and demand: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+fab+capacity+OR+wafer+equipment+orders+OR+chip+demand+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many"
+    ],
+    "new_events_this_run": 31,
+    "candidates_this_run": 146,
+    "deduplicated_candidates": 87,
+    "unique_candidates_this_run": 59,
     "historical_records_before_pruning": 312,
     "stale_candidates_ignored": 12,
-    "last_run_status": "ok"
+    "last_run_status": "partial"
   },
   "events": [
     {
