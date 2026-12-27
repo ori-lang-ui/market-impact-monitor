@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:06:52.683757+00:00",
+  "updated_at": "2026-12-27T20:39:05.453655+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "ASML official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 12
       },
       {
         "name": "US BIS official policy search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 31,
-    "candidates_this_run": 147,
+    "new_events_this_run": 32,
+    "candidates_this_run": 150,
     "deduplicated_candidates": 90,
-    "unique_candidates_this_run": 57,
-    "historical_records_before_pruning": 310,
+    "unique_candidates_this_run": 60,
+    "historical_records_before_pruning": 311,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -8607,7 +8607,7 @@
     {
       "id": "24e3a5091e02d62d1542545c",
       "title": "ASML says MATCH Act won’t immediately change operations, plans 30% DUV capacity increase - Cryptonews.net",
-      "summary": "ASML says MATCH Act won’t immediately change operations, plans 30% DUV capacity increase Cryptonews.net",
+      "summary": "ASML says MATCH Act won't immediately change operations, plans 30% DUV capacity increase Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPb01CY2JNVDEzcm1hTmx2YnhVVXNsZkl1QmZkZFJkUWhvTjd1dDlOZldVbzRzYmlkNVp5OERLelZEVk1VSVdfOTVsQ21sQmtFNno1ZWdkdw?oc=5",
       "published_at": "2026-12-22T07:45:06+00:00",
       "publisher": "cryptonews.net",
