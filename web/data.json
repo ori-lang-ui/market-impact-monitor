@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:02:03.012992+00:00",
+  "updated_at": "2026-12-28T01:00:11.199886+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 14
       },
       {
         "name": "TSMC official-domain search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 33,
-    "candidates_this_run": 151,
+    "new_events_this_run": 34,
+    "candidates_this_run": 153,
     "deduplicated_candidates": 90,
-    "unique_candidates_this_run": 61,
-    "historical_records_before_pruning": 314,
+    "unique_candidates_this_run": 63,
+    "historical_records_before_pruning": 316,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -259,6 +259,59 @@
         ]
       },
       "detected_at": "2026-12-27T22:38:16.410509+00:00"
+    },
+    {
+      "id": "3711da7029cc780cc1e35ed5",
+      "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply - digitimes",
+      "summary": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply digitimes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREw4ZXhCQUxGb1JoS2xrdEZrc0Q3LXl1UUEtU0RSLWZBM25tNmRFeGxLZGI4XzlxWGpxTG8zYVd4SklCaTlLR0c0TERrQXBkcG1POEdBUEFnZlRSakVlT3ZrU0xsWXBBYnZZU1dfd1EzQXMxcXlsTWtwSUo5dF9IOHFMQ19tR282a3c?oc=5",
+      "published_at": "2026-12-27T16:05:00+00:00",
+      "publisher": "digitimes.com",
+      "publisher_name": "digitimes",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Industry media",
+      "source_quality_note": "Specialist semiconductor / technology publisher",
+      "impact_score": 35,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 50,
+      "matched_signals": [
+        {
+          "category": "technology_or_product",
+          "matched_terms": [
+            "2nm"
+          ],
+          "weight": 20
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply digitimes",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 35,
+        "confidence_0_100": 50,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: technology_or_product",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-28T01:00:11.199886+00:00"
     },
     {
       "id": "9277f669e728920abcd0a9fa",
