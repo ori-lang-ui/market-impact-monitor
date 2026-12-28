@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:48:29.935243+00:00",
+  "updated_at": "2026-12-28T19:47:51.857416+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -257,6 +257,61 @@
         ]
       },
       "detected_at": "2026-12-28T14:03:32.206222+00:00"
+    },
+    {
+      "id": "29082603d8bb755d2ec898e9",
+      "title": "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% - BigGo Finance",
+      "summary": "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQjhWRHFjRjJ1YU9JZ0F1Xy1HTWxMYkVzMVRWZ1BtYUZ0eUtrN1phWVBlNWNIOVIzZVpuQWphcVBtT1ZWUVMxcXZ1QVVGVU94Uk1DT3JrckNtaVVzdS1VVFVwNU56aXluNDhoc1RfSHVJNlhsd0E?oc=5",
+      "published_at": "2026-12-28T08:35:00+00:00",
+      "publisher": "finance.biggo.com",
+      "publisher_name": "BigGo Finance",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% BigGo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-28T19:47:51.857416+00:00"
     },
     {
       "id": "8a3b0a4db42d7ee7f8e0d13d",
