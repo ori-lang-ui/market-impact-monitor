@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:51:24.710533+00:00",
+  "updated_at": "2026-12-28T17:45:41.966461+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 8
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 11
+        "items_matched": 10
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -88,10 +88,10 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 29,
-    "candidates_this_run": 157,
-    "deduplicated_candidates": 90,
-    "unique_candidates_this_run": 67,
+    "new_events_this_run": 28,
+    "candidates_this_run": 155,
+    "deduplicated_candidates": 91,
+    "unique_candidates_this_run": 64,
     "historical_records_before_pruning": 323,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
@@ -149,6 +149,61 @@
         ]
       },
       "detected_at": "2026-12-28T14:54:23.806675+00:00"
+    },
+    {
+      "id": "fd4b91811c5756b563431885",
+      "title": "Trump warns of World War III over proposed US chip export restrictions - Kursiv Media Узбекистан",
+      "summary": "Trump warns of World War III over proposed US chip export restrictions Kursiv Media Узбекистан",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YS3lfU1VXcjNPa21QdDJsV1ZlMUc2Y1dyQm9TWDE0eU1BVVExQWZHSTVUWGJXQUhXWU1xTEpMTG1SWmk5YWZ6azlTeUFjM1NIcWZKYWUtSTgwR0VOTHQ5aEp3dFF6WFJMeFg2QVZVRlJMRkZC?oc=5",
+      "published_at": "2026-12-28T13:39:37+00:00",
+      "publisher": "uz.kursiv.media",
+      "publisher_name": "Kursiv Media Узбекистан",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export restriction"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Trump warns of World War III over proposed US chip export restrictions Kursiv Media Узбекистан",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-28T17:45:41.966461+00:00"
     },
     {
       "id": "f09691360471c78a5f5a9392",
