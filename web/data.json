@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:48:20.174106+00:00",
+  "updated_at": "2026-12-29T17:44:11.473446+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 0
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
-    "candidates_this_run": 143,
-    "deduplicated_candidates": 84,
+    "new_events_this_run": 16,
+    "candidates_this_run": 142,
+    "deduplicated_candidates": 83,
     "unique_candidates_this_run": 59,
-    "historical_records_before_pruning": 325,
+    "historical_records_before_pruning": 327,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -363,6 +363,61 @@
         ]
       },
       "detected_at": "2026-12-29T05:49:23.355354+00:00"
+    },
+    {
+      "id": "bfd5d80cfd700272e75d68e6",
+      "title": "SIA statement on Congressional passage of semiconductor export control legislation - DQ",
+      "summary": "SIA statement on Congressional passage of semiconductor export control legislation DQ",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbjVxTjlSQ3pzakJxMkU5RlBoNDluZmdtSjFLVE56LWFoZ0dRdTYtRXV6NVdjbmFTdF8yOFI5SXVnSnRxZU5uWXRsSDFOZndOMHZKZTVwTzkweVUxU0c1cUJlTXFSWlBPVzhha3dsb1Blc2xRVGE4dTZZdHlqSlp4Z2ZsRmxJejFRUllGb3JxcTkxTmJGdU85MlQ3NDlnWTEzQi1sZlJEb0ZQaGowVGxpS1Q1Sk9LRTVDcXYxQktnSDNVemdhbWtQazB30gHKAUFVX3lxTE9uNXFOOVJDenNqQnEyRTlGUGg0OW5mZ21KMUtUTnotYWhnR1F1Ni1FdXo1V2NuYVN0XzI4UjlJdWdKdHFlTm5ZdGxIMU5md04wdkplNXBPOTB5VTFTRzVxQmVNcVJaUE9XOGFrd2xvUGVzbFFUYTh1Nll0eWpKWnhnZmxGbEl6MVFSWUZvcnFxOTFOYkZ1TzkyVDc0OWdZMTNCLWxmUkRvRlBoajBUbGlLVDVKT0tFNUNxdjFCS2dIM1V6Z2Fta1BrMHc?oc=5",
+      "published_at": "2026-12-29T02:00:37+00:00",
+      "publisher": "dqindia.com",
+      "publisher_name": "DQ",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "SIA statement on Congressional passage of semiconductor export control legislation DQ",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-29T17:44:11.473446+00:00"
     },
     {
       "id": "1364e43840506a2f65087b9c",
@@ -1117,6 +1172,61 @@
         ]
       },
       "detected_at": "2026-12-28T00:02:03.012992+00:00"
+    },
+    {
+      "id": "e004b5f84724948010155fbd",
+      "title": "Trump and the US AI chip export restrictions - KarloBag.eu",
+      "summary": "Trump and the US AI chip export restrictions KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeDQzc3ZLNW9SdFlCMVBrTmF5aUNjWmg0TE1VbzZCNmJkUkgxdWFBbFhtUnRfeTltXzhfWWRGRURzX0ZwdXUzLXZKQkxSQ3JUQkRpaFZram5WR3hSRzh2bXpEaWdJSlJHYmQweGVjNHhLR3RheGNLNmtuajFQbWtNRGJHaXBFaXpiS2tXRHhxeEgwbzFuUnRqOU1nZVdmdVBZVFZVc2dFRUFzelIxVDJQOUxxc0hwSExGTG1wM2dB?oc=5",
+      "published_at": "2026-12-27T22:29:49+00:00",
+      "publisher": "karlobag.eu",
+      "publisher_name": "KarloBag.eu",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export restriction"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Trump and the US AI chip export restrictions KarloBag.eu",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-29T17:44:11.473446+00:00"
     },
     {
       "id": "67eb2cd1e411d2407ce0a236",
