@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:07:11.165365+00:00",
+  "updated_at": "2026-12-29T23:40:37.654640+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 21
+        "items_matched": 22
       },
       {
         "name": "TSMC official-domain search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 14,
-    "candidates_this_run": 142,
+    "new_events_this_run": 15,
+    "candidates_this_run": 143,
     "deduplicated_candidates": 83,
-    "unique_candidates_this_run": 59,
-    "historical_records_before_pruning": 330,
+    "unique_candidates_this_run": 60,
+    "historical_records_before_pruning": 331,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -1064,6 +1064,59 @@
         ]
       },
       "detected_at": "2026-12-28T19:47:51.857416+00:00"
+    },
+    {
+      "id": "05f79b08d3252d7fe0fb7427",
+      "title": "Intel Foundry Shake-Up: TSMC Proposes Shared Takeover with Chip Giants - TechRepublic",
+      "summary": "Intel Foundry Shake-Up: TSMC Proposes Shared Takeover with Chip Giants TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlZZYlNERDhBMFRDbDBMUFdwbHNuNUNxSEUzZ1JhaWN6TmZXZHBaZjUzVjVIYUdtOFZ0VWVUaXoxYmdkZlNjSkhibUoySVNwaU5sa0N4MXZDMkp6aWlwUDgyZW8xdm9PQV9lbnBrU2p0aTlFd0ozZjdHcjAtR2pRVzRLWHY5QnNTQjFSblp6OVVqdw?oc=5",
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "publisher": "techrepublic.com:2083",
+      "publisher_name": "TechRepublic",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 36,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "corporate_transaction",
+          "matched_terms": [
+            "takeover"
+          ],
+          "weight": 28
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Intel Foundry Shake-Up: TSMC Proposes Shared Takeover with Chip Giants TechRepublic",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 36,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: corporate_transaction",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-29T23:40:37.654640+00:00"
     },
     {
       "id": "8a3b0a4db42d7ee7f8e0d13d",
