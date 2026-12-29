@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:35:08.583895+00:00",
+  "updated_at": "2026-12-29T23:07:11.165365+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 13
       },
       {
         "name": "US BIS official policy search",
