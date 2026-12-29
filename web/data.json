@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:42:50.533175+00:00",
+  "updated_at": "2026-12-29T21:39:40.962202+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "ASML official-domain search",
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 21
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 6
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -89,10 +89,10 @@
     ],
     "errors": [],
     "new_events_this_run": 14,
-    "candidates_this_run": 141,
-    "deduplicated_candidates": 83,
+    "candidates_this_run": 142,
+    "deduplicated_candidates": 84,
     "unique_candidates_this_run": 58,
-    "historical_records_before_pruning": 329,
+    "historical_records_before_pruning": 330,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
