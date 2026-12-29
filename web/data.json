@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:17:11.059795+00:00",
+  "updated_at": "2026-12-29T13:38:01.773146+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -89,8 +89,8 @@
     ],
     "errors": [],
     "new_events_this_run": 17,
-    "candidates_this_run": 146,
-    "deduplicated_candidates": 87,
+    "candidates_this_run": 145,
+    "deduplicated_candidates": 86,
     "unique_candidates_this_run": 59,
     "historical_records_before_pruning": 323,
     "stale_candidates_ignored": 12,
