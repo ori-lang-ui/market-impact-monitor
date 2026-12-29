@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:02:18.399384+00:00",
+  "updated_at": "2026-12-29T05:49:23.355354+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 19
       },
       {
         "name": "TSMC official-domain search",
@@ -89,14 +89,67 @@
     ],
     "errors": [],
     "new_events_this_run": 21,
-    "candidates_this_run": 150,
-    "deduplicated_candidates": 89,
+    "candidates_this_run": 149,
+    "deduplicated_candidates": 88,
     "unique_candidates_this_run": 61,
-    "historical_records_before_pruning": 321,
+    "historical_records_before_pruning": 322,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "014bab8080a88fbb67c1b5c4",
+      "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders - Yahoo Finance",
+      "summary": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWi1BNWpKWWVzdzJyWGVtMDgyZEp4MjFlT0JZWHl6MEhnNjZaYXZGSkFlT2taY3RYc2hXM0tfcWRTbzlLVVlGaDhiMVVKUE1sU1RSWUhKaWYyUzlOU0hzUXVsOFV6QWVQdGlVQUFHSlI0d1VYN1RUN1dfUDBtaXUwRERyOFBxSGZoOFNyQnF1eG1lYU0?oc=5",
+      "published_at": "2026-12-29T03:52:00+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "orders_and_demand",
+          "matched_terms": [
+            "orders"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: orders_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-29T05:49:23.355354+00:00"
+    },
     {
       "id": "1364e43840506a2f65087b9c",
       "title": "TSMC 2nm shortage reportedly forces Nvidia to adjust Feynman GPU design - Crypto Briefing",
