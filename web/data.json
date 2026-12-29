@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:44:11.473446+00:00",
+  "updated_at": "2026-12-29T18:49:49.560806+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 7
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 11
+        "items_matched": 12
       },
       {
         "name": "US BIS official policy search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 16,
-    "candidates_this_run": 142,
-    "deduplicated_candidates": 83,
+    "new_events_this_run": 15,
+    "candidates_this_run": 144,
+    "deduplicated_candidates": 85,
     "unique_candidates_this_run": 59,
-    "historical_records_before_pruning": 327,
+    "historical_records_before_pruning": 328,
     "stale_candidates_ignored": 12,
     "last_run_status": "ok"
   },
@@ -149,6 +149,59 @@
         ]
       },
       "detected_at": "2026-12-29T16:48:20.174106+00:00"
+    },
+    {
+      "id": "aa44780ffa3095dc69e7eeb4",
+      "title": "TSMC Lost 23% in 3 Months. Its January 14 Report Has to Show AI Orders Still Hold - TIKR.com",
+      "summary": "TSMC Lost 23% in 3 Months. Its January 14 Report Has to Show AI Orders Still Hold TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTENqU0xzUUw0TzNjbmJmMXJLd195QnFmNzVaeHE0NUljc0xKYk1Sc0JWN0s3Vk9EUmthVXViLWdtTS1nbU9NT3NOYk1RNGlnQzBfNXZ0SW85QUg1UlVBb0JEalJzWHJZcUlfUFcxSE43NGtYRDFDV1RwMDNzeEY5T3h6MzFBUjVfUDlSMWlyWUtzeDEtNTN4SXRMT2VodEtESVVlSlBuWFU2dw?oc=5",
+      "published_at": "2026-12-29T16:09:36+00:00",
+      "publisher": "tikr.com",
+      "publisher_name": "TIKR.com",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "orders_and_demand",
+          "matched_terms": [
+            "orders"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "TSMC Lost 23% in 3 Months. Its January 14 Report Has to Show AI Orders Still Hold TIKR.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: orders_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-29T18:49:49.560806+00:00"
     },
     {
       "id": "468ee10a31e3083f772bfc2f",
