@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:51:55.261246+00:00",
+  "updated_at": "2026-12-30T07:00:26.405166+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -69,7 +69,7 @@
       {
         "name": "Reuters semiconductor sector coverage",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 0
       },
       {
         "name": "Financial Times semiconductor sector coverage",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 12,
-    "candidates_this_run": 141,
+    "new_events_this_run": 11,
+    "candidates_this_run": 140,
     "deduplicated_candidates": 83,
-    "unique_candidates_this_run": 58,
-    "historical_records_before_pruning": 331,
+    "unique_candidates_this_run": 57,
+    "historical_records_before_pruning": 330,
     "stale_candidates_ignored": 13,
     "last_run_status": "ok"
   },
