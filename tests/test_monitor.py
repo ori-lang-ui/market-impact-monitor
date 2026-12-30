@@ -29,7 +29,7 @@ class MonitorRulesTests(unittest.TestCase):
     def test_robotics_theme_matches_robotics_watchlist(self):
         matched = monitor.match_investments("Warehouse automation and humanoid robot deployments increase")
         self.assertIn("SYM", matched)
-        self.assertIn("FANUC", [x.get("name") for x in monitor.CONFIG["investments"] if x["symbol"] in matched])
+        self.assertIn("6954.T", matched)
         self.assertIn("ISRG", matched)
 
     def test_autonomous_mobility_theme_matches_related_holdings(self):
