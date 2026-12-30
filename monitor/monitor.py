@@ -79,8 +79,154 @@ SIGNALS = {
     }
 }
 
-POSITIVE = ["raises guidance", "strong demand", "record revenue", "record profit", "beats estimates", "capacity expansion", "wins contract", "approval granted", "order growth", "raises forecast", "robotics contract win", "robot deployment", "fda clearance", "regulatory approval granted"]
-NEGATIVE = ["cuts guidance", "weak demand", "misses estimates", "profit warning", "production halted", "export ban", "sanctions", "license revoked", "earthquake", "fire at", "order cancellation", "revenue decline", "recall", "robot malfunction", "robot safety incident", "autonomous vehicle crash", "data center delay"]
+# Sentiment rules are intentionally phrase-based and conservative. They assess the
+# apparent direction of the reported development, not the probability of a share move.
+POSITIVE = [
+    "beats estimates", "beat estimates", "beats expectations", "beat expectations",
+    "exceeds expectations", "exceeded expectations", "tops estimates", "topped estimates",
+    "raises guidance", "raised guidance", "lifts guidance", "lifted guidance",
+    "raises forecast", "raised forecast", "raises outlook", "raised outlook",
+    "upgrades outlook", "upgraded outlook", "upward revision",
+    "record revenue", "record earnings", "record profit", "record sales",
+    "revenue surges", "revenue jumped", "revenue rises", "revenue growth accelerates",
+    "earnings rise", "earnings surge", "profit rises", "profit grows",
+    "margin expansion", "margins improve", "operating margin expands",
+    "free cash flow grows", "cash flow improves",
+    "strong demand", "demand surges", "demand accelerates", "demand exceeds supply",
+    "orders surge", "orders rise", "order growth", "order intake increases",
+    "backlog grows", "backlog rises", "bookings increase", "bookings surge",
+    "wins contract", "wins major contract", "secures contract", "awarded contract",
+    "wins design", "design win", "selected to supply", "new customer win",
+    "customer adoption accelerates", "customer adoption increases",
+    "begins mass production", "starts mass production", "production ramp",
+    "production starts", "successfully launches", "successful launch",
+    "receives approval", "approval granted", "regulatory approval granted",
+    "fda clearance", "cleared by the fda", "receives regulatory clearance",
+    "expands capacity to meet demand", "capacity expansion to meet demand",
+    "shares rally", "shares surge", "shares climb", "stock gains",
+    "price target raised", "analyst upgrade", "analysts upgrade",
+    "raises dividend", "dividend increase", "share buyback", "buyback expanded",
+    "inflows hit a record", "etf inflows rise", "expense ratio cut"
+]
+
+NEGATIVE = [
+    "misses estimates", "missed estimates", "misses expectations", "missed expectations",
+    "fails to meet expectations", "failed to meet expectations",
+    "fails to beat estimates", "failed to beat estimates", "did not beat estimates",
+    "falls short of estimates", "fell short of expectations", "below expectations",
+    "cuts guidance", "cut guidance", "lowers guidance", "lowered guidance",
+    "cuts forecast", "cut forecast", "lowers outlook", "lowered outlook",
+    "profit warning", "revenue warning", "earnings warning",
+    "revenue declines", "revenue declined", "revenue falls", "revenue fell",
+    "earnings decline", "earnings fall", "profit drops", "profit falls",
+    "margin compression", "margins narrow", "margins deteriorate",
+    "free cash flow falls", "cash flow weakens",
+    "weak demand", "demand weakens", "demand slows", "demand slumps",
+    "orders decline", "orders fall", "order intake falls", "bookings decline",
+    "order cancellations", "orders cancelled", "orders canceled",
+    "customers cancel orders", "customer cancellations", "backlog shrinks",
+    "backlog falls", "loses contract", "contract terminated",
+    "customers consider alternatives", "customer considers alternatives",
+    "customers switch to competitors", "customers turn to rivals",
+    "loses market share", "market share loss", "market share declines",
+    "competition intensifies", "faces growing competition", "pricing pressure",
+    "price cuts pressure margins", "customer spending cuts",
+    "hyperscaler capex cuts", "cuts data center spending", "ai spending slows",
+    "export restrictions", "export restriction", "export ban", "export bans",
+    "tightens export controls", "export controls tighten", "export curbs",
+    "ban on exports", "restricts sales to china", "china sales restrictions",
+    "sanctions imposed", "new sanctions", "license revoked", "licence revoked",
+    "production halted", "production halt", "production disrupted",
+    "production disruption", "factory shutdown", "fab shutdown",
+    "supply disruption", "shipment delays", "delays shipments",
+    "delays product launch", "launch delayed", "launch postponed",
+    "regulatory rejection", "approval denied", "approval rejected",
+    "antitrust investigation", "regulatory investigation", "faces investigation",
+    "lawsuit filed", "class action lawsuit", "fined by regulators",
+    "recall announced", "product recall", "safety incident", "robot malfunction",
+    "autonomous vehicle crash", "vehicle deliveries fall", "deliveries decline",
+    "profitability deteriorates", "operating loss widens", "layoffs announced",
+    "job cuts", "ceo resigns", "dividend cut", "shares plunge", "shares tumble",
+    "shares slide", "shares fall", "stock drops", "stock falls", "shares sell off",
+    "price target cut", "analyst downgrade", "analysts downgrade",
+    "etf outflows", "fund outflows", "expense ratio rises", "management fee increase"
+]
+
+def normalize_sentiment_text(value):
+    """Normalize punctuation and hyphenation so equivalent phrases match consistently."""
+    text = clean(value).lower()
+    text = re.sub(r"[^a-z0-9]+", " ", text)
+    return re.sub(r"\\s+", " ", text).strip()
+
+def phrase_is_negated(text, start):
+    """Ignore a directional phrase when a short, explicit negation precedes it."""
+    prefix = text[max(0, start - 60):start].strip()
+    if re.search(r"\\bnot only\\b", prefix):
+        return False
+    return bool(re.search(
+        r"\\b(?:not|never|no|without|failed to|fails to|did not|does not|do not|"
+        r"has not|have not|had not|unable to|unlikely to)\\b(?:\\s+\\w+){0,3}\\s*$",
+        prefix
+    ))
+
+def phrase_hits(text, phrases):
+    """Return unique matched phrases, excluding simple negated mentions."""
+    hits = []
+    for phrase in phrases:
+        normalized = normalize_sentiment_text(phrase)
+        match = re.search(r"(?<![a-z0-9])" + re.escape(normalized) + r"(?![a-z0-9])", text)
+        if match and not phrase_is_negated(text, match.start()):
+            hits.append(phrase)
+    return hits
+
+def classify_direction(event):
+    """Classify headline/snippet direction while preserving ambiguity when cues are absent."""
+    text = normalize_sentiment_text(
+        event.get("title", "") + " " + event.get("summary", "")
+    )
+    positive_hits = phrase_hits(text, POSITIVE)
+    negative_hits = phrase_hits(text, NEGATIVE)
+    if positive_hits and negative_hits:
+        direction = "mixed"
+    elif positive_hits:
+        direction = "positive"
+    elif negative_hits:
+        direction = "negative"
+    else:
+        direction = "unclear"
+
+    basis = []
+    if positive_hits:
+        basis.append("Positive cues: " + ", ".join(positive_hits[:5]))
+    if negative_hits:
+        basis.append("Negative cues: " + ", ".join(negative_hits[:5]))
+    if not basis:
+        basis.append("No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.")
+    return {
+        "direction": direction,
+        "direction_basis": basis,
+    }
+
+def reclassify_saved_events(events):
+    """Re-run only the direction classifier on saved history; preserve prior impact grades."""
+    changed = 0
+    for event in events:
+        previous = event.get("direction", "unclear")
+        result = classify_direction(event)
+        event.update(result)
+        if previous != result["direction"]:
+            changed += 1
+        analysis = event.get("analysis")
+        if isinstance(analysis, dict):
+            analysis["direction"] = result["direction"]
+            interpretation = analysis.get("interpretation", [])
+            interpretation = [
+                item for item in interpretation
+                if not str(item).startswith("Sentiment evidence:")
+            ]
+            interpretation.extend("Sentiment evidence: " + item for item in result["direction_basis"])
+            analysis["interpretation"] = interpretation
+    return changed
 HIGH_CRED_DOMAINS = ["reuters.com", "ft.com", "bloomberg.com", "wsj.com", "nikkei.com", "cnbc.com"]
 INDUSTRY_DOMAINS = ["digitimes.com", "thelec.net", "semiengineering.com", "eetimes.com", "anandtech.com", "tomshardware.com"]
 OFFICIAL_DOMAINS = ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com", "nvidia.com", "abc.xyz", "google.com", "google", "intuitive.com", "fanuc.com", "aboutamazon.com", "amazon.com", "qualcomm.com", "symbotic.com", "teradyne.com", "hyundai.com", "bostondynamics.com", "tesla.com", "sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]
@@ -369,16 +515,8 @@ def assess_event(event):
     elif event.get("source_quality"):
         quality, quality_note = event["source_quality"], event.get("source_quality_note", "")
         source_bonus = {"Primary": 18, "Established media": 12, "Industry media": 7}.get(quality, 0)
-    positive_hits = [term for term in POSITIVE if term in text]
-    negative_hits = [term for term in NEGATIVE if term in text]
-    if positive_hits and not negative_hits:
-        direction = "positive"
-    elif negative_hits and not positive_hits:
-        direction = "negative"
-    elif positive_hits and negative_hits:
-        direction = "mixed"
-    else:
-        direction = "unclear"
+    direction_result = classify_direction(event)
+    direction = direction_result["direction"]
     # A company filing by itself is not evidence of a material price-impact event.
     filing_adjustment = 0
     if event.get("source_type") == "SEC filing":
@@ -412,6 +550,7 @@ def assess_event(event):
         "impact_score": score,
         "severity": severity,
         "direction": direction,
+        "direction_basis": direction_result["direction_basis"],
         "confidence": confidence,
         "source_quality": quality,
         "source_quality_note": quality_note,
@@ -431,6 +570,7 @@ def assess_event(event):
             ],
             "interpretation": [
                 "Matched screening categories: " + (", ".join(x["category"] for x in categories) if categories else "none; low-information headline"),
+                *["Sentiment evidence: " + item for item in direction_result["direction_basis"]],
                 "Impact score is a prioritisation heuristic, not a forecast or probability."
             ],
             "limitations": [
@@ -561,6 +701,7 @@ def main():
         except Exception as exc:
             print("Existing event history could not be parsed:", str(exc))
     old_events = old.get("events", [])
+    historical_direction_changes = reclassify_saved_events(old_events)
     seen = {event.get("id") for event in old_events}
     rss_events, rss_errors, feed_stats = fetch_rss()
     sec_events, sec_errors = fetch_sec()
@@ -609,6 +750,8 @@ def main():
             "feed_status": feed_stats,
             "errors": rss_errors + sec_errors,
             "new_events_this_run": len(new_events),
+            "historical_direction_changes": historical_direction_changes,
+            "sentiment_rules_version": 2,
             "candidates_this_run": len(raw_candidates),
             "deduplicated_candidates": len(raw_candidates) - len(deduped_candidates),
             "unique_candidates_this_run": len(deduped_candidates),
@@ -623,6 +766,7 @@ def main():
     print(f"RSS feeds healthy: {payload['system']['rss_feeds_ok']}/{payload['system']['rss_feeds_total']}")
     print(f"Candidates: {len(candidates)} | new events: {len(new_events)} | stale ignored: {stale_count}")
     print(f"History retained: {len(all_events)}")
+    print(f"Historical direction labels corrected: {historical_direction_changes}")
     if payload["system"]["errors"]:
         print("Collection warnings:")
         for error in payload["system"]["errors"]:
