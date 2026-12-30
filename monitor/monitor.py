@@ -83,7 +83,7 @@ POSITIVE = ["raises guidance", "strong demand", "record revenue", "record profit
 NEGATIVE = ["cuts guidance", "weak demand", "misses estimates", "profit warning", "production halted", "export ban", "sanctions", "license revoked", "earthquake", "fire at", "order cancellation", "revenue decline", "recall", "robot malfunction", "robot safety incident", "autonomous vehicle crash", "data center delay"]
 HIGH_CRED_DOMAINS = ["reuters.com", "ft.com", "bloomberg.com", "wsj.com", "nikkei.com", "cnbc.com"]
 INDUSTRY_DOMAINS = ["digitimes.com", "thelec.net", "semiengineering.com", "eetimes.com", "anandtech.com", "tomshardware.com"]
-OFFICIAL_DOMAINS = ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com", "nvidia.com", "abc.xyz", "google.com", "intuitive.com", "fanuc.com", "aboutamazon.com", "amazon.com", "qualcomm.com", "symbotic.com", "teradyne.com", "hyundai.com", "bostondynamics.com", "tesla.com", "sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]
+OFFICIAL_DOMAINS = ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com", "nvidia.com", "abc.xyz", "google.com", "google", "intuitive.com", "fanuc.com", "aboutamazon.com", "amazon.com", "qualcomm.com", "symbotic.com", "teradyne.com", "hyundai.com", "bostondynamics.com", "tesla.com", "sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]
 
 def iso(dt):
     if dt.tzinfo is None:
