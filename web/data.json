@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:45:26.176533+00:00",
+  "updated_at": "2026-12-30T17:42:41.634522+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -88,7 +88,7 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 11,
+    "new_events_this_run": 9,
     "candidates_this_run": 140,
     "deduplicated_candidates": 84,
     "unique_candidates_this_run": 56,
