@@ -80,6 +80,188 @@
         "orders",
         "backlog"
       ]
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "keywords": [
+        "NVIDIA",
+        "NVIDIA Corporation",
+        "NVIDIA data center",
+        "NVIDIA AI",
+        "NVIDIA Blackwell",
+        "NVIDIA Rubin"
+      ],
+      "themes": [
+        "AI accelerators",
+        "GPU demand",
+        "data-centre infrastructure",
+        "AI computing platforms",
+        "product launches",
+        "export controls"
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc. (Google)",
+      "keywords": [
+        "Alphabet Inc",
+        "Alphabet",
+        "Google DeepMind",
+        "Google AI",
+        "Waymo",
+        "Google Cloud AI"
+      ],
+      "themes": [
+        "AI research",
+        "Gemini models",
+        "Google Cloud",
+        "autonomous driving",
+        "advertising",
+        "antitrust and regulation"
+      ]
+    },
+    {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical, Inc.",
+      "keywords": [
+        "Intuitive Surgical",
+        "da Vinci surgical system",
+        "da Vinci 5",
+        "Ion robotic platform",
+        "Intuitive's da Vinci"
+      ],
+      "themes": [
+        "robotic-assisted surgery",
+        "regulatory approvals",
+        "hospital adoption",
+        "procedure growth",
+        "product launches"
+      ]
+    },
+    {
+      "symbol": "6954.T",
+      "name": "FANUC Corporation",
+      "keywords": [
+        "FANUC",
+        "Fanuc Corporation",
+        "FANUC Robotics",
+        "FANUC industrial robots"
+      ],
+      "themes": [
+        "industrial robotics",
+        "factory automation",
+        "CNC systems",
+        "orders",
+        "China and global manufacturing demand"
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "keywords": [
+        "Amazon.com",
+        "Amazon Robotics",
+        "Amazon Web Services",
+        "AWS AI",
+        "Amazon warehouse automation"
+      ],
+      "themes": [
+        "warehouse robotics",
+        "AWS AI infrastructure",
+        "data-centre capex",
+        "logistics automation",
+        "cloud demand"
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "keywords": [
+        "Qualcomm",
+        "QUALCOMM Incorporated",
+        "Snapdragon",
+        "Qualcomm robotics",
+        "Qualcomm AI"
+      ],
+      "themes": [
+        "edge AI",
+        "robotics processors",
+        "Snapdragon platforms",
+        "connected devices",
+        "licensing and handset demand"
+      ]
+    },
+    {
+      "symbol": "SYM",
+      "name": "Symbotic Inc.",
+      "keywords": [
+        "Symbotic",
+        "Symbotic Inc",
+        "Symbotic warehouse",
+        "Symbotic automation"
+      ],
+      "themes": [
+        "warehouse automation",
+        "customer deployments",
+        "backlog",
+        "system installations",
+        "large customer concentration"
+      ]
+    },
+    {
+      "symbol": "TER",
+      "name": "Teradyne, Inc.",
+      "keywords": [
+        "Teradyne",
+        "Universal Robots",
+        "MiR robots",
+        "MiR autonomous mobile robots"
+      ],
+      "themes": [
+        "collaborative robots",
+        "autonomous mobile robots",
+        "semiconductor test equipment",
+        "factory automation",
+        "robotics orders"
+      ]
+    },
+    {
+      "symbol": "005380.KS",
+      "name": "Hyundai Motor Company",
+      "keywords": [
+        "Hyundai Motor",
+        "Hyundai Motor Group",
+        "Boston Dynamics",
+        "Hyundai robotics",
+        "Atlas humanoid robot"
+      ],
+      "themes": [
+        "Boston Dynamics",
+        "Atlas humanoid robot",
+        "robotics commercialization",
+        "autonomous mobility",
+        "vehicle demand"
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "keywords": [
+        "Tesla",
+        "Tesla Inc",
+        "Tesla Optimus",
+        "Tesla robotaxi",
+        "Tesla Full Self-Driving",
+        "Tesla FSD"
+      ],
+      "themes": [
+        "Optimus humanoid robot",
+        "robotaxi",
+        "autonomous driving",
+        "vehicle deliveries",
+        "battery and energy storage"
+      ]
     }
   ],
   "rss_feeds": [
@@ -162,6 +344,121 @@
       "name": "Taiwan Strait and semiconductor supply chain risk",
       "type": "Geopolitical discovery feed",
       "url": "https://news.google.com/rss/search?q=Taiwan+Strait+OR+Taiwan+earthquake+semiconductor+supply+chain+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "NVIDIA company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=NVIDIA%20OR%20%22NVIDIA%20Corporation%22%20OR%20%22NVIDIA%20AI%22%20OR%20%22NVIDIA%20data%20center%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "NVIDIA official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvestor.nvidia.com%20OR%20site%3Anvidia.com%2Fen-us%2F%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Alphabet and Google company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=Alphabet%20OR%20%22Google%20DeepMind%22%20OR%20%22Google%20AI%22%20OR%20Waymo%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Alphabet and Google official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Aabc.xyz%2Finvestor%20OR%20site%3Ablog.google%2F%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Intuitive Surgical company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=%22Intuitive%20Surgical%22%20OR%20%22da%20Vinci%20surgical%20system%22%20OR%20%22Ion%20robotic%20platform%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Intuitive Surgical official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Aintuitive.com%20OR%20site%3Ainvestor.intuitive.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "FANUC company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=FANUC%20OR%20%22Fanuc%20Robotics%22%20OR%20%22FANUC%20industrial%20robots%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "FANUC official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Afanuc.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Amazon and Amazon Robotics company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=%22Amazon.com%22%20OR%20%22Amazon%20Robotics%22%20OR%20%22Amazon%20Web%20Services%22%20OR%20%22AWS%20AI%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Amazon and Amazon Robotics official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Air.aboutamazon.com%20OR%20site%3Aaboutamazon.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Qualcomm company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=Qualcomm%20OR%20Snapdragon%20OR%20%22Qualcomm%20AI%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Qualcomm official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvestor.qualcomm.com%20OR%20site%3Aqualcomm.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Symbotic company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=Symbotic%20OR%20%22Symbotic%20warehouse%22%20OR%20%22Symbotic%20automation%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Symbotic official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvestors.symbotic.com%20OR%20site%3Asymbotic.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Teradyne and robotics company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=Teradyne%20OR%20%22Universal%20Robots%22%20OR%20%22MiR%20robots%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Teradyne and robotics official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvestor.teradyne.com%20OR%20site%3Ateradyne.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Hyundai and Boston Dynamics company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=%22Hyundai%20Motor%20Group%22%20OR%20%22Hyundai%20Motor%22%20OR%20%22Boston%20Dynamics%22%20OR%20%22Atlas%20humanoid%20robot%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Hyundai and Boston Dynamics official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Ahyundai.com%20OR%20site%3Abostondynamics.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Tesla and autonomous mobility company and market news",
+      "type": "News discovery feed",
+      "url": "https://news.google.com/rss/search?q=Tesla%20OR%20%22Tesla%20Optimus%22%20OR%20robotaxi%20OR%20%22Tesla%20Full%20Self-Driving%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Tesla and autonomous mobility official-domain search",
+      "type": "Official-source discovery",
+      "url": "https://news.google.com/rss/search?q=site%3Air.tesla.com%20OR%20site%3Atesla.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "AI infrastructure and accelerator demand",
+      "type": "AI industry discovery feed",
+      "url": "https://news.google.com/rss/search?q=%22AI%20infrastructure%22%20OR%20%22AI%20data%20center%22%20OR%20%22AI%20accelerator%20demand%22%20OR%20%22GPU%20demand%22%20OR%20%22hyperscaler%20capex%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Industrial and warehouse robotics",
+      "type": "Robotics industry discovery feed",
+      "url": "https://news.google.com/rss/search?q=%22industrial%20robotics%22%20OR%20%22warehouse%20automation%22%20OR%20%22humanoid%20robot%22%20OR%20%22collaborative%20robot%22%20OR%20%22autonomous%20mobile%20robot%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "name": "Robotaxi and autonomous mobility",
+      "type": "Autonomous mobility discovery feed",
+      "url": "https://news.google.com/rss/search?q=robotaxi%20OR%20%22autonomous%20driving%22%20OR%20%22self-driving%20technology%22%20OR%20%22autonomous%20vehicle%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
     }
   ],
   "sec_companies": [
@@ -179,6 +476,46 @@
       "name": "Applied Materials, Inc.",
       "cik": "0000006951",
       "symbol": "AMAT"
+    },
+    {
+      "name": "NVIDIA Corporation",
+      "cik": "0001045810",
+      "symbol": "NVDA"
+    },
+    {
+      "name": "Alphabet Inc.",
+      "cik": "0001652044",
+      "symbol": "GOOGL"
+    },
+    {
+      "name": "Intuitive Surgical, Inc.",
+      "cik": "0001035267",
+      "symbol": "ISRG"
+    },
+    {
+      "name": "Amazon.com, Inc.",
+      "cik": "0001018724",
+      "symbol": "AMZN"
+    },
+    {
+      "name": "QUALCOMM Incorporated",
+      "cik": "0000804328",
+      "symbol": "QCOM"
+    },
+    {
+      "name": "Symbotic Inc.",
+      "cik": "0001837240",
+      "symbol": "SYM"
+    },
+    {
+      "name": "Teradyne, Inc.",
+      "cik": "0000097210",
+      "symbol": "TER"
+    },
+    {
+      "name": "Tesla, Inc.",
+      "cik": "0001318605",
+      "symbol": "TSLA"
     }
   ]
 }
