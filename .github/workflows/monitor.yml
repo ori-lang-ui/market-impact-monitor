@@ -1,6 +1,11 @@
 name: Market news monitor
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "monitor/config.json"
+      - "monitor/monitor.py"
   schedule:
     - cron: "7,37 * * * *"
 permissions:
