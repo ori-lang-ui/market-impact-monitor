@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:43:01.555688+00:00",
+  "updated_at": "2026-12-30T21:39:21.816738+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 1
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -89,7 +89,7 @@
       {
         "name": "NVIDIA company and market news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "NVIDIA official-domain search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -189,7 +189,7 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 89
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -203,17 +203,233 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 20,
+    "new_events_this_run": 12,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 574,
-    "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 398,
-    "historical_records_before_pruning": 520,
+    "candidates_this_run": 567,
+    "deduplicated_candidates": 175,
+    "unique_candidates_this_run": 392,
+    "historical_records_before_pruning": 512,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "4ce77723d4cb556c519c764b",
+      "title": "Investors turn to space for AI infrastructure - New Orleans CityBusiness",
+      "summary": "Investors turn to space for AI infrastructure New Orleans CityBusiness",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGxUMDd1V3NUZU96UkpncENoRlg2WVFFSXlkSFBJMjExdTJFZnNsa1ZKM0FnM2tEekFKS2FwZmprcS1iT3ZSNHk5TWpOS3BHN3h4VFVmYVNabi1VNXZQN3V3dVNoRlNoWEI5bXZ0NlFaSnA2aGlMa1RSZ2g0cVd0NjRZZktfY1FWZWM2bFZzd1ZTVWNfcEhqOFN4aUdENUZw?oc=5",
+      "published_at": "2026-12-30T21:28:46+00:00",
+      "publisher": "neworleanscitybusiness.com",
+      "publisher_name": "New Orleans CityBusiness",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Investors turn to space for AI infrastructure New Orleans CityBusiness",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T21:39:21.816738+00:00"
+    },
+    {
+      "id": "f2530fec0d89b728a26f2365",
+      "title": "TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market - Yahoo Finance",
+      "summary": "TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFNsWV9URV84S0NweW5sZ2JNNC1UN2F1cUNyVW45YkNEWmZTcDYwUHBFRktvUzE3bWVLVkZIaTJBcGtYY2JhUm9mdDJZQUdnSWluUEhSaXVLY0ZYVHo5ZS12UDJlbFBKa0UtZ3NHMDZKMzhjZmlrUE5hUlFrdkcyeFdrejRLZ2ZDY19aUFBFNVJtdzBROXlRNU5oaGlQeU43?oc=5",
+      "published_at": "2026-12-30T20:49:51+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T21:39:21.816738+00:00"
+    },
+    {
+      "id": "47f90c0c46fd2a5060680b0e",
+      "title": "CRH Has 38% Upside Potential as Infrastructure and AI Data Center Spending Grows - Yahoo Finance",
+      "summary": "CRH Has 38% Upside Potential as Infrastructure and AI Data Center Spending Grows Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnRKVFlMMVpBQ3F2RGRyYWVtWmluekFsM19nZXVHR1ZxeE85YXVEbFpIWXNjZ2hEcmo4aTV1WkZLZk50dzNRVlBBYzBFdmhEeUlMd0VWYjRqRUVkaWFWMXZFdkUyaWUwRkI4RWhjME9QakViblFRZTlaVWxwYjd2Tkw3bFVSR0FFWlp1NVU0d0Jzc0FId0JJMVdvaFNheUZEZ085YlB3?oc=5",
+      "published_at": "2026-12-30T20:32:37+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "CRH Has 38% Upside Potential as Infrastructure and AI Data Center Spending Grows Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T21:39:21.816738+00:00"
+    },
     {
       "id": "7a4c8c90b13b89d925fe011e",
       "title": "Clark County approves robotaxi depot on Fremont Street - FOX5 Vegas",
@@ -269,8 +485,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -329,8 +545,8 @@
         ],
         "interpretation": [
           "Matched screening categories: capital_and_capacity",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -389,8 +605,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: Negative cues: expanded investigation or probe, regulator starts or expands probe",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Negative cues: expanded investigation or probe, regulator starts or expands probe"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -461,8 +677,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -521,8 +737,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -659,8 +875,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -857,8 +1073,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -2114,11 +2330,11 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "ISRG": "unclear",
+        "005380.KS": "unclear",
         "6954.T": "unclear",
+        "ISRG": "unclear",
         "SYM": "unclear",
         "TER": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       }
     },
@@ -8044,6 +8260,72 @@
         "TER": "unclear",
         "TSLA": "unclear"
       }
+    },
+    {
+      "id": "bc15f8d54a84480ecbc4e1c7",
+      "title": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes - Yahoo",
+      "summary": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcVRBbFVvd1hlZEg2NFI1UElEbmg1V1h1cDZCeUo3RndrU1d4MGxtUzdkREFJdkYyVnJXb3hUbGdtWmwtRnNHazJPQ0FRaWdqaTVvWi1TdGF5ckJ0V183VWFpYkc0eFplOG5SYWNKaGFRUGlDYmV1eUstTk1MTndVWFRxQ1h1aFlpcTAw?oc=5",
+      "published_at": "2026-12-29T19:42:16+00:00",
+      "publisher": "yahoo.com",
+      "publisher_name": "Yahoo",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "TSLA",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear",
+        "TSLA": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes Yahoo",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, TSLA, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T21:39:21.816738+00:00"
     },
     {
       "id": "42d5ad6d8ede36b3931d11a3",
@@ -15737,8 +16019,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -16275,13 +16557,13 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
+        "AMAT": "unclear",
         "AMZN": "unclear",
-        "QCOM": "unclear",
         "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
+        "GOOGL": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear",
+        "TSMC": "unclear"
       }
     },
     {
@@ -21622,8 +21904,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -24489,8 +24771,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -31881,188 +32163,6 @@
       ],
       "symbol_directions": {
         "AMAT": "negative"
-      }
-    },
-    {
-      "id": "261737a02714029c4973",
-      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational and Corporate Updates for November 2026 - Nasdaq",
-      "summary": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational and Corporate Updates for November 2026 &nbsp;&nbsp; Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWNCdDVBUXBMZHpTN2ptbWlHTmFoVl9sdU9HQkRFeldNdzVBNWFfMkpjbGZrU1VpeWk3ZHZram1mMGprQ2s4ZE5lSVFpSjRLX29VTU5NZ3BHMkJsYVdrTDhsNkxWWVZ5Y2R6WjdhSDhleDdnVWZhOEI1djJ6TFlhR2hrcXdWczZIbmNIYl8wUWNONEtWRk1PQm5jSUQ1MHZ5N0tDOUJVVjFRUHpWRlR2eUdudzE?oc=5",
-      "published_at": "2026-12-23T11:40:00+00:00",
-      "publisher": "nasdaq.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational and Corporate Updates for November 2026 &nbsp;&nbsp; Nasdaq",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "148aac1056e15ef95416",
-      "title": "How ASML’s $400-million machine prints the world’s smallest circuits - Scientific American",
-      "summary": "How ASML’s $400-million machine prints the world’s smallest circuits &nbsp;&nbsp; Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDhIQ1dvM28yVGExdVA3cEFJUDN2WmF0VDE4QlkwMkdrcklPOXhXWW9vVjBtbThVaExISjZkSm9YSlZuczJCV1ZiQmVaWWY4WGZCQTlZSDNVNFdrU1VWX1JnUHgxQUlYWjFiUHFEbzEzeW9LUTBkZ0J4bS1CWmJnYlI1Q2tVM0l5Q1Q5eEdKb29TMnhBM0kwbnNWZllneFdHU3hhcVNjVQ?oc=5",
-      "published_at": "2026-12-23T11:00:00+00:00",
-      "publisher": "scientificamerican.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "How ASML’s $400-million machine prints the world’s smallest circuits &nbsp;&nbsp; Scientific American",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "e433d29cd7d9a66875bc",
-      "title": "Chip Export Bill Sinks Nvidia and ASML Shares as Europe and China Object - Technology Org",
-      "summary": "Chip Export Bill Sinks Nvidia and ASML Shares as Europe and China Object &nbsp;&nbsp; Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEF0bTlZblRLMGM5QmtFZ3ladURUSlFySUt1a3ozZ1ZqOEFnckJhLUhsS3V3RmNSMW5KeFlvVGhTd1dWa0NWRDdSRzA1Q0tOQV9fejZTcU91WnRqdTUzbGRHYUNXbXpPV04tZ0dYR3oxZFpFYUZxUm0wNHd3UHdQMTNtU1h6RzVTN0hTTkl5R2ZoNnBRejdnckJ3?oc=5",
-      "published_at": "2026-12-23T10:11:00+00:00",
-      "publisher": "technology.org",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Chip Export Bill Sinks Nvidia and ASML Shares as Europe and China Object &nbsp;&nbsp; Technology Org",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "5457bec64f567d6cb3a7",
-      "title": "Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat - TradingView",
-      "summary": "Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat &nbsp;&nbsp; TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWTFta0FDQnNoY2FWcUstX2x3RXdmZjRFUmx3eXlIb1QydmlLX3lBVnRTdmQ0U2dXN1NFOHk0RG5sc2JWMndKS0NSN0EzNm43VURqS1hNcVRpVFp5azFGMnZvNjlHWEVOOFppelNTMG4yd3k5MkNQRUVFUDdOU1M2aUhYbThqcEpIb3Y3R2w5X0M2NENrcE5GQnNwOUw0WUFtM0ZRY1FTWmRqRHFRRjM4NFh2TTJ1QktGNWRsM2ZBUFc0STJLVWp3OUhGUkVhMXVkSm1wMjJzbDhWZGpfbmVYamdfRjMxYVZ4SEE?oc=5",
-      "published_at": "2026-12-23T10:00:00+00:00",
-      "publisher": "tradingview.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT"
-      ],
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "mixed",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat &nbsp;&nbsp; TradingView",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "mixed",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: Positive cues: record revenue",
-          "Sentiment evidence: Negative cues: shares fall, financial metric declines, stock price declines"
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "Positive cues: record revenue",
-        "Negative cues: shares fall, financial metric declines, stock price declines"
-      ],
-      "symbol_directions": {
-        "AMAT": "mixed"
       }
     }
   ]
