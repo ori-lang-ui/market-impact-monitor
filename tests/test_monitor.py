@@ -211,6 +211,24 @@ class MonitorRulesTests(unittest.TestCase):
         title = "Applied Materials reports record revenue and shares fall on China export threat"
         self.assertEqual(monitor.classify_direction({"title": title})["direction"], "mixed")
 
+    def test_single_company_story_does_not_transfer_tone_to_sector_neighbours(self):
+        event = {
+            "title": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets",
+            "symbols": ["TSLA", "ISRG", "6954.T", "SYM", "TER"]
+        }
+        directions = monitor.classify_symbol_directions(event, "positive")
+        self.assertEqual(directions["TSLA"], "positive")
+        for symbol in ("ISRG", "6954.T", "SYM", "TER"):
+            self.assertEqual(directions[symbol], "unclear")
+
+    def test_broad_semiconductor_export_policy_applies_to_relevant_chip_holdings(self):
+        event = {
+            "title": "U.S. Tightens Semiconductor Export Controls on China",
+            "symbols": ["ASML", "TSMC", "AMAT", "NVDA", "QCOM"]
+        }
+        directions = monitor.classify_symbol_directions(event, "negative")
+        self.assertTrue(all(value == "negative" for value in directions.values()))
+
     def test_classifier_keeps_neutral_or_unsubstantiated_news_unclear(self):
         result = monitor.classify_direction({
             "title": "Investors eye space as an extension of AI infrastructure bets"
