@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:52:52.488674+00:00",
+  "updated_at": "2026-12-30T17:54:04.365638+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Symbotic official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 13
+        "items_matched": 14
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -189,12 +189,12 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 88
       },
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 95
       },
       {
         "name": "Robotaxi and autonomous mobility",
@@ -203,11 +203,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 313,
-    "candidates_this_run": 565,
+    "new_events_this_run": 19,
+    "candidates_this_run": 564,
     "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 389,
-    "historical_records_before_pruning": 642,
+    "unique_candidates_this_run": 388,
+    "historical_records_before_pruning": 519,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
@@ -859,13 +859,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -3604,6 +3604,59 @@
       "detected_at": "2026-12-30T17:52:52.488674+00:00"
     },
     {
+      "id": "54f39abac7408619ddd9cdc0",
+      "title": "Hyundai Motor stock rebounds 2.25%... attention turns to next year's earnings and robotics business - 재경일보",
+      "summary": "Hyundai Motor stock rebounds 2.25%... attention turns to next year's earnings and robotics business 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTGI3S25tRGRUQ0JuVE1qWjYwdk52eXR4TWcyU2kzbGU2VmEyN3Bta1B5aldOU1BuM2I0Z3A4ZDdqUUV5VWlDOXRJZ21yRXpPTHc1cFRTVzhYWWxZNG9jSDJ3?oc=5",
+      "published_at": "2026-12-30T06:12:07+00:00",
+      "publisher": "news.jkn.co.kr",
+      "publisher_name": "재경일보",
+      "source_type": "News discovery feed",
+      "source_feed": "Hyundai and Boston Dynamics company and market news",
+      "symbols": [
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "earnings"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Hyundai Motor stock rebounds 2.25%... attention turns to next year's earnings and robotics business 재경일보",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:54:04.365638+00:00"
+    },
+    {
       "id": "def83e96a1e0ce6f02cb8205",
       "title": "Pony.ai doubles robotaxi app registrations within a year - Automotive World",
       "summary": "Pony.ai doubles robotaxi app registrations within a year Automotive World",
@@ -4341,6 +4394,65 @@
         ]
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00"
+    },
+    {
+      "id": "1d79d67ba5df03682e28f14d",
+      "title": "ETFS Global AI Infrastructure and Data Centres ETF (DTCR.AX) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+      "summary": "ETFS Global AI Infrastructure and Data Centres ETF (DTCR.AX) Stock Forum & Discussion - Yahoo Finance Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HdHd4MmN1ZGx1dW9xa0N4UDhsdWg2djRXdm1YdjJYNVplaUh3dkpSMDIzazA0TkY1RGlxQzlpSmRFSFJOY0J1ZjNZdUR6aERJWG1HQ2NGQVhjZlloanlCNDViTQ?oc=5",
+      "published_at": "2026-12-30T02:08:45+00:00",
+      "publisher": "ca.finance.yahoo.com",
+      "publisher_name": "Yahoo! Finance Canada",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ETFS Global AI Infrastructure and Data Centres ETF (DTCR.AX) Stock Forum & Discussion - Yahoo Finance Yahoo! Finance Canada",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:54:04.365638+00:00"
     },
     {
       "id": "482b5f623b8c89386dd97240",
@@ -8418,6 +8530,72 @@
       "detected_at": "2026-12-30T17:52:52.488674+00:00"
     },
     {
+      "id": "ff7e7c5337109aff098e222e",
+      "title": "Can the AI infrastructure boom in the United States sustain its momentum? Apollo Global Management releases forecast of surging computing power: more than a fivefold increase over two years! - Moomoo",
+      "summary": "Can the AI infrastructure boom in the United States sustain its momentum? Apollo Global Management releases forecast of surging computing power: more than a fivefold increase over two years! Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkFWU2F1amNjaGJDbnIzc0FPV1B0MGNhWlJxamZUNC1QRC1iTTVXaVFFeHd2bHpOdmYwaEdyUWRSZUdqakRZNVdhLUtrcnNySFJuaVI3X3oxS3pGREpCN1NyaUFkdC1ueWRRSThYNlRXcVJhU2FwMHBkZnFaMmhpS1J6VTJ2QVh3NWJqekltYkI0TlMzV1F2d1hHTXhfWjRoc3dISFR3?oc=5",
+      "published_at": "2026-12-29T08:04:10+00:00",
+      "publisher": "moomoo.com",
+      "publisher_name": "Moomoo",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 40,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "forecast"
+          ],
+          "weight": 34
+        },
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Can the AI infrastructure boom in the United States sustain its momentum? Apollo Global Management releases forecast of surging computing power: more than a fivefold increase over two years! Moomoo",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 40,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance, ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:54:04.365638+00:00"
+    },
+    {
       "id": "64125eebad80a1a6ba4e6f26",
       "title": "China's Robotaxi Advances Westward to Abu Dhabi - 36Kr",
       "summary": "China's Robotaxi Advances Westward to Abu Dhabi 36Kr",
@@ -9329,6 +9507,59 @@
         ]
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00"
+    },
+    {
+      "id": "d260c62607066827a5cf577a",
+      "title": "Should You Buy Tesla Stock Before Earnings? - The Motley Fool",
+      "summary": "Should You Buy Tesla Stock Before Earnings? The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFhsTTgxVjZXOVB1Q21JMUE1MnBKQ1Q4M25vZXd2NG9MY2hqX3c1TlJUQl9DRFVwOVcyRXVyZDNrNjU4aDQ5cjV0UDljbTVQRGkteHAzU2FTa1c2T2NNcTRkSHppc3dMaEVuQWRLYTJDN2N3c2d3bmJiZUZZMWdodE9mSjdKNTVyN0VfSmNn?oc=5",
+      "published_at": "2026-12-29T01:30:00+00:00",
+      "publisher": "fool.com",
+      "publisher_name": "The Motley Fool",
+      "source_type": "News discovery feed",
+      "source_feed": "Tesla and autonomous mobility company and market news",
+      "symbols": [
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "earnings"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Should You Buy Tesla Stock Before Earnings? The Motley Fool",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:54:04.365638+00:00"
     },
     {
       "id": "00659bed7d4dd80b8650ae7f",
@@ -10797,10 +11028,10 @@
       "source_type": "Autonomous mobility discovery feed",
       "source_feed": "Robotaxi and autonomous mobility",
       "symbols": [
-        "TSLA",
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS"
+        "TSLA"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -15674,6 +15905,59 @@
       "detected_at": "2026-12-30T17:52:52.488674+00:00"
     },
     {
+      "id": "9e173d18d03b560bff021831",
+      "title": "ASML Holding (ENXTAM:ASML) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary": "ASML Holding (ENXTAM:ASML) Stock Forecast & Analyst Predictions Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjB1MUlpUUZhYkduMGZibXY0Nk5ZOU5ncDVvc1FkWEh0SmJMclZuMy05WkFZNU8tR2dRVE52S0FpeVpWT1NOX3l0aDZESFJqcXB2OFpaaEY0SFNNWGhxcDFjbzVCNmI2T09lMlpHT2hJSHFCY3Z3d0NTV3luX19rdF9oMjhGeHJVX1E?oc=5",
+      "published_at": "2026-12-27T08:00:00+00:00",
+      "publisher": "simplywall.st",
+      "publisher_name": "Simply Wall St",
+      "source_type": "Industry discovery feed",
+      "source_feed": "Semiconductor industry capacity and demand",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "forecast"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ASML Holding (ENXTAM:ASML) Stock Forecast & Analyst Predictions Simply Wall St",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:54:04.365638+00:00"
+    },
+    {
       "id": "45d89bdecc7052b3b88bd5a1",
       "title": "DHL, GXO, and Körber to survey the state of warehouse automation at Robotics Summit - The Robot Report",
       "summary": "DHL, GXO, and Körber to survey the state of warehouse automation at Robotics Summit The Robot Report",
@@ -17301,6 +17585,62 @@
         ]
       },
       "detected_at": "2026-12-29T09:26:06.032895+00:00"
+    },
+    {
+      "id": "f03873f171273876a4c41051",
+      "title": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi - Hoodline",
+      "summary": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVh5NlNBZGZ6STNCQlVLNnZ3YVlNRXpkQUZTZU44NVhFY1lkTHMwZGtGa3doU2xDZi1wM2VseHlRQXNlRlgtRFA2dEVFR0VjT0RPbTlTb2U4elJiM2lIWElTZGl5OHJnUlVjaFhBMHdkNzVpSnB4YVp5M2Z6dXh6dXMxOGZHZGZabHNPWElQUDlZYjZGWU9qUEh5QnZwRnhh?oc=5",
+      "published_at": "2026-12-25T22:58:55+00:00",
+      "publisher": "hoodline.com",
+      "publisher_name": "Hoodline",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi Hoodline",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:54:04.365638+00:00"
     },
     {
       "id": "7b640c5486cae8492adfa353",
@@ -26243,236 +26583,6 @@
         ]
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00"
-    },
-    {
-      "id": "4b19eb605f4e9363f8aa",
-      "title": "Why ASML Holding Stock Slumped Today - Yahoo Finance",
-      "summary": "Why ASML Holding Stock Slumped Today &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2xkb2JoTEpOUi00ZUhYc3ZEbXM2cUdnaGp2OHFib0tvS0hJalRCOTV3TENDdXpxcFdVODhwdHI5V1pjWi1MR2FxamNhNWxKUkh0YUV3M05BZkZPMk51WU9YOTlBM1dyRkpqd19NODJmdUpMb2phNlBUQlVLeUF4SnFhMTA0Q2VzZHFWRDd5WkJmbTVBUkplVVhvUQ?oc=5",
-      "published_at": "2026-12-22T19:35:37+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Why ASML Holding Stock Slumped Today &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
-      "id": "5339bca79cdeab6d2684",
-      "title": "European stocks climb with gains broad-based despite ASML slide - Investing.com",
-      "summary": "European stocks climb with gains broad-based despite ASML slide &nbsp;&nbsp; Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFQxdWxUYXdjalIwQlRMWTZZdURYZmtwWUFjUmQzQ1FSNDZCQ0RUN3g3RkJoSTN3SEgzZGxfOGJIb0FTM1pWWlBtNVJNNWNjdjNYMVhHaTh0STFQM1JFTEZjdnFZd09memVuOW5xNGlydkpPZnN3OGh2cERtaDE1X1NHczE4TEdjT0ZiaTZLWDNnOHlHTHhfclV0ckRjTUtma0FhMjhVel82bTlzZ0pFN3RSS3NLa3REeUkwWHAxWGpvMzg?oc=5",
-      "published_at": "2026-12-22T19:25:47+00:00",
-      "publisher": "investing.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "European stocks climb with gains broad-based despite ASML slide &nbsp;&nbsp; Investing.com",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
-      "id": "e8f394387f8c583164ab",
-      "title": "Why ASML Holding Stock Slumped Today - The Motley Fool",
-      "summary": "Why ASML Holding Stock Slumped Today &nbsp;&nbsp; The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHRkQXRMTk53UHM0QmZSMzZ0bzBhaE5TejBLWF9yUWFtSzRUTkdpemZuRFg2cHFhaGh0UDhWRHdDLThoUFp6ZnB6czZvUGhwS1ROUVlVUHZieG1YVlJUUlV6TEtSZnVNQ0dOWUNscnFfYzlvOGZUbnVDVjZNRGZBcGtjSHZaQQ?oc=5",
-      "published_at": "2026-12-22T19:15:37+00:00",
-      "publisher": "fool.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Why ASML Holding Stock Slumped Today &nbsp;&nbsp; The Motley Fool",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
-      "id": "ad4390dfd4dc4aed2d96",
-      "title": "ASML Warns MATCH Act Could Weaken China Service and Rattle Chip Supply Chains - Briefs Finance",
-      "summary": "ASML Warns MATCH Act Could Weaken China Service and Rattle Chip Supply Chains &nbsp;&nbsp; Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjRiTW9OWExRMUNnQTBEeHNvOTdJZDdTZ3l4LWtsTS1zNEpIc3FWQ3Z4dlZ6b0lJX3RSaGEtNThSdjYxWnc3aVRpcFFGYnZaZWRZNzNfQVVoYk4ydUw2UkJNTHFzaG5LWDlLWWhYaERCQWRWMkRadGdUUldVMDZaeWV1eFRuZDJCZXNXeTlqbjEzUQ?oc=5",
-      "published_at": "2026-12-22T18:22:00+00:00",
-      "publisher": "briefs.co",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT",
-        "ASML",
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Warns MATCH Act Could Weaken China Service and Rattle Chip Supply Chains &nbsp;&nbsp; Briefs Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
-      "id": "5cb47b129e22228fcccd",
-      "title": "TSMC buys Brazos County land for $22.6B plant as Texas semiconductor industry gears up - The Business Journals",
-      "summary": "TSMC buys Brazos County land for $22.6B plant as Texas semiconductor industry gears up &nbsp;&nbsp; The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVNld0JwazQzSW51TVo2T0lCZFI5LVd3Z1BGdWQ0Y1gwVThYYk15UHhqZVZndXBadG5xVndpa1ljcmtzM3RYbVNBZG05YnB5bEN4a1pNeGs1N3ctbnN1eEtfMWpuWHEyLUtYVlB3UmRuOTJJVmwwSDJwYm5mR085RFJwMHNEUHdxM1JoNWE1MEpGRWkxZHpJMQ?oc=5",
-      "published_at": "2026-12-22T18:08:00+00:00",
-      "publisher": "bizjournals.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC buys Brazos County land for $22.6B plant as Texas semiconductor industry gears up &nbsp;&nbsp; The Business Journals",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
-      "id": "e5b4b6d294e2c3311189",
-      "title": "EXPLAINED | America wants to restrict Dutch chip giant ASML from repairing machines in China. Can it really do that? - Open Magazine",
-      "summary": "EXPLAINED | America wants to restrict Dutch chip giant ASML from repairing machines in China. Can it really do that? &nbsp;&nbsp; Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUVPZExTOVhvNW5DVTZLY2JoVGtaYzV2QXdtOXJCN3hrbTdSYjU5THkyMVFDTGVldGtWS1JVbEVXVXd3VU5MeHdzSDIyZGNfa21tN29XRXhXSkR0dGxRZ2EzY253THpSbldvb3Q2eXJiWTlMbmZ3R2szRHVQRjRfRXJKcnRYWWxSOTBVUFNsVTB6VGVRLW9oTUZFd19PYXUzeEs4T195aXVHTjJPVzlxXzFialJQTFdhLVhRSzAyWjVfRUF5anBIM25VOV85aVZRUmNtMFMtdFRLM3JvbzBMb1MzZw?oc=5",
-      "published_at": "2026-12-22T17:56:11+00:00",
-      "publisher": "openthemagazine.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "EXPLAINED | America wants to restrict Dutch chip giant ASML from repairing machines in China. Can it really do that? &nbsp;&nbsp; Open Magazine",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
     }
   ]
 }
