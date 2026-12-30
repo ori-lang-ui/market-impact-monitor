@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:24:07.515475+00:00",
+  "updated_at": "2026-12-30T18:26:56.986974+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 16
       },
       {
         "name": "TSMC official-domain search",
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Symbotic official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -189,31 +189,157 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 89
       },
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 95
       },
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 87
+        "items_matched": 79
       }
     ],
     "errors": [],
-    "new_events_this_run": 9,
-    "historical_direction_changes": 0,
+    "new_events_this_run": 19,
+    "historical_direction_changes": 21,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 565,
-    "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 389,
-    "historical_records_before_pruning": 509,
+    "candidates_this_run": 556,
+    "deduplicated_candidates": 174,
+    "unique_candidates_this_run": 382,
+    "historical_records_before_pruning": 519,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "c9d02ab08cbc1bf21d0efe2f",
+      "title": "AI data center projects likely to face a significant shortage of skilled labor - 10/12 Industry Report",
+      "summary": "AI data center projects likely to face a significant shortage of skilled labor 10/12 Industry Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYV9CbzRHalZObFpsZ1dYMlBvMk50c0tFQUlLb1RjN2RZRHpXVmRWcHc5ZExHeEVoMnRZcXJvVzFNOWtxSkdSQzlVdkkzWVE2bE1mbUhlQ1M2WEVFM0NtUjBudk9VVVVWdERrbS1OOVR4ekthYnRZOG82bzhhR3lnUFZMbk1IcGVvWUN2TGtiTnNjOXBUNWtyY0JwLXBHYWpCRWlnZHJjallUcTJTZElVQmFFdS12eFlBVU5yRmJiNldOdw?oc=5",
+      "published_at": "2026-12-30T18:18:27+00:00",
+      "publisher": "1012industryreport.com",
+      "publisher_name": "10/12 Industry Report",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "AI data center projects likely to face a significant shortage of skilled labor 10/12 Industry Report",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
+    },
+    {
+      "id": "6d735a304f306b48d9715168",
+      "title": "Japan 'very well positioned' in AI data center optical tech: AWS exec - Nikkei Asia",
+      "summary": "Japan 'very well positioned' in AI data center optical tech: AWS exec Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMW51U1ZrZThzZU4tYVVYdmwyOUkxR1hqVWFuUkVQVzdHeHdKWTMycUhBNDZBNXM4RUFLcEF6MFRnZlhQV0pDeUJROEotWlVkNVR3Q1djUVZvWkFQSGo0cmlHWTFoTHowSF9UUjkycFhmVUVLdEktQnpDMTlabVpXSmV5dzF1YVpIeTBYRjNTeU1xMlVsTVFBUjNsekluNXBBck9XN01aa3NWS184NGgzYUdsQVNRdw?oc=5",
+      "published_at": "2026-12-30T18:01:00+00:00",
+      "publisher": "asia.nikkei.com",
+      "publisher_name": "Nikkei Asia",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Established media",
+      "source_quality_note": "Established financial news publisher; verify the underlying document",
+      "impact_score": 44,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 60,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Japan 'very well positioned' in AI data center optical tech: AWS exec Nikkei Asia",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 44,
+        "confidence_0_100": 60,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
+    },
     {
       "id": "f8cf42d723951e1e77c50fbe",
       "title": "Investors eye space as extension of AI infrastructure bets​ - Reuters",
@@ -540,7 +666,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -557,7 +683,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -567,7 +693,7 @@
         "interpretation": [
           "Matched screening categories: orders_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: large customer order"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -577,7 +703,7 @@
       },
       "detected_at": "2026-12-30T16:45:26.176533+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: large customer order"
       ]
     },
     {
@@ -597,7 +723,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 38,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "matched_signals": [
         {
@@ -615,7 +741,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 38,
         "confidence_0_100": 35,
         "facts": [
@@ -625,7 +751,7 @@
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: expanded investigation or probe"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -635,7 +761,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: expanded investigation or probe"
       ]
     },
     {
@@ -1785,7 +1911,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 33,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -1802,7 +1928,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 33,
         "confidence_0_100": 35,
         "facts": [
@@ -1812,7 +1938,7 @@
         "interpretation": [
           "Matched screening categories: capital_and_capacity",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1822,7 +1948,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -2189,6 +2315,66 @@
       "direction_basis": [
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ]
+    },
+    {
+      "id": "4b8c8bceb43eb51467aa18ca",
+      "title": "Texas first responders deserve more protection from robotaxis | Opinion - Austin American-Statesman",
+      "summary": "Texas first responders deserve more protection from robotaxis | Opinion Austin American-Statesman",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenRwbERFY28zeWl4N096SHJVMXpOZGNPUjY3WW9QRlFaX2VGOU5kSk5wNWFwOEwwblF0Um9mU1M2ZEVSLTlMd2hDaC0yU2k2YjN1cEYwdkNVZFFlcFNncEVXT2cyMjhhSUZsR09UYlRZbkttMG5XLWxOM21BOXRCaXhQSEczaDhSaHdJcHJUZGZRV1RjeFJoc2VzU1Jlb0FhTG1QUm90VEhHVkFwaUpQOWVKeEFzQQ?oc=5",
+      "published_at": "2026-12-30T11:20:03+00:00",
+      "publisher": "statesman.com",
+      "publisher_name": "Austin American-Statesman",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Texas first responders deserve more protection from robotaxis | Opinion Austin American-Statesman",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
     },
     {
       "id": "60769a467866b15b357107e9",
@@ -2886,7 +3072,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -2903,7 +3089,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -2913,7 +3099,7 @@
         "interpretation": [
           "Matched screening categories: orders_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: large customer order"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -2923,7 +3109,7 @@
       },
       "detected_at": "2026-12-30T09:49:42.883811+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: large customer order"
       ]
     },
     {
@@ -3921,7 +4107,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 42,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -3938,7 +4124,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 42,
         "confidence_0_100": 35,
         "facts": [
@@ -3948,7 +4134,7 @@
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: share price rebounds or rallies"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -3958,7 +4144,7 @@
       },
       "detected_at": "2026-12-30T17:54:04.365638+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: share price rebounds or rallies"
       ]
     },
     {
@@ -4450,6 +4636,66 @@
       ]
     },
     {
+      "id": "b146863acb0b7f2999069bc2",
+      "title": "The “Self-Driving” Illusion: Why Robotaxis Need Humans Watching and Intervening 24/7 - Emerald Book",
+      "summary": "The “Self-Driving” Illusion: Why Robotaxis Need Humans Watching and Intervening 24/7 Emerald Book",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sbEdoeE9Cbm1zWEFKckR0Vk8wVEVUVzNTVUFSQ2VhelJCUFFnUU9CT2gwZXk3Tk9JM1hwbHhzTnpYUTNrLTdxQmxmTHFMQTFLV0E?oc=5",
+      "published_at": "2026-12-30T03:53:50+00:00",
+      "publisher": "emeraldbook.org",
+      "publisher_name": "Emerald Book",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "The “Self-Driving” Illusion: Why Robotaxis Need Humans Watching and Intervening 24/7 Emerald Book",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
+    },
+    {
       "id": "1581c48886f6d02cda73acd0",
       "title": "China's AI data center energy storage firms face long payback periods at home, ecosystem barriers abroad - digitimes",
       "summary": "China's AI data center energy storage firms face long payback periods at home, ecosystem barriers abroad digitimes",
@@ -4751,6 +4997,66 @@
       "direction_basis": [
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ]
+    },
+    {
+      "id": "ee8a2807fcd4d21038b61308",
+      "title": "Robotaxis coming to Pennsylvania have some residents concerned - FOX43",
+      "summary": "Robotaxis coming to Pennsylvania have some residents concerned FOX43",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTU5PcVlSM25KQWRMMHFOWlFsbUc0WUJJcjZ4SE80aW53T1JfYzh3NXRPQWozSWtERDFtVmxVM0x1RWNYWUU5TDFQbi0xblFSQTc3REJKWUxSSlV4ckFCcGp3NnBMZk5IZWhfeWFURXUyUlBHQnNRclh1ZFdFSmI0U1lVQ0JMak1HTi1WMDNvZlZnWmFMTEhVYWZDLWo1RXNrT1JMc2pRbGFwS2hSQUpuamItbVdzbGt5d2hEa3RtZElTOGhGanUxQjFELW5odw?oc=5",
+      "published_at": "2026-12-30T02:12:00+00:00",
+      "publisher": "fox43.com",
+      "publisher_name": "FOX43",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Robotaxis coming to Pennsylvania have some residents concerned FOX43",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
     },
     {
       "id": "1d79d67ba5df03682e28f14d",
@@ -6555,7 +6861,7 @@
       "source_quality_note": "Established financial news publisher; verify the underlying document",
       "impact_score": 50,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 60,
       "matched_signals": [
         {
@@ -6572,7 +6878,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 50,
         "confidence_0_100": 60,
         "facts": [
@@ -6582,7 +6888,7 @@
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: expanded investigation or probe, regulator starts or expands probe"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -6592,7 +6898,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: expanded investigation or probe, regulator starts or expands probe"
       ]
     },
     {
@@ -8199,7 +8505,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 38,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "matched_signals": [
         {
@@ -8216,7 +8522,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 38,
         "confidence_0_100": 35,
         "facts": [
@@ -8226,7 +8532,7 @@
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: expanded investigation or probe"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -8236,7 +8542,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: expanded investigation or probe"
       ]
     },
     {
@@ -9381,7 +9687,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -9398,7 +9704,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -9408,7 +9714,7 @@
         "interpretation": [
           "Matched screening categories: orders_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: financial metric improves"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -9418,7 +9724,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: financial metric improves"
       ]
     },
     {
@@ -9605,6 +9911,66 @@
       "direction_basis": [
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ]
+    },
+    {
+      "id": "4529757f3865122976421d9a",
+      "title": "Robotaxis Are Here — But My Wheelchair and I Still Can’t Ride - Streetsblog USA",
+      "summary": "Robotaxis Are Here — But My Wheelchair and I Still Can’t Ride Streetsblog USA",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMU1ZdUZpUnVTUk5UaEJSM0F3bFBxMGZ6T0hJNW1QUXQtLURaNlZ4REhjSGZJMWpNRVVSWDE2SWZBckhnZm1zZ1I4aFRYRWlVZ0ZBbUpWU2RlOFM2b2VFUzR5X3gtemRybGlaaFNncFhFNE1xVFpwVXF2bkJWM015SkEyaWlmMWVxLVVQSmpINGZKdmM5X3JNU01PWDdlUQ?oc=5",
+      "published_at": "2026-12-29T05:05:00+00:00",
+      "publisher": "usa.streetsblog.org",
+      "publisher_name": "Streetsblog USA",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Robotaxis Are Here — But My Wheelchair and I Still Can’t Ride Streetsblog USA",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
     },
     {
       "id": "15478a9baf1c7be1257d3dd4",
@@ -12783,7 +13149,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 30,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "matched_signals": [
         {
@@ -12800,7 +13166,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 30,
         "confidence_0_100": 35,
         "facts": [
@@ -12810,7 +13176,7 @@
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: stock price declines"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -12820,7 +13186,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: stock price declines"
       ]
     },
     {
@@ -13082,7 +13448,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 33,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -13099,7 +13465,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 33,
         "confidence_0_100": 35,
         "facts": [
@@ -13109,7 +13475,7 @@
         "interpretation": [
           "Matched screening categories: capital_and_capacity",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -13119,7 +13485,7 @@
       },
       "detected_at": "2026-12-28T14:03:32.206222+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -15472,7 +15838,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 30,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -15489,7 +15855,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 30,
         "confidence_0_100": 35,
         "facts": [
@@ -15499,7 +15865,7 @@
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -15509,7 +15875,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -15653,7 +16019,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 41,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 40,
       "matched_signals": [
         {
@@ -15677,7 +16043,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 41,
         "confidence_0_100": 40,
         "facts": [
@@ -15687,7 +16053,7 @@
         "interpretation": [
           "Matched screening categories: capital_and_capacity, robotics_and_automation",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -15697,7 +16063,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -15776,7 +16142,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 42,
       "severity": "ROUTINE",
-      "direction": "negative",
+      "direction": "mixed",
       "confidence": 35,
       "matched_signals": [
         {
@@ -15793,7 +16159,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "negative",
+        "direction": "mixed",
         "impact_score_0_100": 42,
         "confidence_0_100": 35,
         "facts": [
@@ -15803,7 +16169,8 @@
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: Negative cues: shares fall"
+          "Sentiment evidence: Positive cues: share price rebounds or rallies",
+          "Sentiment evidence: Negative cues: shares fall, stock price declines"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -15813,7 +16180,8 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "Negative cues: shares fall"
+        "Positive cues: share price rebounds or rallies",
+        "Negative cues: shares fall, stock price declines"
       ]
     },
     {
@@ -17026,7 +17394,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 33,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -17043,7 +17411,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 33,
         "confidence_0_100": 35,
         "facts": [
@@ -17053,7 +17421,7 @@
         "interpretation": [
           "Matched screening categories: capital_and_capacity",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -17063,7 +17431,7 @@
       },
       "detected_at": "2026-12-29T08:31:04.535145+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -17512,7 +17880,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 41,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -17537,7 +17905,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 41,
         "confidence_0_100": 35,
         "facts": [
@@ -17547,7 +17915,7 @@
         "interpretation": [
           "Matched screening categories: capital_and_capacity, technology_or_product",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -17557,7 +17925,7 @@
       },
       "detected_at": "2026-12-28T16:51:24.710533+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -18035,6 +18403,66 @@
       "direction_basis": [
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ]
+    },
+    {
+      "id": "b6d6bc57c20feefe3c519be0",
+      "title": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once - Yahoo Finance",
+      "summary": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNREN2Nm8zQ1FXaHhTZ2ZPdS1EWXZJY2lmQlpFTTVEZ21DanlfaUJBTW5MWlBQdG9HYW1TSkN0S1ZEOEJ1M21sLUphbjZCdl9mU2JjY3JkajF1T2otM1B1SjRJM3l5QkFmZVIyMnA2RTRBT2hRWElpLTd0enN5STN5aklvaDhhOUxNdy1NcS00OUd0MDEtalNNbHI0QQ?oc=5",
+      "published_at": "2026-12-26T17:00:06+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
     },
     {
       "id": "11e87af6a19d3b730e764b54",
@@ -19873,7 +20301,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -19890,7 +20318,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -19900,7 +20328,7 @@
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: capacity or production milestone"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -19910,7 +20338,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: capacity or production milestone"
       ]
     },
     {
@@ -21789,6 +22217,66 @@
       ]
     },
     {
+      "id": "7556bb1988fe254286e793ab",
+      "title": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber — But There's a Big Problem Standing in the Way - Tesla - Benzinga",
+      "summary": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber — But There's a Big Problem Standing in the Way - Tesla Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdGZ5VW9wa3p2QkdjdGxRRlU5TDZrNERHbWpoMlNpSHZ2ZlQ2UmVJRDRfWmFPTDF2czBTM0cxMXBEb2pPWS1LMGVwR2ZGc2JpM1JtMXJYOTRQWHhHMW56dTVRTjFNRm14WXM0bzF5bUpZRWl4U04xSFhtQ3k4VXk5ell2dlgwbDlORXNTMmhqdVVaYThOaHZfeUpiWGFCTkFJS1A0ZVpFY1oydnFIRnFKLXdFMlMxQmp6bG8xLXgxYmZnTXJXeFRvOHZfR1l2VmJ5TWRqM0dlVVZiVHVidy1lNjk1QWpxWkpuTW4yQVEyak5kaHU1WFZKQmZR?oc=5",
+      "published_at": "2026-12-24T14:00:08+00:00",
+      "publisher": "benzinga.com",
+      "publisher_name": "Benzinga",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "TSLA",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber — But There's a Big Problem Standing in the Way - Tesla Benzinga",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, TSLA, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:26:56.986974+00:00"
+    },
+    {
       "id": "57349275244e4df5e066",
       "title": "TSMC Is 28% Below Its High. A Vice President and Another Executive’s Spouse Just Bought $171,000 of Stock - Yahoo Finance",
       "summary": "TSMC Is 28% Below Its High. A Vice President and Another Executive’s Spouse Just Bought $171,000 of Stock &nbsp;&nbsp; Yahoo Finance",
@@ -22742,7 +23230,7 @@
       ],
       "impact_score": 12,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "analysis_mode": "Rule-based preliminary screening",
       "credibility": "Unrated",
@@ -22753,7 +23241,7 @@
         "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
         "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
         "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 12,
         "confidence_0_100": 35,
         "facts": [
@@ -22761,14 +23249,14 @@
         ],
         "interpretation": [
           "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: stock price declines"
         ],
         "limitations": [
           "No AI provider configured; this is preliminary triage only."
         ]
       },
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: stock price declines"
       ]
     },
     {
@@ -24330,7 +24818,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 30,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -24347,7 +24835,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 30,
         "confidence_0_100": 35,
         "facts": [
@@ -24357,7 +24845,7 @@
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: share price rebounds or rallies"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -24367,7 +24855,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: share price rebounds or rallies"
       ]
     },
     {
@@ -25093,7 +25581,7 @@
       ],
       "impact_score": 12,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "analysis_mode": "Rule-based preliminary screening",
       "credibility": "Unrated",
@@ -25104,7 +25592,7 @@
         "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
         "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
         "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 12,
         "confidence_0_100": 35,
         "facts": [
@@ -25112,14 +25600,14 @@
         ],
         "interpretation": [
           "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: financial metric improves"
         ],
         "limitations": [
           "No AI provider configured; this is preliminary triage only."
         ]
       },
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: financial metric improves"
       ]
     },
     {
@@ -26628,14 +27116,14 @@
         ],
         "interpretation": [
           "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: Negative cues: stock falls"
+          "Sentiment evidence: Negative cues: stock falls, stock price declines"
         ],
         "limitations": [
           "No AI provider configured; this is preliminary triage only."
         ]
       },
       "direction_basis": [
-        "Negative cues: stock falls"
+        "Negative cues: stock falls, stock price declines"
       ]
     },
     {
@@ -27123,7 +27611,7 @@
       ],
       "impact_score": 35,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "analysis_mode": "Rule-based preliminary screening",
       "credibility": "Unrated",
@@ -27134,7 +27622,7 @@
         "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
         "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
         "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 35,
         "confidence_0_100": 35,
         "facts": [
@@ -27142,14 +27630,14 @@
         ],
         "interpretation": [
           "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: financial metric declines"
         ],
         "limitations": [
           "No AI provider configured; this is preliminary triage only."
         ]
       },
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: financial metric declines"
       ]
     },
     {
@@ -27311,7 +27799,7 @@
         "interpretation": [
           "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
           "Sentiment evidence: Positive cues: record revenue",
-          "Sentiment evidence: Negative cues: shares fall"
+          "Sentiment evidence: Negative cues: shares fall, financial metric declines, stock price declines"
         ],
         "limitations": [
           "No AI provider configured; this is preliminary triage only."
@@ -27319,7 +27807,7 @@
       },
       "direction_basis": [
         "Positive cues: record revenue",
-        "Negative cues: shares fall"
+        "Negative cues: shares fall, financial metric declines, stock price declines"
       ]
     },
     {
@@ -28245,7 +28733,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 8,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 25,
       "matched_signals": [],
       "analysis_mode": "Transparent rule-based screening",
@@ -28254,7 +28742,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 8,
         "confidence_0_100": 25,
         "facts": [
@@ -28264,7 +28752,7 @@
         "interpretation": [
           "Matched screening categories: none; low-information headline",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: financial metric improves"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -28274,7 +28762,7 @@
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: financial metric improves"
       ]
     },
     {
@@ -28322,372 +28810,6 @@
         ]
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "0a6f8507def537aec1a198c8",
-      "title": "Intel reportedly taps TSMC for more Nova Lake chips - digitimes",
-      "summary": "Intel reportedly taps TSMC for more Nova Lake chips &nbsp;&nbsp; digitimes",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9IRWZJYVl4RFhXQ3pZNDZxNFZDVVczdWI3MHFwUVNDSFAxVUM3SmROMy1CVmh0MkxmbWRTMV82NUo3MldKMHA1OEhOUmdlRjRUUVAzSk8zal9tLVRrc1NJTlp0SnVHM2Q1Ti1mQ3E0dUxOdy1waGsxSW1Ga1RPblp2NTQ2a1dKUVJSd1FadUEtck0?oc=5",
-      "published_at": "2026-12-23T00:20:46+00:00",
-      "publisher": "digitimes.com",
-      "publisher_name": "digitimes",
-      "source_type": "News discovery feed",
-      "source_feed": "TSMC company and market news",
-      "symbols": [
-        "TSMC"
-      ],
-      "source_quality": "Industry media",
-      "source_quality_note": "Specialist semiconductor / technology publisher",
-      "impact_score": 15,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 40,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Intel reportedly taps TSMC for more Nova Lake chips digitimes",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 15,
-        "confidence_0_100": 40,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "6e1085211c19e1c326db",
-      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus - Yahoo Finance",
-      "summary": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVVOOWpFMUpfQ2VsekU2YUlCbFVPc1JuQ1ZlZEd2VFJPVDJ0Q2d6UENLTTZaaUR6c3ZEN3h4QVNUQ3dMNmpLajlRc2h5OXgzMjNKcVF2ZmJ0bndpSkxydWZqYURfYU5aOVVlak56S0o2M3FaanRlOEJoZEhTNFg3UTBOc2Zyck40T1hsY05vcWxXYXhRQUh0enRLSWNUTW1vS0FMMHI1Qzdma3pfckE?oc=5",
-      "published_at": "2026-12-23T00:12:00+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "ff4c7018ad3885377f9fc34a",
-      "title": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation (VHYA.L) - Yahoo Finance Singapore",
-      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation (VHYG.L) holdings Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15YmFhV2tvWGt0blYwc3pfYmgzNlhJOG5ZdnVDRkIwT0Z5eXpOMllJaW1wTER6ZTBMakV1TVZ0Y0ZRdlZPZldvNzVmSXZhWGsyQjk1WA?oc=5",
-      "published_at": "2026-12-23T00:08:05+00:00",
-      "publisher": "sg.finance.yahoo.com",
-      "publisher_name": "Yahoo Finance Singapore",
-      "source_type": "News discovery feed",
-      "source_feed": "VWCE and Vanguard fund news",
-      "symbols": [
-        "VWCE"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "fund_or_index",
-          "matched_terms": [
-            "ftse all-world"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation (VHYA.L) Yahoo Finance Singapore",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: VWCE"
-        ],
-        "interpretation": [
-          "Matched screening categories: fund_or_index",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "3b8e4b65fec4e82db710",
-      "title": "TSMC’s Stock Market Dominance is Getting Hard to Ignore - Yahoo Finance",
-      "summary": "TSMC’s Stock Market Dominance is Getting Hard to Ignore &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0tnWGN0bWpHNEdqMWRrWXpxVldOYTZ3bnp1MkFuRkhXNkFxQ2p2SnFDU1Q4NjNQa2h3NTZMb0hzelg1QmZuLVlYU3hDal9ZTUV4ZE4tSVJLR3JNV2hGTmNyUXVySEtlYnpwZUlVeWFGcGE4c3M1V1p0T2ZMbzZ4aTZrR0lteHB5ZFZ5V2FMVG1YeVJWcEVCSl85NHFBSjd1S0E?oc=5",
-      "published_at": "2026-12-23T00:03:00+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC’s Stock Market Dominance is Getting Hard to Ignore &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "a1e004635b3f4af9be23cb75",
-      "title": "Taiwan Semiconductor Manufacturing Co. Ltd. filed SEC form 4 (2026-12-23)",
-      "summary": "SEC filing form 6-K. The filing is a primary disclosure source. The form type alone does not establish whether the information is positive or negative.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "publisher": "sec.gov",
-      "publisher_name": "U.S. Securities and Exchange Commission",
-      "source_type": "SEC filing",
-      "source_feed": "SEC EDGAR submissions",
-      "symbols": [
-        "TSMC"
-      ],
-      "filing_type": "4",
-      "source_quality": "Primary",
-      "source_quality_note": "Official regulator or government source",
-      "impact_score": 26,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 60,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "SEC filing form 4. The filing is a primary disclosure source. The form type alone does not establish whether the information is positive or negative.",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 26,
-        "confidence_0_100": 60,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "b8e5a110301080287554",
-      "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights - NewsBreak: Local News & Alerts",
-      "summary": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTlc1QnNZRVlZNEl5Vi1QRERxWEtyX2Y4VVJ6SFdDekxsc3BGSnpvQUh4M25CR1lEeEd2VEN3Z1RmNGc3WnVKYVhjVG9jcEtNeGFIRXMxU2g1YjJrbERLRVV2V1hVWURTNE8td1FJZk9NdkFQQzlzX3A4Z3Fha0d1cUJRTkwwdlNDV1Jjc1B1UjdVNHNZd21NRmYzOURWeFRTNllrRkhnLTBkQ3pGc3c0bi1VZ2o2Z0Z4NHQ3MTlLaUJUTzZMSUwxcXhFYTVWOXdZdHl5alpjWm9XWEk?oc=5",
-      "published_at": "2026-12-22T23:03:35+00:00",
-      "publisher": "newsbreak.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "b4a41d00f70659db3bfd",
-      "title": "Here's Why ASML (ASML) Fell More Than Broader Market - Yahoo Finance",
-      "summary": "Here's Why ASML (ASML) Fell More Than Broader Market &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1NZTkRxZ1FFWFpYakhrSExpeFk2UG9CVW9PNzBsUzFadmpLN1BfZmFJSDI4NlpDakQtUDBZRDhrTkFPcHJnQzdMN1NpekMtVzNqV3cyQmt5WlZIbkhjTkZoYU9RYXNNN2d0YS1JZVpHWXJrbmR2Zml1TU1fN2ZNVlhMQ2dlWFVweGlpWVBtTWFUYUE?oc=5",
-      "published_at": "2026-12-22T21:50:02+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Here's Why ASML (ASML) Fell More Than Broader Market &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ]
-    },
-    {
-      "id": "b4cc4f59f01591b68b09",
-      "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights - Yahoo Finance",
-      "summary": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTJSdkwwR2dERzhSXzY1VzZGYVZtOW53Q2lHUVJ2cE9EVWY2Y3hJZFpLWUlTdHZURUhRMGYwNERRZ0JjWVh6Y1ZiMzRMT2V5emt3ZTRab3ZOLU5faVpaczU1Y3hjcHg2dEN5ZHFGNTFOU3dYR3doWm5ZeWtldDA5Zmk0T3BFWWZKT0pldFN0SjNWM2lyVmJBRw?oc=5",
-      "published_at": "2026-12-22T21:45:05+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
       "direction_basis": [
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ]
