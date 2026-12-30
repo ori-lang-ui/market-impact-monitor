@@ -248,7 +248,7 @@ def domain_matches(host, domains):
 def source_quality(host):
     if domain_matches(host, ["sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]):
         return "Primary", "Official regulator or government source", 18
-    if domain_matches(host, ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com"]):
+    if domain_matches(host, OFFICIAL_DOMAINS):
         return "Primary", "Company, fund provider or index-owner source", 18
     if domain_matches(host, HIGH_CRED_DOMAINS):
         return "Established media", "Established financial news publisher; verify the underlying document", 12
