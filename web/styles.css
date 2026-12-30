@@ -16,3 +16,44 @@
 .research-foot{display:flex;justify-content:space-between;gap:12px;margin-top:14px;color:var(--muted);font-size:10px}
 @media(max-width:850px){.research-grid{grid-template-columns:repeat(2,1fr)}.research-heading{flex-direction:column}.research-foot{flex-direction:column}}
 @media(max-width:520px){.research-mandate{padding:16px}.research-grid{grid-template-columns:1fr}.research-heading h2{font-size:23px}.research-status{white-space:normal}}
+
+
+/* Clickable investment tiles and individual stock detail views */
+.holding-button{appearance:none;-webkit-appearance:none;width:100%;display:block;text-align:left;color:var(--text);font:inherit;cursor:pointer;transition:border-color .15s ease,transform .15s ease,background .15s ease}
+.holding-button:hover{border-color:var(--cyan);transform:translateY(-2px);background:linear-gradient(145deg,#19304a,#112238)}
+.holding-button:focus-visible,.back-button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.holding-action{color:var(--cyan);font-size:10px;font-weight:800}
+.tone-badge{display:inline-flex;align-items:center;font-size:10px;line-height:1;padding:5px 8px;border-radius:6px;font-weight:850;letter-spacing:.5px;text-transform:uppercase}
+.tone-positive{background:#73d6a11e;color:var(--green);border:1px solid #73d6a144}
+.tone-negative{background:#ff7f871e;color:var(--red);border:1px solid #ff7f8744}
+.tone-mixed{background:#f5c46b1e;color:var(--amber);border:1px solid #f5c46b44}
+.tone-unclear{background:#91a2ba1e;color:#b4c1d2;border:1px solid #91a2ba44}
+.stock-detail{display:grid;gap:15px;margin:12px 0 42px}
+.back-button{justify-self:start;background:transparent;color:var(--cyan);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:inherit;font-size:12px;font-weight:750;cursor:pointer}
+.back-button:hover{border-color:var(--cyan);background:#69d5d00d}
+.stock-profile{padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#17263b,#101b2c)}
+.stock-profile-top{display:flex;align-items:start;justify-content:space-between;gap:24px}
+.stock-title-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stock-title-line h2{font-size:clamp(24px,4vw,36px);letter-spacing:-1px;margin:8px 0}
+.stock-symbol{font-size:12px;font-weight:850;letter-spacing:.8px;padding:6px 9px;border-radius:6px;background:#69d5d01a;color:var(--cyan);border:1px solid #69d5d044}
+.stock-focus{margin:0;color:#d0dbe8;max-width:760px;font-size:14px}
+.stock-profile-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.stock-profile-meta span{font-size:10px;color:var(--muted);background:#0d1828;border:1px solid var(--line);border-radius:5px;padding:5px 8px}
+.stock-history-total{display:flex;flex-direction:column;align-items:flex-end;white-space:nowrap}
+.stock-history-total b{font-size:32px;line-height:1.1}
+.stock-history-total span{font-size:10px;color:var(--muted)}
+.stock-method-note{border-top:1px solid var(--line);padding-top:13px;margin:16px 0 0;color:var(--muted);font-size:11px}
+.stock-tone-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tone-stat{padding:15px 17px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
+.tone-stat span{display:block;font-size:10px;font-weight:850;letter-spacing:1.2px}
+.tone-stat b{display:block;font-size:27px;margin-top:4px}
+.tone-stat-positive span{color:var(--green)}
+.tone-stat-negative span{color:var(--red)}
+.tone-stat-mixed span{color:var(--amber)}
+.tone-stat-unclear span{color:#b4c1d2}
+.stock-news-toolbar{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-top:12px}
+.stock-news-toolbar h3{margin:4px 0 0;font-size:22px;letter-spacing:-.6px}
+.exposure-note{display:flex;gap:7px;flex-wrap:wrap;align-items:baseline;color:var(--muted);font-size:11px;margin:8px 0}
+.exposure-note b{color:var(--cyan)}
+@media(max-width:850px){.stock-news-toolbar{align-items:start;flex-direction:column}.stock-news-toolbar .filters{width:100%;flex-wrap:wrap}.stock-news-toolbar .filters input{flex:1}.stock-profile-top{flex-direction:column}.stock-history-total{align-items:start}}
+@media(max-width:520px){.stock-profile{padding:16px}.stock-tone-metrics{gap:7px}.tone-stat{padding:11px}.tone-stat span{font-size:8px;letter-spacing:.8px}.tone-stat b{font-size:23px}.stock-news-toolbar h3{font-size:20px}.stock-news-toolbar .filters select{flex:1;min-width:120px}.stock-news-toolbar .filters input{min-width:100%}}
