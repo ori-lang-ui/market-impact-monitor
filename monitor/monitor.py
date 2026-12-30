@@ -164,16 +164,16 @@ def normalize_sentiment_text(value):
     """Normalize punctuation and hyphenation so equivalent phrases match consistently."""
     text = clean(value).lower()
     text = re.sub(r"[^a-z0-9]+", " ", text)
-    return re.sub(r"\\s+", " ", text).strip()
+    return re.sub(r"\s+", " ", text).strip()
 
 def phrase_is_negated(text, start):
     """Ignore a directional phrase when a short, explicit negation precedes it."""
     prefix = text[max(0, start - 60):start].strip()
-    if re.search(r"\\bnot only\\b", prefix):
+    if re.search(r"\bnot only\b", prefix):
         return False
     return bool(re.search(
-        r"\\b(?:not|never|no|without|failed to|fails to|did not|does not|do not|"
-        r"has not|have not|had not|unable to|unlikely to)\\b(?:\\s+\\w+){0,3}\\s*$",
+        r"\b(?:not|never|no|without|failed to|fails to|did not|does not|do not|"
+        r"has not|have not|had not|unable to|unlikely to)\b(?:\s+\w+){0,3}\s*$",
         prefix
     ))
 
