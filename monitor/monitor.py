@@ -165,6 +165,34 @@ NEGATIVE = [
     "bookings fall", "vehicle recall", "announces a vehicle recall", "falling profits"
 ]
 
+# Flexible headline structures complement the exact phrase list. These are
+# tied to financial metrics, orders, company milestones or market action.
+POSITIVE_PATTERNS = [
+    ("financial metric improves", r"\b(?:revenue|income|earnings|profits?|sales|cash flow|backlog|orders?|bookings|shipments|deliveries|procedures|market share)\b(?:\s+\w+){0,4}\s+\b(?:up|higher|rose|rises|surged|surges|grew|grows|increased|increases|accelerated|accelerates|expanded|expands|jumped|jumps|rebounded|rebounds|recovered|recovers|doubled|doubles)\b"),
+    ("financial metric growth stated before the metric", r"\b(?:up|higher|rose|rises|surged|surges|grew|grows|increased|increases|accelerated|accelerates|expanded|expands|jumped|jumps|rebounded|rebounds|recovered|recovers|doubled|doubles)\b(?:\s+\w+){0,5}\b(?:revenue|income|earnings|profits?|sales|cash flow|backlog|orders?|bookings|shipments|deliveries|procedures|market share)\b"),
+    ("large customer order", r"\borders?\s+\$?\d+(?:[.,]\d+)?\s*(?:billion|bn|million|m)\b"),
+    ("demand outpaces or fills supply", r"\bdemand\b(?:\s+\w+){0,5}\b(?:outpaces?|exceeds?|fills?|surges?|accelerates?)\b"),
+    ("wins contract or approval", r"\b(?:wins?|secures?|secured|awarded|receives?|received|gains?|gained)\b(?:\s+\w+){0,6}\b(?:contracts?|approval|clearance|deal|design wins?|orders?)\b"),
+    ("share price rebounds or rallies", r"\b(?:stock|shares|share price)\b.{0,45}\b(?:rebound(?:s|ed)?|rall(?:y|ies|ied)|jump(?:s|ed)?|rise(?:s|n)?|climb(?:s|ed)?|gain(?:s|ed)?)\b"),
+    ("capacity or production milestone", r"\b(?:mass production|production ramp|production begins|begins production|capacity doubles|doubles capacity)\b"),
+    ("growth outlook improves", r"\b(?:lifts?|raises?|upgrades?|boosts?)\b(?:\s+\w+){0,3}\b(?:guidance|outlook|forecast|target)\b"),
+    ("record financial result", r"\b(?:record|all time high|all time record)\b(?:\s+\w+){0,3}\b(?:revenue|income|earnings|profits?|sales|orders?|backlog|bookings)\b"),
+    ("price increase or pricing power", r"\b(?:price|prices|pricing)\b(?:\s+\w+){0,4}\b(?:hike|hikes|hiked|increase|increases|increased|raised|rise|rises)\b"),
+    ("investment analyst upgrade", r"\b(?:analyst|analysts)\b(?:\s+\w+){0,3}\b(?:upgrade|upgrades|upgraded|raise|raises|raised)\b"),
+]
+
+NEGATIVE_PATTERNS = [
+    ("financial metric declines", r"\b(?:revenue|income|earnings|profits?|sales|cash flow|backlog|orders?|bookings|shipments|deliveries|procedures|market share)\b(?:\s+\w+){0,4}\s+\b(?:down|lower|fell|fall|declined|declines|dropped|drops|decreased|decreases|slowed|slows|weakened|weakens|contracted|contracts|shrunk|shrinks)\b"),
+    ("financial metric falls before the metric", r"\b(?:falls?|fell|drops?|dropped|declines?|declined|decreases?|decreased|weakened|weakens|slowed|slows)\b(?:\s+\w+){0,5}\b(?:revenue|income|earnings|profits?|sales|cash flow|backlog|orders?|bookings|shipments|deliveries|procedures|market share)\b"),
+    ("expanded investigation or probe", r"\b(?:investigation|investigations|probe|probes)\b.{0,55}\b(?:expand(?:s|ed)?|widen(?:s|ed)?|cover(?:s|ed)?|target(?:s|ed)?)\b"),
+    ("regulator starts or expands probe", r"\b(?:regulator|regulators|agency|authorities)\b.{0,55}\b(?:probe|investigat(?:e|es|ed|ing)|scrutiniz(?:e|es|ed|ing))\b"),
+    ("robotaxi or product service paused", r"\b(?:robotaxi|service|production|deliveries|launch)\b(?:\s+\w+){0,4}\b(?:pause|pauses|paused|suspend|suspends|suspended|halt|halts|halted)\b"),
+    ("stock price declines", r"\b(?:stock|shares|share price)\b.{0,45}\b(?:slip(?:s|ped)?|fall(?:s|en)?|drop(?:s|ped)?|declin(?:e|es|ed)|plung(?:e|es|ed)|tumble(?:s|d)?|sell off)\b"),
+    ("company faces a fine or revenue risk", r"\b(?:faces?|risks?)\b(?:\s+\w+){0,4}\b(?:fine|penalty|revenue risk|lawsuit|investigation|probe|recall)\b"),
+    ("analyst downgrade or cut", r"\b(?:analyst|analysts)\b(?:\s+\w+){0,3}\b(?:downgrade|downgrades|downgraded|cut|cuts|cutting)\b"),
+    ("robotaxi or product launch delayed", r"\b(?:launch|rollout|deployment|robotaxi)\b(?:\s+\w+){0,4}\b(?:delay(?:ed|s)?|postpon(?:e|es|ed)|push(?:ed)? back)\b"),
+]
+
 def normalize_sentiment_text(value):
     """Normalize punctuation and hyphenation so equivalent phrases match consistently."""
     text = clean(value).lower()
@@ -193,13 +221,20 @@ def phrase_hits(text, phrases):
             hits.append(phrase)
     return hits
 
+def regex_direction_hits(text, patterns):
+    """Return labels for flexible regex cues found in normalized headline text."""
+    return [label for label, pattern in patterns if re.search(pattern, text)]
+
+
 def classify_direction(event):
     """Classify headline/snippet direction while preserving ambiguity when cues are absent."""
     text = normalize_sentiment_text(
         event.get("title", "") + " " + event.get("summary", "")
     )
     positive_hits = phrase_hits(text, POSITIVE)
+    positive_hits.extend(regex_direction_hits(text, POSITIVE_PATTERNS))
     negative_hits = phrase_hits(text, NEGATIVE)
+    negative_hits.extend(regex_direction_hits(text, NEGATIVE_PATTERNS))
     if positive_hits and negative_hits:
         direction = "mixed"
     elif positive_hits:
