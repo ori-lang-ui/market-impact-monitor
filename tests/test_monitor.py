@@ -184,6 +184,33 @@ class MonitorRulesTests(unittest.TestCase):
         no_change = monitor.classify_direction({"title": "TSMC did not report record revenue"})
         self.assertEqual(no_change["direction"], "unclear")
 
+    def test_regex_classifier_catches_common_financial_headline_structures(self):
+        positive_examples = [
+            "SK Hynix Orders $7 Billion in ASML DUV Chip Equipment",
+            "TSMC to Capture 90% of Fourth-Quarter Foundry Growth",
+            "NVIDIA AI Infrastructure Demand Fuels Share Rally",
+            "Key facts: Symbotic posts $133 million income, $22.3 billion backlog; support revenue up 62%",
+            "Hyundai Motor stock rebounds 2.25%",
+            "Teradyne Rides on Strong AI Infrastructure Demand",
+            "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices"
+        ]
+        for title in positive_examples:
+            with self.subTest(title=title):
+                self.assertEqual(monitor.classify_direction({"title": title})["direction"], "positive")
+
+        negative_examples = [
+            "Federal Regulators Expand Investigation Involving Tesla Door Handles",
+            "Tesla stock slips below $400 amid robotaxi pause and analyst cuts",
+            "U.S. Tightens Semiconductor Export Controls on China"
+        ]
+        for title in negative_examples:
+            with self.subTest(title=title):
+                self.assertEqual(monitor.classify_direction({"title": title})["direction"], "negative")
+
+    def test_mixed_financial_headline_with_revenue_record_and_share_fall(self):
+        title = "Applied Materials reports record revenue and shares fall on China export threat"
+        self.assertEqual(monitor.classify_direction({"title": title})["direction"], "mixed")
+
     def test_classifier_keeps_neutral_or_unsubstantiated_news_unclear(self):
         result = monitor.classify_direction({
             "title": "Investors eye space as an extension of AI infrastructure bets"
