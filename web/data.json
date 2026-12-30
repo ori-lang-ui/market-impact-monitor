@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:34:23.779361+00:00",
+  "updated_at": "2026-12-30T18:47:17.064799+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Symbotic official-domain search",
@@ -189,12 +189,12 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 90
       },
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 95
       },
       {
         "name": "Robotaxi and autonomous mobility",
@@ -204,11 +204,11 @@
     ],
     "errors": [],
     "new_events_this_run": 11,
-    "historical_direction_changes": 1,
+    "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
     "candidates_this_run": 565,
-    "deduplicated_candidates": 175,
-    "unique_candidates_this_run": 390,
+    "deduplicated_candidates": 176,
+    "unique_candidates_this_run": 389,
     "historical_records_before_pruning": 511,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
@@ -573,6 +573,78 @@
         "TSMC": "unclear",
         "AMAT": "unclear"
       }
+    },
+    {
+      "id": "03e652b8ce2932a5c3b6c8b8",
+      "title": "Fermi Secures AI Data Center Customer for Texas Campus - TradingView",
+      "summary": "Fermi Secures AI Data Center Customer for Texas Campus TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDdJQ1VnNE5la1A4TFN4MDM5MnpCVm9XdkRCS2ZMRzF3bmwtYXNYVjZEMEVUNWNQZGE4TGVPSWtjR3VsUldHUGk1ZDlGZ0N6Zk4zanliRlJSbFVSUEdzTTVPcFdkc1k0bDU2a0s4bnNXNlA0SGthcmR2NVFWeVcxMlJmckpxS0dJU1kyWGwxbzF6MVptdTV4dFRDVTdmcHlrblZYb0c1TDQwUld4SEJkeHFQaw?oc=5",
+      "published_at": "2026-12-30T17:27:31+00:00",
+      "publisher": "tradingview.com",
+      "publisher_name": "TradingView",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Fermi Secures AI Data Center Customer for Texas Campus TradingView",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:47:17.064799+00:00"
     },
     {
       "id": "94a9bf121b1278d2b909208c",
@@ -13783,6 +13855,72 @@
         "QCOM": "unclear",
         "TSLA": "unclear"
       }
+    },
+    {
+      "id": "223943a43a6a36711afdfcb2",
+      "title": "Lucid builds Uber's robotaxi on the same line as its luxury Gravity SUV - Yahoo",
+      "summary": "Lucid builds Uber's robotaxi on the same line as its luxury Gravity SUV Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUtGeGdDelNZQzJBVzZETzhkTmxCVTBWeUhOeW5kV3NCOGJOTlh1NVU5OGhqWDNqdjdjWnFoUHdIX0FXeXkxSjlzRlFYeWVoTm9NSDdtb0VTX05id2JOTm5FbE5zSkROWjlkZF95WVA3LUJyQlpCNmlXNnlZNHZCU1RRWXJBdVhT?oc=5",
+      "published_at": "2026-12-28T17:18:50+00:00",
+      "publisher": "yahoo.com",
+      "publisher_name": "Yahoo",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Lucid builds Uber's robotaxi on the same line as its luxury Gravity SUV Yahoo",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:47:17.064799+00:00"
     },
     {
       "id": "ceca923662885d6213fc0011",
@@ -31661,103 +31799,6 @@
       ],
       "symbol_directions": {
         "ASML": "unclear"
-      }
-    },
-    {
-      "id": "3cac8155211713634cd7",
-      "title": "What Could New Export Rules Mean For Applied Materials (AMAT)? - Yahoo Finance",
-      "summary": "What Could New Export Rules Mean For Applied Materials (AMAT)? &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWpZd1BONGFCMTVrSTBfSHlKaE00NW1tS2F5RVF5TEowaGRQMlZ1WnRKemczTnFVaWdyM1BldG9Ed09KQjZZbXdjZEdodVpyaFZWcnZ4Sy14Qjk3RVNoSmVuYmN3T2d1TTJzTmNTSjBYRDlWVmNpbFU0OFk1c0dyWmpXeGhYNlZQVUI0bmxUS2VZVXdqaGxZ?oc=5",
-      "published_at": "2026-12-23T01:09:00+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "What Could New Export Rules Mean For Applied Materials (AMAT)? &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "11774522134076dfb5589124",
-      "title": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant - TradingView",
-      "summary": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbzNsR3pQWkVyWHgyS0pJWDhOOGwxakd6NHhLbFlZVER0cmx0LXFycnkzamFheFdkbzVfVVJhYjZQY2hjM1o2dnNRcl9TSjdHcThNc0ZneEVPclB1eFJ5eVVmY0NoRDdPTzRvZkNuc1pBVTVlOWs5NVg0YnJqY2p4MlhBYW93QTc5V2ZDQWF5Rzg4ck5kZkhhTWFDSlE3NG16UHZSQUI0WnprY0taN0kzend3T01iYXlESmE2QzUxUzVLUjFSLWdyNmRwRVV3OTZCeldLM1E0REVISHN5?oc=5",
-      "published_at": "2026-12-23T01:00:00+00:00",
-      "publisher": "tradingview.com",
-      "publisher_name": "TradingView",
-      "source_type": "News discovery feed",
-      "source_feed": "TSMC company and market news",
-      "symbols": [
-        "TSMC"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 8,
-      "severity": "ROUTINE",
-      "direction": "positive",
-      "confidence": 25,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant TradingView",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "positive",
-        "impact_score_0_100": 8,
-        "confidence_0_100": 25,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: Positive cues: financial metric improves"
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "Positive cues: financial metric improves"
-      ],
-      "symbol_directions": {
-        "TSMC": "positive"
       }
     }
   ]
