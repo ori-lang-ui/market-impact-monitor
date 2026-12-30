@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:31:26.039498+00:00",
+  "updated_at": "2026-12-30T18:32:49.120471+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "Symbotic official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 18
+        "items_matched": 17
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -204,7 +204,7 @@
     ],
     "errors": [],
     "new_events_this_run": 11,
-    "historical_direction_changes": 0,
+    "historical_direction_changes": 9,
     "sentiment_rules_version": 2,
     "candidates_this_run": 564,
     "deduplicated_candidates": 175,
@@ -8864,7 +8864,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -8881,7 +8881,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -8891,7 +8891,7 @@
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: business rides strong demand"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -8901,7 +8901,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: business rides strong demand"
       ],
       "symbol_directions": {
         "AMAT": "unclear",
@@ -11403,7 +11403,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -11420,7 +11420,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -11430,7 +11430,7 @@
         "interpretation": [
           "Matched screening categories: orders_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: price increase or pricing power"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -11440,10 +11440,10 @@
       },
       "detected_at": "2026-12-29T05:49:23.355354+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: price increase or pricing power"
       ],
       "symbol_directions": {
-        "TSMC": "unclear"
+        "TSMC": "positive"
       }
     },
     {
@@ -13194,7 +13194,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -13211,7 +13211,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -13221,7 +13221,7 @@
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: demand drives share rally"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -13231,10 +13231,10 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: demand drives share rally"
       ],
       "symbol_directions": {
-        "NVDA": "unclear",
+        "NVDA": "positive",
         "GOOGL": "unclear",
         "AMZN": "unclear",
         "QCOM": "unclear",
@@ -14367,7 +14367,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -14384,7 +14384,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -14394,7 +14394,7 @@
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: business rides strong demand"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -14404,7 +14404,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: business rides strong demand"
       ],
       "symbol_directions": {
         "NVDA": "unclear",
@@ -14439,7 +14439,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 32,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 35,
       "matched_signals": [
         {
@@ -14456,7 +14456,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 32,
         "confidence_0_100": 35,
         "facts": [
@@ -14466,7 +14466,7 @@
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: business rides strong demand"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -14476,7 +14476,7 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: business rides strong demand"
       ],
       "symbol_directions": {
         "NVDA": "unclear",
@@ -14577,7 +14577,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 50,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "matched_signals": [
         {
@@ -14594,7 +14594,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 50,
         "confidence_0_100": 35,
         "facts": [
@@ -14604,7 +14604,7 @@
         "interpretation": [
           "Matched screening categories: geopolitical_or_export_control",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: tighter export controls"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -14614,10 +14614,10 @@
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: tighter export controls"
       ],
       "symbol_directions": {
-        "NVDA": "unclear"
+        "NVDA": "negative"
       }
     },
     {
@@ -23004,7 +23004,7 @@
       "source_quality_note": "Specialist semiconductor / technology publisher",
       "impact_score": 15,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "positive",
       "confidence": 40,
       "matched_signals": [],
       "analysis_mode": "Transparent rule-based screening",
@@ -23013,7 +23013,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "positive",
         "impact_score_0_100": 15,
         "confidence_0_100": 40,
         "facts": [
@@ -23023,7 +23023,7 @@
         "interpretation": [
           "Matched screening categories: none; low-information headline",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Positive cues: market share or foundry growth gains"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -23033,10 +23033,10 @@
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Positive cues: market share or foundry growth gains"
       ],
       "symbol_directions": {
-        "TSMC": "unclear"
+        "TSMC": "positive"
       }
     },
     {
@@ -27152,7 +27152,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 50,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "matched_signals": [
         {
@@ -27169,7 +27169,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 50,
         "confidence_0_100": 35,
         "facts": [
@@ -27179,7 +27179,7 @@
         "interpretation": [
           "Matched screening categories: geopolitical_or_export_control",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: tighter export controls"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -27189,12 +27189,12 @@
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: tighter export controls"
       ],
       "symbol_directions": {
-        "AMAT": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear"
+        "AMAT": "negative",
+        "ASML": "negative",
+        "TSMC": "negative"
       }
     },
     {
@@ -29697,7 +29697,7 @@
         "interpretation": [
           "Matched screening categories: geopolitical_or_export_control",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: Negative cues: export restrictions"
+          "Sentiment evidence: Negative cues: export restrictions, tighter export controls"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -29707,7 +29707,7 @@
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00",
       "direction_basis": [
-        "Negative cues: export restrictions"
+        "Negative cues: export restrictions, tighter export controls"
       ],
       "symbol_directions": {
         "AMAT": "unclear",
@@ -29914,7 +29914,7 @@
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
       "impact_score": 50,
       "severity": "ROUTINE",
-      "direction": "unclear",
+      "direction": "negative",
       "confidence": 35,
       "matched_signals": [
         {
@@ -29931,7 +29931,7 @@
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
+        "direction": "negative",
         "impact_score_0_100": 50,
         "confidence_0_100": 35,
         "facts": [
@@ -29941,7 +29941,7 @@
         "interpretation": [
           "Matched screening categories: geopolitical_or_export_control",
           "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+          "Sentiment evidence: Negative cues: tighter export controls"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -29951,12 +29951,12 @@
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00",
       "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        "Negative cues: tighter export controls"
       ],
       "symbol_directions": {
-        "AMAT": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear"
+        "AMAT": "negative",
+        "ASML": "negative",
+        "TSMC": "negative"
       }
     },
     {
