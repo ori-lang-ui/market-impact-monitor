@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:30:03.998235+00:00",
+  "updated_at": "2026-12-30T18:31:26.039498+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Symbotic official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -194,7 +194,7 @@
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 97
+        "items_matched": 95
       },
       {
         "name": "Robotaxi and autonomous mobility",
@@ -203,13 +203,13 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 12,
-    "historical_direction_changes": 7,
+    "new_events_this_run": 11,
+    "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 566,
+    "candidates_this_run": 564,
     "deduplicated_candidates": 175,
-    "unique_candidates_this_run": 391,
-    "historical_records_before_pruning": 512,
+    "unique_candidates_this_run": 389,
+    "historical_records_before_pruning": 511,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
@@ -26791,8 +26791,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: Positive cues: share price rebounds or rallies",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Positive cues: share price rebounds or rallies"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
