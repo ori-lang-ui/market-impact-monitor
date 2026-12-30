@@ -6,6 +6,16 @@ A free, rule-based investment event monitor for:
 - ASML Holding (ASML)
 - Taiwan Semiconductor Manufacturing Company (TSMC)
 - Applied Materials (AMAT)
+- NVIDIA (NVDA)
+- Alphabet / Google (GOOGL), including Google DeepMind and Waymo themes
+- Intuitive Surgical (ISRG)
+- FANUC (6954.T)
+- Amazon (AMZN), including AWS and warehouse robotics themes
+- Qualcomm (QCOM)
+- Symbotic (SYM)
+- Teradyne (TER), including Universal Robots and MiR
+- Hyundai Motor (005380.KS), including Boston Dynamics themes
+- Tesla (TSLA), including Optimus and autonomous mobility themes
 
 ## What it does
 
@@ -21,13 +31,13 @@ A free, rule-based investment event monitor for:
 
 ## Cost
 
-The application uses no paid AI API and does not require an AI key. GitHub Actions, GitHub Pages and ntfy have free usage options subject to their current plan limits and policies. There is no guarantee that third-party free tiers or scheduled job availability will remain unchanged.
+The application uses no paid AI API and does not require an AI key. It collects public RSS discovery results and SEC filing metadata; it does not fetch or independently verify every full article. GitHub Actions, GitHub Pages and ntfy have free usage options subject to their current plan limits and policies. There is no guarantee that third-party free tiers or scheduled job availability will remain unchanged.
 
 ## Global equity research mandate
 
 The dashboard now includes the institutional comparison framework requested: financial quality (20%), growth (20%), valuation (20%), competitive advantage (15%), risk (15%), and macro/industry positioning (10%). These are research weights, not live company scores. The system deliberately does not nominate a global winner, publish price targets, estimate expected returns, or run a DCF without current, dated financial statements, market prices, share counts, debt/cash, cash-flow forecasts and defensible discount-rate assumptions. It would be misleading to manufacture those inputs from headlines.
 
-The current free/no-API edition remains an event-monitoring system for VWCE, ASML, TSMC and Applied Materials. It is not yet a comprehensive global equity screener. Expanding it into a defensible global stock-selection platform requires structured, regularly refreshed financial and valuation data across exchanges, plus primary-source verification and analyst review. No AI API is used.
+The current free/no-API edition is an event-monitoring system for the 14 investments listed above, with additional industry-level AI, robotics, autonomous-mobility and semiconductor searches. It is not a comprehensive global equity screener. Expanding it into a defensible global stock-selection platform requires structured, regularly refreshed financial and valuation data across exchanges, plus primary-source verification and analyst review. No AI API is used.
 
 ## Reliability boundaries — read this
 
@@ -40,7 +50,7 @@ This is a screening and research aid, not an investment adviser, financial termi
 - Direction is inferred from explicit headline/summary phrases; neutral or ambiguous items remain uncertain.
 - The system does not fetch full article text, verify every claim, calculate valuation effects or compare information with market expectations.
 - VWCE coverage includes ETF/index/provider and broad global-market themes. It does not yet download the current official ETF holdings file and perform constituent-level look-through. A broad market event may be relevant to VWCE without being directly attributable to the fund.
-- SEC monitoring currently covers the three US-registered issuer filing records listed in monitor/config.json; it is not complete coverage of every exchange, regulator or filing jurisdiction.
+- SEC monitoring covers the US filing records listed in monitor/config.json (including NVIDIA, Alphabet, Intuitive Surgical, Amazon, Qualcomm, Symbotic, Teradyne and Tesla, alongside the existing ASML, TSMC and Applied Materials records). FANUC and Hyundai are monitored through news and official-domain RSS discovery, not this SEC feed. Coverage is not complete for every exchange, regulator or filing jurisdiction.
 - Scheduled GitHub workflows may be delayed or temporarily unavailable. Notifications are best-effort, not guaranteed emergency alerts.
 
 Always open the collected source, verify the original disclosure and assess whether the information is new and already reflected in market prices.
