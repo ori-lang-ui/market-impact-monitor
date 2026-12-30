@@ -178,7 +178,7 @@ POSITIVE_PATTERNS = [
     ("wins contract or approval", r"\b(?:wins?|secures?|secured|awarded|receives?|received|gains?|gained)\b(?:\s+\w+){0,6}\b(?:contracts?|approval|clearance|deal|design wins?|orders?)\b"),
     ("share price rebounds or rallies", r"\b(?:stock|shares|share price)\b.{0,45}\b(?:rebound(?:s|ed)?|rall(?:y|ies|ied)|jump(?:s|ed)?|rise(?:s|n)?|climb(?:s|ed)?|gain(?:s|ed)?)\b"),
     ("capacity or production milestone", r"\b(?:begins|starts|enters|ramps up|commences)\b(?:\s+\w+){0,4}\b(?:mass production|production ramp)\b|\bproduction begins\b|\bcapacity doubles\b|\bdoubles capacity\b"),
-    ("growth outlook improves", r"\b(?:lifts?|raises?|upgrades?|boosts?)\b(?:\s+\w+){0,3}\b(?:guidance|outlook|forecast|target)\b"),
+    ("growth outlook improves", r"\b(?:lifts?|raises?|upgrades?|boosts?)\b(?:\s+\w+){0,3}\s+(?:guidance|outlook|forecast|target)\b"),
     ("record financial result", r"\b(?:record|all time high|all time record)\b(?:\s+\w+){0,3}\b(?:revenue|income|earnings|profits?|sales|orders?|backlog|bookings)\b"),
     ("price increase or pricing power", r"\b(?:price|prices|pricing)\b(?:\s+\w+){0,4}\b(?:hike|hikes|hiked|increase|increases|increased|raised|rise|rises)\b|\bhikes?\b(?:\s+\w+){0,6}\s+prices?\b"),
     ("investment analyst upgrade", r"\b(?:analyst|analysts)\b(?:\s+\w+){0,3}\b(?:upgrade|upgrades|upgraded|raise|raises|raised)\b"),
