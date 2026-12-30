@@ -47,6 +47,10 @@ function eventImpact(event){
  const score=Number(event.impact_score);
  return Number.isFinite(score)?Math.max(0,Math.min(100,Math.round(score))):0;
 }
+function eventDirection(event,symbol=null){
+ const specific=symbol&&event.symbol_directions?event.symbol_directions[symbol]:null;
+ return normaliseDirection(specific||event.direction||analysis(event).direction);
+}
 function updateImpactLabels(){
  $('#impactFilterValue').textContent=$('#impactFilter').value;
  $('#stockImpactFilterValue').textContent=$('#stockImpactFilter').value;
@@ -59,7 +63,7 @@ function directMention(event,symbol){
 }
 function card(e,contextSymbol=null){
  const a=analysis(e);
- const tone=normaliseDirection(e.direction||a.direction);
+ const tone=eventDirection(e,contextSymbol);
  const impact=eventImpact(e);
  const facts=(a.facts||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
  const interp=(a.interpretation||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
@@ -92,7 +96,7 @@ function renderStockDetail(){
  const meta=STOCKS[activeSymbol];
  const related=allEvents.filter(e=>(e.symbols||[]).includes(activeSymbol));
  const counts={positive:0,negative:0,mixed:0,unclear:0};
- related.forEach(e=>counts[normaliseDirection(e.direction||analysis(e).direction)]++);
+ related.forEach(e=>counts[eventDirection(e,activeSymbol)]++);
  $('#stockName').textContent=meta.name;
  $('#stockSymbol').textContent=activeSymbol;
  $('#stockFocus').textContent=meta.focus;
@@ -116,7 +120,7 @@ function renderStockDetail(){
  $('#stockMixedCount').textContent=counts.mixed;
  $('#stockUnclearCount').textContent=counts.unclear;
  const tone=$('#stockToneFilter').value,minImpact=Number($('#stockImpactFilter').value),q=$('#stockSearchInput').value.toLowerCase();
- const filtered=related.filter(e=>(tone==='ALL'||normaliseDirection(e.direction||analysis(e).direction)===tone)&&eventImpact(e)>=minImpact&&((e.title+' '+e.summary+' '+e.publisher+' '+(e.publisher_name||'')).toLowerCase().includes(q)));
+ const filtered=related.filter(e=>(tone==='ALL'||eventDirection(e,activeSymbol)===tone)&&eventImpact(e)>=minImpact&&((e.title+' '+e.summary+' '+e.publisher+' '+(e.publisher_name||'')).toLowerCase().includes(q)));
  $('#stockEvents').innerHTML=filtered.length?filtered.map(e=>card(e,activeSymbol)).join(''):'<div class="empty">No matching stories for this company and filter. Lower the minimum impact score, change the direction, or clear the search.</div>';
 }
 function showStock(symbol){
