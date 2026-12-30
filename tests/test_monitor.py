@@ -123,8 +123,87 @@ class MonitorRulesTests(unittest.TestCase):
         }
         result = monitor.assess_event(event)
         self.assertEqual(result["severity"], "SIGNIFICANT")
-        self.assertEqual(result["direction"], "unclear")  # event category alone does not establish company-specific direction
+        self.assertEqual(result["direction"], "negative")  # explicit export restrictions are an adverse signal
         self.assertIn("geopolitical_or_export_control", [x["category"] for x in result["matched_signals"]])
+
+    def test_direction_classifier_detects_positive_signals_across_all_watchlist_sectors(self):
+        examples = [
+            ("VWCE", "Global equities rally as ETF inflows rise to a record"),
+            ("ASML", "ASML secures new EUV orders as demand accelerates"),
+            ("TSMC", "TSMC revenue surges and beats expectations"),
+            ("AMAT", "Applied Materials wins a major semiconductor equipment contract"),
+            ("NVDA", "NVIDIA data-centre demand exceeds supply"),
+            ("GOOGL", "Google Cloud revenue growth accelerates"),
+            ("ISRG", "da Vinci procedure growth accelerates and hospital adoption increases"),
+            ("6954.T", "FANUC orders recover and operating margins improve"),
+            ("AMZN", "AWS growth accelerates and customer demand strengthens"),
+            ("QCOM", "Qualcomm secures new design wins"),
+            ("SYM", "Symbotic wins a major warehouse automation contract"),
+            ("TER", "Teradyne semiconductor test bookings surge"),
+            ("005380.KS", "Hyundai vehicle deliveries rise and operating profit grows"),
+            ("TSLA", "Tesla deliveries beat expectations")
+        ]
+        for symbol, title in examples:
+            with self.subTest(symbol=symbol):
+                self.assertEqual(monitor.classify_direction({"title": title})["direction"], "positive")
+
+    def test_direction_classifier_detects_negative_signals_across_all_watchlist_sectors(self):
+        examples = [
+            ("VWCE", "Global equities sell off as broad-market risk aversion rises"),
+            ("ASML", "ASML faces new export restrictions and order cancellations"),
+            ("TSMC", "TSMC revenue falls as customers delay orders"),
+            ("AMAT", "Applied Materials faces weakening equipment demand and falling orders"),
+            ("NVDA", "NVIDIA customers consider alternatives amid growing competition"),
+            ("GOOGL", "Google faces an antitrust ruling and regulatory restrictions"),
+            ("ISRG", "Intuitive Surgical announces a product recall after a safety issue"),
+            ("6954.T", "FANUC orders plunge as China demand weakens"),
+            ("AMZN", "AWS customers cut spending and cloud demand slows"),
+            ("QCOM", "Qualcomm handset demand weakens and licensing revenue declines"),
+            ("SYM", "Symbotic faces deployment delays and customer cancellations"),
+            ("TER", "Teradyne bookings fall as semiconductor test demand weakens"),
+            ("005380.KS", "Hyundai announces a vehicle recall and warns of falling profits"),
+            ("TSLA", "Tesla deliveries fall and operating margins deteriorate")
+        ]
+        for symbol, title in examples:
+            with self.subTest(symbol=symbol):
+                self.assertEqual(monitor.classify_direction({"title": title})["direction"], "negative")
+
+    def test_classifier_marks_both_directions_as_mixed(self):
+        event = {
+            "title": "NVIDIA beats earnings estimates but customers consider alternatives",
+            "summary": "Strong data-centre demand continues while export restrictions threaten sales."
+        }
+        result = monitor.classify_direction(event)
+        self.assertEqual(result["direction"], "mixed")
+        self.assertTrue(any("Positive cues:" in item for item in result["direction_basis"]))
+        self.assertTrue(any("Negative cues:" in item for item in result["direction_basis"]))
+
+    def test_classifier_handles_negated_phrases_without_false_positive(self):
+        result = monitor.classify_direction({"title": "NVIDIA did not beat estimates"})
+        self.assertEqual(result["direction"], "negative")
+        no_change = monitor.classify_direction({"title": "TSMC did not report record revenue"})
+        self.assertEqual(no_change["direction"], "unclear")
+
+    def test_classifier_keeps_neutral_or_unsubstantiated_news_unclear(self):
+        result = monitor.classify_direction({
+            "title": "Investors eye space as an extension of AI infrastructure bets"
+        })
+        self.assertEqual(result["direction"], "unclear")
+
+    def test_reclassify_saved_events_updates_labels_and_explanations_but_preserves_scores(self):
+        history = [{
+            "title": "NVIDIA beats estimates but faces export restrictions",
+            "summary": "Strong demand continues.",
+            "direction": "uncertain",
+            "impact_score": 44,
+            "analysis": {"direction": "uncertain", "interpretation": ["Old note"]}
+        }]
+        changed = monitor.reclassify_saved_events(history)
+        self.assertEqual(changed, 1)
+        self.assertEqual(history[0]["direction"], "mixed")
+        self.assertEqual(history[0]["impact_score"], 44)
+        self.assertEqual(history[0]["analysis"]["direction"], "mixed")
+        self.assertTrue(any(x.startswith("Sentiment evidence:") for x in history[0]["analysis"]["interpretation"]))
 
     def test_low_information_headline_is_not_overstated(self):
         event = {
