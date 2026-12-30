@@ -106,6 +106,9 @@ POSITIVE = [
     "shares rally", "shares surge", "shares climb", "stock gains",
     "price target raised", "analyst upgrade", "analysts upgrade",
     "raises dividend", "dividend increase", "share buyback", "buyback expanded",
+    "procedure growth accelerates", "procedure volume increases", "hospital adoption increases",
+    "customer demand strengthens", "aws growth accelerates", "cloud revenue accelerates",
+    "orders recover", "order recovery",
     "inflows hit a record", "etf inflows rise", "expense ratio cut"
 ]
 
@@ -149,7 +152,12 @@ NEGATIVE = [
     "job cuts", "ceo resigns", "dividend cut", "shares plunge", "shares tumble",
     "shares slide", "shares fall", "stock drops", "stock falls", "shares sell off",
     "price target cut", "analyst downgrade", "analysts downgrade",
-    "etf outflows", "fund outflows", "expense ratio rises", "management fee increase"
+    "etf outflows", "fund outflows", "expense ratio rises", "management fee increase",
+    "equities sell off", "global stocks sell off", "stocks sell off", "market selloff",
+    "equity market selloff", "export control restrictions", "new export controls",
+    "new export restrictions", "antitrust ruling", "antitrust penalty",
+    "customers cut spending", "customers reduce spending", "cloud spending declines",
+    "bookings fall", "vehicle recall", "announces a vehicle recall", "falling profits"
 ]
 
 def normalize_sentiment_text(value):
@@ -174,8 +182,9 @@ def phrase_hits(text, phrases):
     hits = []
     for phrase in phrases:
         normalized = normalize_sentiment_text(phrase)
-        match = re.search(r"(?<![a-z0-9])" + re.escape(normalized) + r"(?![a-z0-9])", text)
-        if match and not phrase_is_negated(text, match.start()):
+        pattern = r"(?<![a-z0-9])" + re.escape(normalized) + r"(?![a-z0-9])"
+        matches = list(re.finditer(pattern, text))
+        if any(not phrase_is_negated(text, match.start()) for match in matches):
             hits.append(phrase)
     return hits
 
