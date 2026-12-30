@@ -74,7 +74,7 @@ class MonitorRulesTests(unittest.TestCase):
         event = {
             "symbols": ["TSMC"],
             "matched_signals": [{"category": "capital_and_capacity"}],
-            "direction": "uncertain",
+            "direction": "unclear",
             "source_type": "News discovery feed"
         }
         summary = monitor.plain_language_summary(event)
@@ -123,7 +123,7 @@ class MonitorRulesTests(unittest.TestCase):
         }
         result = monitor.assess_event(event)
         self.assertEqual(result["severity"], "SIGNIFICANT")
-        self.assertEqual(result["direction"], "uncertain")  # event category alone does not establish company-specific direction
+        self.assertEqual(result["direction"], "unclear")  # event category alone does not establish company-specific direction
         self.assertIn("geopolitical_or_export_control", [x["category"] for x in result["matched_signals"]])
 
     def test_low_information_headline_is_not_overstated(self):
@@ -137,9 +137,10 @@ class MonitorRulesTests(unittest.TestCase):
         }
         result = monitor.assess_event(event)
         self.assertEqual(result["severity"], "ROUTINE")
-        self.assertEqual(result["direction"], "uncertain")
+        self.assertEqual(result["direction"], "unclear")
         self.assertLessEqual(result["impact_score"], 20)
 
 
 if __name__ == "__main__":
     unittest.main()
+
