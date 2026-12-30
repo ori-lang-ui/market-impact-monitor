@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:05:14.566321+00:00",
+  "updated_at": "2026-12-30T08:55:10.254915+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "ASML official-domain search",
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 18
+        "items_matched": 17
       },
       {
         "name": "TSMC official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 13
       },
       {
         "name": "US BIS official policy search",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 10,
-    "candidates_this_run": 140,
+    "new_events_this_run": 11,
+    "candidates_this_run": 139,
     "deduplicated_candidates": 83,
-    "unique_candidates_this_run": 57,
-    "historical_records_before_pruning": 329,
+    "unique_candidates_this_run": 56,
+    "historical_records_before_pruning": 330,
     "stale_candidates_ignored": 13,
     "last_run_status": "ok"
   },
@@ -5274,6 +5274,59 @@
         ]
       },
       "detected_at": "2026-12-25T14:45:15.655544+00:00"
+    },
+    {
+      "id": "f971b655047100faebaaf084",
+      "title": "ASML provides updated view on demand outlook, capacity plans and business model at Investor Day meeting - TechInsights",
+      "summary": "ASML provides updated view on demand outlook, capacity plans and business model at Investor Day meeting TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFdXODFzY1QwLU5Rd0Vmc2lpNnF1N2RMdVpwRmJEVk1CcnE2QWxsSjRqUjctekZTOEdkbEVKOTdRczBXbDAyS0dGWlRPUFVUSl8zODFBVVZBS3BOTDRIeDhmUmpyUmFkYUZ4X0RKRTBEenhHd1paUHNlaUxfZzVGS0lKSElUT01ibjN0NWdGSngxTzE5SmNlbXdtUy1VMG80cXFHeWlCdUdjUXhOWVp1c2U4SUFBTHlMb1E?oc=5",
+      "published_at": "2026-12-23T17:55:12+00:00",
+      "publisher": "techinsights.com",
+      "publisher_name": "TechInsights",
+      "source_type": "News discovery feed",
+      "source_feed": "ASML company and market news",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "outlook"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ASML provides updated view on demand outlook, capacity plans and business model at Investor Day meeting TechInsights",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T08:55:10.254915+00:00"
     },
     {
       "id": "aa7c74e1d352325c6c355d23",
