@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T14:51:26.899265+00:00",
+  "updated_at": "2026-12-30T15:47:50.814749+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
-    "rss_feeds_ok": 15,
+    "rss_feeds_ok": 16,
     "rss_feeds_total": 16,
     "feed_status": [
       {
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 13
       },
       {
         "name": "US BIS official policy search",
@@ -68,8 +68,8 @@
       },
       {
         "name": "Reuters semiconductor sector coverage",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 1
       },
       {
         "name": "Financial Times semiconductor sector coverage",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 0
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -87,16 +87,14 @@
         "items_matched": 0
       }
     ],
-    "errors": [
-      "Reuters semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Areuters.com+semiconductor+OR+ASML+OR+TSMC+OR+%22Applied+Materials%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('"
-    ],
-    "new_events_this_run": 8,
-    "candidates_this_run": 139,
+    "errors": [],
+    "new_events_this_run": 9,
+    "candidates_this_run": 138,
     "deduplicated_candidates": 84,
-    "unique_candidates_this_run": 55,
-    "historical_records_before_pruning": 332,
+    "unique_candidates_this_run": 54,
+    "historical_records_before_pruning": 333,
     "stale_candidates_ignored": 13,
-    "last_run_status": "partial"
+    "last_run_status": "ok"
   },
   "events": [
     {
