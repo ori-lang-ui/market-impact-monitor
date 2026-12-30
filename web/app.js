@@ -41,6 +41,14 @@ function directionBadge(value){
  const v=normaliseDirection(value);
  return '<span class="tone-badge tone-'+v+'">'+directionLabel(v)+'</span>';
 }
+function eventImpact(event){
+ const score=Number(event.impact_score);
+ return Number.isFinite(score)?Math.max(0,Math.min(100,Math.round(score))):0;
+}
+function updateImpactLabels(){
+ $('#impactFilterValue').textContent=$('#impactFilter').value;
+ $('#stockImpactFilterValue').textContent=$('#stockImpactFilter').value;
+}
 function directMention(event,symbol){
  const meta=STOCKS[symbol];
  if(!meta)return false;
@@ -50,15 +58,17 @@ function directMention(event,symbol){
 function card(e,contextSymbol=null){
  const a=analysis(e);
  const tone=normaliseDirection(e.direction||a.direction);
+ const impact=eventImpact(e);
  const facts=(a.facts||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
  const interp=(a.interpretation||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
  const limits=(a.limitations||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
  const signals=(e.matched_signals||[]).map(x=>'<span class="chip">'+esc(String(x.category||'').replaceAll('_',' '))+'</span>').join('');
  const exposure=contextSymbol?'<div class="exposure-note"><b>'+(directMention(e,contextSymbol)?'Direct company mention':'Sector / theme match')+'</b><span>'+(directMention(e,contextSymbol)?'The headline or summary names this company.':'This story was associated through a related industry theme; company-specific financial exposure is not confirmed by the headline.')+'</span></div>':'';
  return '<article class="event">'+
- '<div class="event-head"><div><div class="event-meta">'+esc(e.publisher_name||e.publisher||'Unknown publisher')+' · '+date(e.published_at)+' · '+esc(e.source_quality||'Unverified')+' source</div><h3>'+esc(e.title)+'</h3></div><span class="severity '+esc(e.severity)+'">'+esc(e.severity)+'</span></div>'+
+ '<div class="event-head"><div><div class="event-meta">'+esc(e.publisher_name||e.publisher||'Unknown publisher')+' · '+date(e.published_at)+' · '+esc(e.source_quality||'Unverified')+' source</div><h3>'+esc(e.title)+'</h3></div></div>'+
  '<div class="chips">'+(e.symbols||[]).map(s=>'<span class="chip">'+esc(s)+'</span>').join('')+directionBadge(tone)+'<span class="chip">'+esc(e.analysis_mode||'Preliminary screening')+'</span></div>'+
- '<div class="score">Screening score: '+(Number(e.impact_score)||0)+'/100 <span class="event-meta">· Evidence confidence: '+(Number(e.confidence)||0)+'/100</span></div>'+
+ '<div class="impact-score-row"><span class="impact-score-label">Potential impact <strong>'+impact+'/100</strong></span><span class="event-meta">Evidence confidence: '+(Number(e.confidence)||0)+'/100</span></div>'+
+ '<div class="impact-track" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+impact+'" aria-label="Potential impact score '+impact+' out of 100"><span style="width:'+impact+'%"></span></div>'+
  '<p class="event-summary">'+esc(a.what_happened||e.summary||'Open the source for details.')+'</p>'+exposure+
  '<a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">Open collected source ↗</a>'+
  '<details class="event-details"><summary>Assessment, matched signals and limitations</summary><div class="analysis-grid">'+
@@ -71,9 +81,9 @@ function card(e,contextSymbol=null){
  '</div><p class="event-meta">Feed: '+esc(e.source_feed||'Not specified')+' · Type: '+esc(e.source_type||'Not specified')+' · Detected: '+date(e.detected_at)+' · '+esc(e.source_quality_note||'')+'</p></details></article>';
 }
 function render(){
- const sev=$('#severityFilter').value,tick=$('#tickerFilter').value,tone=$('#directionFilter').value,q=$('#searchInput').value.toLowerCase();
- const filtered=allEvents.filter(e=>(sev==='ALL'||e.severity===sev)&&(tick==='ALL'||(e.symbols||[]).includes(tick))&&(tone==='ALL'||normaliseDirection(e.direction||analysis(e).direction)===tone)&&((e.title+' '+e.summary+' '+e.publisher+' '+(e.publisher_name||'')).toLowerCase().includes(q)));
- $('#events').innerHTML=filtered.length?filtered.map(e=>card(e)).join(''):'<div class="empty">No events match these filters. This does not mean there are no market risks; it means no matching items are in the collected event history.</div>';
+ const minImpact=Number($('#impactFilter').value),tick=$('#tickerFilter').value,tone=$('#directionFilter').value,q=$('#searchInput').value.toLowerCase();
+ const filtered=allEvents.filter(e=>eventImpact(e)>=minImpact&&(tick==='ALL'||(e.symbols||[]).includes(tick))&&(tone==='ALL'||normaliseDirection(e.direction||analysis(e).direction)===tone)&&((e.title+' '+e.summary+' '+e.publisher+' '+(e.publisher_name||'')).toLowerCase().includes(q)));
+ $('#events').innerHTML=filtered.length?filtered.map(e=>card(e)).join(''):'<div class="empty">No stories match these filters. Lower the minimum impact score, change the direction, or clear the search.</div>';
 }
 function renderStockDetail(){
  if(!activeSymbol)return;
@@ -91,9 +101,9 @@ function renderStockDetail(){
  $('#stockNegativeCount').textContent=counts.negative;
  $('#stockMixedCount').textContent=counts.mixed;
  $('#stockUnclearCount').textContent=counts.unclear;
- const tone=$('#stockToneFilter').value,sev=$('#stockSeverityFilter').value,q=$('#stockSearchInput').value.toLowerCase();
- const filtered=related.filter(e=>(tone==='ALL'||normaliseDirection(e.direction||analysis(e).direction)===tone)&&(sev==='ALL'||e.severity===sev)&&((e.title+' '+e.summary+' '+e.publisher+' '+(e.publisher_name||'')).toLowerCase().includes(q)));
- $('#stockEvents').innerHTML=filtered.length?filtered.map(e=>card(e,activeSymbol)).join(''):'<div class="empty">No matching stories for this company and filter. Try another direction or clear the search.</div>';
+ const tone=$('#stockToneFilter').value,minImpact=Number($('#stockImpactFilter').value),q=$('#stockSearchInput').value.toLowerCase();
+ const filtered=related.filter(e=>(tone==='ALL'||normaliseDirection(e.direction||analysis(e).direction)===tone)&&eventImpact(e)>=minImpact&&((e.title+' '+e.summary+' '+e.publisher+' '+(e.publisher_name||'')).toLowerCase().includes(q)));
+ $('#stockEvents').innerHTML=filtered.length?filtered.map(e=>card(e,activeSymbol)).join(''):'<div class="empty">No matching stories for this company and filter. Lower the minimum impact score, change the direction, or clear the search.</div>';
 }
 function showStock(symbol){
  if(!STOCKS[symbol])return;
@@ -101,8 +111,9 @@ function showStock(symbol){
  ['intro','portfolio','globalMetrics','globalToolbar','events','research','settings'].forEach(id=>$('#'+id)?.classList.add('hidden'));
  $('#stockDetail').classList.remove('hidden');
  $('#stockToneFilter').value='ALL';
- $('#stockSeverityFilter').value='ALL';
+ $('#stockImpactFilter').value='0';
  $('#stockSearchInput').value='';
+ updateImpactLabels();
  renderStockDetail();
  window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -120,9 +131,9 @@ async function load(){
   const d=await r.json();allEvents=d.events||[];
   const sys=d.system||{};
   $('#updated').textContent='Updated '+date(d.updated_at);
-  $('#criticalCount').textContent=allEvents.filter(e=>e.severity==='CRITICAL').length;
-  $('#significantCount').textContent=allEvents.filter(e=>e.severity==='SIGNIFICANT').length;
-  $('#routineCount').textContent=allEvents.filter(e=>e.severity==='ROUTINE').length;
+  $('#highImpactCount').textContent=allEvents.filter(e=>eventImpact(e)>=70).length;
+  $('#mediumImpactCount').textContent=allEvents.filter(e=>eventImpact(e)>=40&&eventImpact(e)<70).length;
+  $('#lowImpactCount').textContent=allEvents.filter(e=>eventImpact(e)<40).length;
   $('#totalCount').textContent=allEvents.length;
   if(sys.rss_feeds_total){
    $('#systemStatus').textContent=sys.last_run_status==='ok'?'Collection healthy':'Collection partially degraded';
@@ -138,8 +149,10 @@ async function load(){
 }
 document.querySelectorAll('.holding-button[data-symbol]').forEach(button=>button.addEventListener('click',()=>showStock(button.dataset.symbol)));
 $('#backToWatchlist').addEventListener('click',showWatchlist);
-['severityFilter','tickerFilter','searchInput','directionFilter'].forEach(id=>$('#'+id).addEventListener('input',render));
-['stockToneFilter','stockSeverityFilter','stockSearchInput'].forEach(id=>$('#'+id).addEventListener('input',renderStockDetail));
+['tickerFilter','searchInput','directionFilter'].forEach(id=>$('#'+id).addEventListener('input',render));
+['stockToneFilter','stockSearchInput'].forEach(id=>$('#'+id).addEventListener('input',renderStockDetail));
+$('#impactFilter').addEventListener('input',()=>{updateImpactLabels();render()});
+$('#stockImpactFilter').addEventListener('input',()=>{updateImpactLabels();renderStockDetail()});
 $('#refreshBtn').onclick=load;
 $('#saveSettings').onclick=()=>{
  const v={critical:$('#criticalToggle').checked,significant:$('#significantToggle').checked,routine:$('#routineToggle').checked,channel:$('#channelSelect').value};
@@ -149,4 +162,5 @@ $('#saveSettings').onclick=()=>{
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;$('#installBtn').classList.remove('hidden')});
 $('#installBtn').onclick=async()=>{if(deferredInstall){deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;$('#installBtn').classList.add('hidden')}};
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+updateImpactLabels();
 load();
