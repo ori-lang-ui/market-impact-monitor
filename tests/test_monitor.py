@@ -106,6 +106,12 @@ class MonitorRulesTests(unittest.TestCase):
         self.assertEqual(quality, "Primary")
         self.assertGreater(bonus, 0)
 
+    def test_official_domains_for_new_watchlist_are_primary(self):
+        for domain in ("investor.nvidia.com", "blog.google", "investors.symbotic.com", "bostondynamics.com"):
+            quality, note, bonus = monitor.source_quality(domain)
+            self.assertEqual(quality, "Primary")
+            self.assertGreater(bonus, 0)
+
     def test_export_control_news_is_significant_for_established_media(self):
         event = {
             "title": "New semiconductor export control restrictions announced",
