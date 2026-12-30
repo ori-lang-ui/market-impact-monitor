@@ -57,6 +57,18 @@ SIGNALS = {
         "weight": 20,
         "terms": ["high-na euv", "high na euv", "2nm", "1.4nm", "advanced packaging", "cowos", "new process node", "breakthrough", "technology milestone"]
     },
+    "ai_infrastructure_and_demand": {
+        "weight": 24,
+        "terms": ["ai infrastructure", "ai data center", "ai data centre", "ai accelerator", "gpu demand", "hyperscaler capex", "ai server demand", "large language model", "cloud ai spending", "artificial intelligence chip"]
+    },
+    "robotics_and_automation": {
+        "weight": 24,
+        "terms": ["industrial robotics", "warehouse robotics", "warehouse automation", "humanoid robot", "humanoid robotics", "robotic surgery", "collaborative robot", "autonomous mobile robot", "robot deployment", "robotics market"]
+    },
+    "autonomous_mobility": {
+        "weight": 22,
+        "terms": ["robotaxi", "autonomous driving", "self-driving technology", "autonomous vehicle", "level 4 autonomy", "full self-driving"]
+    },
     "corporate_transaction": {
         "weight": 28,
         "terms": ["acquisition", "acquires", "merger", "takeover", "divestment", "joint venture", "strategic partnership"]
@@ -67,11 +79,11 @@ SIGNALS = {
     }
 }
 
-POSITIVE = ["raises guidance", "strong demand", "record revenue", "record profit", "beats estimates", "capacity expansion", "wins contract", "approval granted", "order growth", "raises forecast"]
-NEGATIVE = ["cuts guidance", "weak demand", "misses estimates", "profit warning", "production halted", "export ban", "sanctions", "license revoked", "earthquake", "fire at", "order cancellation", "revenue decline", "recall"]
+POSITIVE = ["raises guidance", "strong demand", "record revenue", "record profit", "beats estimates", "capacity expansion", "wins contract", "approval granted", "order growth", "raises forecast", "robotics contract win", "robot deployment", "fda clearance", "regulatory approval granted"]
+NEGATIVE = ["cuts guidance", "weak demand", "misses estimates", "profit warning", "production halted", "export ban", "sanctions", "license revoked", "earthquake", "fire at", "order cancellation", "revenue decline", "recall", "robot malfunction", "robot safety incident", "autonomous vehicle crash", "data center delay"]
 HIGH_CRED_DOMAINS = ["reuters.com", "ft.com", "bloomberg.com", "wsj.com", "nikkei.com", "cnbc.com"]
 INDUSTRY_DOMAINS = ["digitimes.com", "thelec.net", "semiengineering.com", "eetimes.com", "anandtech.com", "tomshardware.com"]
-OFFICIAL_DOMAINS = ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com", "sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]
+OFFICIAL_DOMAINS = ["asml.com", "tsmc.com", "appliedmaterials.com", "vanguard.com", "ftserussell.com", "nvidia.com", "abc.xyz", "google.com", "intuitive.com", "fanuc.com", "aboutamazon.com", "amazon.com", "qualcomm.com", "symbotic.com", "teradyne.com", "hyundai.com", "bostondynamics.com", "tesla.com", "sec.gov", "bis.gov", "commerce.gov", "ec.europa.eu", "europa.eu", "gov.tw", "mof.gov.tw", "moi.gov.tw", "fsc.gov.tw", "moea.gov.tw", "whitehouse.gov"]
 
 def iso(dt):
     if dt.tzinfo is None:
@@ -175,15 +187,43 @@ def match_investments(text):
     for investment in CONFIG["investments"]:
         if any(has_term(text, keyword.lower()) for keyword in investment["keywords"]):
             matched.append(investment["symbol"])
+
     semiconductor_terms = [
         "semiconductor export control", "chip export restriction", "chip supply chain",
         "taiwan strait", "taiwan earthquake", "semiconductor equipment export",
         "advanced semiconductor export", "chipmaking equipment"
     ]
     if any(term in text for term in semiconductor_terms):
-        for symbol in ("ASML", "TSMC", "AMAT"):
+        for symbol in ("ASML", "TSMC", "AMAT", "NVDA", "QCOM"):
             if symbol not in matched:
                 matched.append(symbol)
+
+    ai_terms = [
+        "ai infrastructure", "ai data center", "ai data centre", "ai accelerator demand",
+        "gpu demand", "hyperscaler capex", "ai server demand", "cloud ai spending",
+        "artificial intelligence infrastructure"
+    ]
+    if any(term in text for term in ai_terms):
+        for symbol in ("NVDA", "GOOGL", "AMZN", "QCOM", "ASML", "TSMC", "AMAT"):
+            if symbol not in matched:
+                matched.append(symbol)
+
+    robotics_terms = [
+        "industrial robotics", "warehouse robotics", "warehouse automation",
+        "humanoid robot", "humanoid robotics", "robotic surgery",
+        "collaborative robot", "autonomous mobile robot", "robotics market"
+    ]
+    if any(term in text for term in robotics_terms):
+        for symbol in ("ISRG", "6954.T", "SYM", "TER", "005380.KS", "TSLA"):
+            if symbol not in matched:
+                matched.append(symbol)
+
+    mobility_terms = ["robotaxi", "autonomous driving", "self-driving technology", "autonomous vehicle"]
+    if any(term in text for term in mobility_terms):
+        for symbol in ("GOOGL", "QCOM", "005380.KS", "TSLA"):
+            if symbol not in matched:
+                matched.append(symbol)
+
     # VWCE is a broad global-equity ETF: macro and index-level events can affect it,
     # but this is not a constituent-level holdings feed.
     global_market_terms = [
@@ -196,7 +236,6 @@ def match_investments(text):
     if any(term in text for term in global_market_terms) and "VWCE" not in matched:
         matched.append("VWCE")
     return matched
-
 def domain_of(url):
     try:
         return urlparse(url).netloc.lower().removeprefix("www.")
@@ -406,10 +445,14 @@ def exposure_assessment(event):
     """Explain which monitored holdings are directly named or only thematically exposed."""
     text = (event.get("title", "") + " " + event.get("summary", "")).lower()
     result = []
+    semiconductor_terms = ["semiconductor", "chip supply chain", "chipmaking equipment", "taiwan strait"]
+    ai_terms = ["ai infrastructure", "ai data center", "ai data centre", "gpu demand", "hyperscaler capex"]
+    robotics_terms = ["robotics", "warehouse automation", "humanoid robot", "robotic surgery", "collaborative robot", "autonomous mobile robot"]
+    mobility_terms = ["robotaxi", "autonomous driving", "autonomous vehicle", "self-driving technology"]
     for symbol in event.get("symbols", []):
         investment = next((item for item in CONFIG["investments"] if item["symbol"] == symbol), None)
         direct = bool(investment and any(has_term(text, keyword.lower()) for keyword in investment["keywords"]))
-        if event.get("source_type") == "SEC filing" and symbol in event.get("symbols", []):
+        if event.get("source_type") == "SEC filing":
             direct = True
         if direct:
             reason = "The headline or summary explicitly identifies this company or fund."
@@ -417,16 +460,26 @@ def exposure_assessment(event):
         elif symbol == "VWCE":
             reason = "The story matched a broad-market or index theme relevant to the global ETF; exposure through individual fund holdings has not been verified."
             impact_type = "INDIRECT"
+        elif symbol in {"ASML", "TSMC", "AMAT", "NVDA", "QCOM"} and any(term in text for term in semiconductor_terms):
+            reason = "The story matched a semiconductor industry or supply-chain theme; the company-specific financial exposure is not confirmed by this headline."
+            impact_type = "INDIRECT"
+        elif symbol in {"NVDA", "GOOGL", "AMZN", "QCOM", "ASML", "TSMC", "AMAT"} and any(term in text for term in ai_terms):
+            reason = "The story matched a broad AI infrastructure theme; the link to this company is thematic and is not confirmed by this headline alone."
+            impact_type = "INDIRECT"
+        elif symbol in {"ISRG", "6954.T", "SYM", "TER", "005380.KS", "TSLA"} and any(term in text for term in robotics_terms):
+            reason = "The story matched a robotics or automation industry theme; the link to this company is thematic and is not confirmed by this headline alone."
+            impact_type = "INDIRECT"
+        elif symbol in {"GOOGL", "QCOM", "005380.KS", "TSLA"} and any(term in text for term in mobility_terms):
+            reason = "The story matched an autonomous-mobility theme; the link to this company is thematic and is not confirmed by this headline alone."
+            impact_type = "INDIRECT"
         else:
-            reason = "The story matched a related semiconductor, supply-chain, regulatory or geopolitical theme; this company-specific exposure is not confirmed."
+            reason = "The story was associated through a related sector search; company-specific exposure is not confirmed."
             impact_type = "INDIRECT"
         result.append({"symbol": symbol, "impact_type": impact_type, "reason": reason})
     return result
-
-
 def plain_language_summary(event):
     """Create a short, cautious explanation suitable for a phone notification."""
-    names = {"VWCE": "your global-market ETF", "ASML": "ASML", "TSMC": "TSMC", "AMAT": "Applied Materials"}
+    names = {"VWCE": "your global-market ETF", "ASML": "ASML", "TSMC": "TSMC", "AMAT": "Applied Materials", "NVDA": "NVIDIA", "GOOGL": "Alphabet / Google", "ISRG": "Intuitive Surgical", "6954.T": "FANUC", "AMZN": "Amazon", "QCOM": "Qualcomm", "SYM": "Symbotic", "TER": "Teradyne", "005380.KS": "Hyundai Motor / Boston Dynamics", "TSLA": "Tesla"}
     exposure = ", ".join(names.get(s, s) for s in event.get("symbols", [])) or "the monitored investments"
     categories = {item.get("category") for item in event.get("matched_signals", [])}
     explanations = {
@@ -437,6 +490,9 @@ def plain_language_summary(event):
         "orders_and_demand": "This concerns customer demand or orders. Stronger orders can support future revenue, while weaker orders or cancellations can signal that customers are spending less.",
         "regulatory_or_legal": "This concerns a legal or regulatory matter. The financial effect depends on the decision, possible penalties or restrictions, and whether it changes what the company can do.",
         "technology_or_product": "This concerns a technology or product development. It could strengthen the company's position, but commercial success depends on performance, production costs and customer adoption.",
+        "ai_infrastructure_and_demand": "This concerns AI computing, data-centre investment or demand for AI infrastructure. It may create opportunities for chip, cloud and equipment suppliers, but spending plans do not guarantee profitable returns.",
+        "robotics_and_automation": "This concerns industrial, warehouse, medical or humanoid robotics. Commercial impact depends on real deployments, customer economics, reliability, safety and recurring demand.",
+        "autonomous_mobility": "This concerns autonomous vehicles or robotaxis. Adoption depends on safety, regulation, operating economics, technical performance and customer acceptance.",
         "corporate_transaction": "This concerns a partnership, acquisition or other major deal. It could create opportunities, but also brings execution, integration and financing risks.",
         "fund_or_index": "This concerns the ETF, its provider or the index it follows. It could affect costs, what the fund owns or how closely it tracks its benchmark."
     }
