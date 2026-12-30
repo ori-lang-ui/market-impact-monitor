@@ -207,6 +207,10 @@ class MonitorRulesTests(unittest.TestCase):
             with self.subTest(title=title):
                 self.assertEqual(monitor.classify_direction({"title": title})["direction"], "negative")
 
+    def test_outlook_upgrade_combined_with_export_risk_is_mixed(self):
+        title = "Applied Materials Lifts 2026 Outlook as AI Chip Demand Offsets China Export Curbs"
+        self.assertEqual(monitor.classify_direction({"title": title})["direction"], "mixed")
+
     def test_mixed_financial_headline_with_revenue_record_and_share_fall(self):
         title = "Applied Materials reports record revenue and shares fall on China export threat"
         self.assertEqual(monitor.classify_direction({"title": title})["direction"], "mixed")
