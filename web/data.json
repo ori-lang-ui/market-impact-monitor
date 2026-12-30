@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:03:01.095178+00:00",
+  "updated_at": "2026-12-30T18:08:22.350582+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Symbotic official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -194,20 +194,20 @@
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 95
       },
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 85
+        "items_matched": 86
       }
     ],
     "errors": [],
-    "new_events_this_run": 13,
+    "new_events_this_run": 11,
     "candidates_this_run": 563,
-    "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 387,
-    "historical_records_before_pruning": 513,
+    "deduplicated_candidates": 177,
+    "unique_candidates_this_run": 386,
+    "historical_records_before_pruning": 511,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
@@ -3374,6 +3374,65 @@
         ]
       },
       "detected_at": "2026-12-30T17:52:52.488674+00:00"
+    },
+    {
+      "id": "52f7341753e2653ba5680da5",
+      "title": "5 AI Infrastructure Stocks With Massive Upside in 2027 - The Motley Fool",
+      "summary": "5 AI Infrastructure Stocks With Massive Upside in 2027 The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzRkYmpyaHBFSmRLdHUzdnNJS3hJekE0VTI3YVNpek16bFh3V292UGlMbC00YmVkejRPSXlWU09jcmhvdGY4eUtZSXhCdExWVDNmUzJ5N09NWDVUM0dNbmdtb2lhWG9YRFhqcGliYi1Ba2JoRUhkQnhFTEljQU5Na09uVDJDR2prdGJZTktOdEJfRjZBYzFDcmhULUU4QQ?oc=5",
+      "published_at": "2026-12-30T07:00:02+00:00",
+      "publisher": "fool.com",
+      "publisher_name": "The Motley Fool",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "5 AI Infrastructure Stocks With Massive Upside in 2027 The Motley Fool",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:08:22.350582+00:00"
     },
     {
       "id": "5a13dcc4cf253f0591c55224",
@@ -9670,6 +9729,65 @@
         ]
       },
       "detected_at": "2026-12-29T01:43:18.016089+00:00"
+    },
+    {
+      "id": "b45faa64bffbcf10ac9d2efe",
+      "title": "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain - Windows Forum",
+      "summary": "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkZWZkNUYnR4ajN3c0pWOTRLSWhaNjZScXVLNENBSF9wS2lJWXMzUFAtY1dSZ3FyZ1l5OHNTdW8wMWJPZFdlajZtaTBGZDZIQ3BpQ0YwSzQwdnVYMWIxVlhSaEpWOEdEM1Jid3N3VjZ0ZEtOQi1vN3pYQm9FYWNZN3FlcU40ellQZFVkNnBybTF5UkI0MDJ6cWdRblFaOTVDMk9zRnlDMWlCS3lBbTU3eVJsZUxJUTJTUHhSRURMeXBEX0xn?oc=5",
+      "published_at": "2026-12-29T00:56:02+00:00",
+      "publisher": "windowsforum.com",
+      "publisher_name": "Windows Forum",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain Windows Forum",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T18:08:22.350582+00:00"
     },
     {
       "id": "a4f997d353bf8f27efef1f59",
@@ -26523,82 +26641,6 @@
         ]
       },
       "detected_at": "2026-12-25T03:39:42.741205+00:00"
-    },
-    {
-      "id": "f3976de6c22e6bd85bd0",
-      "title": "Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote (AMAT) - Seeking Alpha",
-      "summary": "Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote (AMAT) &nbsp;&nbsp; Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFdUZ0wzM2YtUkFqQlUyY3hwWldDWWpUX3ZRRzR3VEFaUm9DQjJnUWRYTnJsWkFacURXeUdBWFNiWXNBMjRJcVBGV0xqc2pHN2tmcUpXeDdudE01QUlPQVBFTHE5alZybVAwXzRhd28zamQ2UDFSUUhjZmtBWWVoVS1ydGlVdVJ2dUN6d3dCeFViWUV6U1ZUTVZUQVJNTHlwenBmbWV3WUNEOFFPamVtVTh4TWRwcFA5V2ktcWVXWVZOZy1ydXo0?oc=5",
-      "published_at": "2026-12-22T20:33:49+00:00",
-      "publisher": "seekingalpha.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote (AMAT) &nbsp;&nbsp; Seeking Alpha",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
-    },
-    {
-      "id": "586b44c73cdda8597752",
-      "title": "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5% - TradingView",
-      "summary": "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5% &nbsp;&nbsp; TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGowR05mbTNfbDJ6cXVmTV9BN3ZNRHpQcnk0WG41MDhQdUs0UEJuc1RMcW5XNlNFTHc0Ti04V21ob2RDenRQLVlHR1htbWtjT2lPTlV2SjJWUDJoSmYyYTQ5QzU0V0xHOEZHam5IbVRDTGVtWjc3djZjLVNnMUZLSFoyYzQxaWVoX19TaGhMYUtyYkY0SGJLQ21jcXNtNUdlYVRRNm1ZTmlscFNZajNBWTA5cHpsUXluMG9MT2JodGRLNkNLR0ZHeHFR?oc=5",
-      "published_at": "2026-12-22T20:12:29+00:00",
-      "publisher": "tradingview.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "uncertain",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5% &nbsp;&nbsp; TradingView",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "uncertain",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      }
     }
   ]
 }
