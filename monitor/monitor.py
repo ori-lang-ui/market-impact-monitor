@@ -162,7 +162,7 @@ NEGATIVE = [
     "equity market selloff", "export control restrictions", "new export controls",
     "new export restrictions", "antitrust ruling", "antitrust penalty",
     "customers cut spending", "customers reduce spending", "cloud spending declines",
-    "bookings fall", "vehicle recall", "announces a vehicle recall", "falling profits"
+    "bookings fall", "vehicle recall", "announces a vehicle recall", "falling profits", "pours cold water on", "cold water on humanoid robot", "robotaxi pause", "service pause"
 ]
 
 # Flexible headline structures complement the exact phrase list. These are
@@ -174,7 +174,7 @@ POSITIVE_PATTERNS = [
     ("demand outpaces or fills supply", r"\bdemand\b(?:\s+\w+){0,5}\b(?:outpaces?|exceeds?|fills?|surges?|accelerates?)\b"),
     ("wins contract or approval", r"\b(?:wins?|secures?|secured|awarded|receives?|received|gains?|gained)\b(?:\s+\w+){0,6}\b(?:contracts?|approval|clearance|deal|design wins?|orders?)\b"),
     ("share price rebounds or rallies", r"\b(?:stock|shares|share price)\b.{0,45}\b(?:rebound(?:s|ed)?|rall(?:y|ies|ied)|jump(?:s|ed)?|rise(?:s|n)?|climb(?:s|ed)?|gain(?:s|ed)?)\b"),
-    ("capacity or production milestone", r"\b(?:mass production|production ramp|production begins|begins production|capacity doubles|doubles capacity)\b"),
+    ("capacity or production milestone", r"\b(?:begins|starts|enters|ramps up|commences)\b(?:\s+\w+){0,4}\b(?:mass production|production ramp)\b|\bproduction begins\b|\bcapacity doubles\b|\bdoubles capacity\b"),
     ("growth outlook improves", r"\b(?:lifts?|raises?|upgrades?|boosts?)\b(?:\s+\w+){0,3}\b(?:guidance|outlook|forecast|target)\b"),
     ("record financial result", r"\b(?:record|all time high|all time record)\b(?:\s+\w+){0,3}\b(?:revenue|income|earnings|profits?|sales|orders?|backlog|bookings)\b"),
     ("price increase or pricing power", r"\b(?:price|prices|pricing)\b(?:\s+\w+){0,4}\b(?:hike|hikes|hiked|increase|increases|increased|raised|rise|rises)\b"),
@@ -256,6 +256,45 @@ def classify_direction(event):
         "direction_basis": basis,
     }
 
+def classify_symbol_directions(event, event_direction=None):
+    """Keep single-company news from being mislabelled as news for every sector neighbour."""
+    symbols = list(dict.fromkeys(event.get("symbols", [])))
+    direction = event_direction or event.get("direction", "unclear")
+    text = normalize_sentiment_text(event.get("title", "") + " " + event.get("summary", ""))
+    raw_text = (event.get("title", "") + " " + event.get("summary", "")).lower()
+
+    direct_symbols = set()
+    for investment in CONFIG["investments"]:
+        symbol = investment["symbol"]
+        if symbol not in symbols:
+            continue
+        direct = event.get("source_type") == "SEC filing" or any(
+            has_term(raw_text, keyword.lower()) for keyword in investment.get("keywords", [])
+        )
+        if direct:
+            direct_symbols.add(symbol)
+
+    policy_words = ("export control", "export restriction", "export ban", "sanction", "chip control")
+    semiconductor_words = ("semiconductor", "chip equipment", "chipmaking", "advanced computing", "gpu", "wafer", "foundry")
+    sector_wide_chip_policy = (
+        any(word in text for word in policy_words)
+        and any(word in text for word in semiconductor_words)
+    )
+    semiconductor_symbols = {"ASML", "TSMC", "AMAT", "NVDA", "QCOM"}
+
+    result = {}
+    for symbol in symbols:
+        if symbol in direct_symbols or len(symbols) == 1:
+            result[symbol] = direction
+        elif sector_wide_chip_policy and symbol in semiconductor_symbols:
+            result[symbol] = direction
+        else:
+            # The story is linked through a broad sector/theme search. Its tone is not
+            # assumed to describe this company's own prospects unless the link is explicit.
+            result[symbol] = "unclear"
+    return result
+
+
 def reclassify_saved_events(events):
     """Re-run only the direction classifier on saved history; preserve prior impact grades."""
     changed = 0
@@ -263,6 +302,7 @@ def reclassify_saved_events(events):
         previous = event.get("direction", "unclear")
         result = classify_direction(event)
         event.update(result)
+        event["symbol_directions"] = classify_symbol_directions(event, result["direction"])
         if previous != result["direction"]:
             changed += 1
         analysis = event.get("analysis")
@@ -600,6 +640,7 @@ def assess_event(event):
         "severity": severity,
         "direction": direction,
         "direction_basis": direction_result["direction_basis"],
+        "symbol_directions": classify_symbol_directions(event, direction),
         "confidence": confidence,
         "source_quality": quality,
         "source_quality_note": quality_note,
