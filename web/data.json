@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:42:41.634522+00:00",
+  "updated_at": "2026-12-30T17:51:13.589432+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "Applied Materials official-domain search",
@@ -69,7 +69,7 @@
       {
         "name": "Reuters semiconductor sector coverage",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Financial Times semiconductor sector coverage",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -88,11 +88,11 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 9,
-    "candidates_this_run": 140,
+    "new_events_this_run": 12,
+    "candidates_this_run": 144,
     "deduplicated_candidates": 84,
-    "unique_candidates_this_run": 56,
-    "historical_records_before_pruning": 335,
+    "unique_candidates_this_run": 60,
+    "historical_records_before_pruning": 338,
     "stale_candidates_ignored": 13,
     "last_run_status": "ok"
   },
@@ -575,6 +575,65 @@
         ]
       },
       "detected_at": "2026-12-29T20:42:50.533175+00:00"
+    },
+    {
+      "id": "06d089e6d9e4b0aed657769c",
+      "title": "ARKBRIDGE Announces Expansion of Technology Market Research Focus as Investment Specialist Mark Belinski Examines AI Infrastructure and Emerging Technologies - Business Insider",
+      "summary": "ARKBRIDGE Announces Expansion of Technology Market Research Focus as Investment Specialist Mark Belinski Examines AI Infrastructure and Emerging Technologies Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPdHhKMTBxUFZtemVJaDEwM2t4TXBqQy1iUXFZMlB2WUJrV180ZFVaUlRCbWc3OUlMMHItUWh2aXBha28xX3FOQmEtWC1wVFBKc1FVLTFQcllxdDRnY0RKaWxQLVhDOWNYTUtRMUZUbU8tTDBUODFlNGVBajN1UE1LYnBudkVUWnlsWnZhSF8wYlJFS0gxc1BhYkRzdlUyOFluaXJUNHphV3JQX2ZIN1ZJc1ZNNUgxR2tHdTlPVWR1RGp5ajhIZnJ0RnFwdE5CX2JzY192SUVnY0dCZXBmSXd5eGEzMWpaUGEyUDBMQ0l1bTZLQVltMng2XzhtcVpjQ1BlYUZtdmZHdDAxNC1SejQxYnBLOW1sTk9xYld5NkthWWNUX3gwa2ZTNFVHemZwaGxTZzVoZ3hsTzhyRVFMcXlHV2VCdzF6ZUsxN2pnSTdtdXI0djdXb3JyRA?oc=5",
+      "published_at": "2026-12-29T10:51:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "publisher_name": "Business Insider",
+      "source_type": "Industry discovery feed",
+      "source_feed": "Semiconductor industry capacity and demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ARKBRIDGE Announces Expansion of Technology Market Research Focus as Investment Specialist Mark Belinski Examines AI Infrastructure and Emerging Technologies Business Insider",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:51:13.589432+00:00"
     },
     {
       "id": "01dc4be6d1c04bd982c62447",
@@ -1887,6 +1946,8 @@
       "symbols": [
         "AMAT",
         "ASML",
+        "NVDA",
+        "QCOM",
         "TSMC"
       ],
       "source_quality": "Unverified",
@@ -4298,6 +4359,64 @@
       "detected_at": "2026-12-25T03:39:42.741205+00:00"
     },
     {
+      "id": "209e15940a98d389f25bc34a",
+      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips - Reuters",
+      "summary": "Renesas and robotics startup Atom agree to develop humanoid robot chips Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5",
+      "published_at": "2026-12-24T07:28:00+00:00",
+      "publisher": "reuters.com",
+      "publisher_name": "Reuters",
+      "source_type": "Established-media discovery",
+      "source_feed": "Reuters semiconductor sector coverage",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Established media",
+      "source_quality_note": "Established financial news publisher; verify the underlying document",
+      "impact_score": 44,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 60,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Renesas and robotics startup Atom agree to develop humanoid robot chips Reuters",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 44,
+        "confidence_0_100": 60,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:51:13.589432+00:00"
+    },
+    {
       "id": "3212d0094562f5c43edd",
       "title": "Tracking Cathie Wood: Adding CRISPR Therapeutics and TSMC, Trimming Shopify and Anthropic - Moomoo",
       "summary": "Tracking Cathie Wood: Adding CRISPR Therapeutics and TSMC, Trimming Shopify and Anthropic &nbsp;&nbsp; Moomoo",
@@ -5649,6 +5768,65 @@
       "detected_at": "2026-12-30T08:55:10.254915+00:00"
     },
     {
+      "id": "404ca20411db77a3c4ab1999",
+      "title": "AMAT vs. TER: Which AI Infrastructure Stock Has an Edge Right Now? - The Globe and Mail",
+      "summary": "AMAT vs. TER: Which AI Infrastructure Stock Has an Edge Right Now? The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzI2RDNxRVlRTW8zZ0lIRGhIcmxJSWMwMHltTVdhT2MtdWJxcEdxYTZkNE9jdzNoUFNhUFdTQnl1alRCa3pzRnc3TzQyRFZKNXF0NlBhSlMtck4tZ21Qb0NtNElieDdteUxLbnM4VzEzNFB2bkdKYW5TX3ZOQlBzM2xRTDRValJKUmJXUmo2TENGN2s2SlRJWGJKUzNCMHQyRmJSeWVxNDVaRml3NThZeGdrcWg0M01obEtaSUJ6MmlHUkt6clJfTGZtUGNRTFRrQVlyYWpFZTU1OWkwazhqZmFR?oc=5",
+      "published_at": "2026-12-23T17:52:00+00:00",
+      "publisher": "theglobeandmail.com",
+      "publisher_name": "The Globe and Mail",
+      "source_type": "News discovery feed",
+      "source_feed": "Applied Materials company and market news",
+      "symbols": [
+        "AMAT",
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "uncertain",
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "AMAT vs. TER: Which AI Infrastructure Stock Has an Edge Right Now? The Globe and Mail",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "uncertain",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: AMAT, NVDA, GOOGL, AMZN, QCOM, ASML, TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-30T17:51:13.589432+00:00"
+    },
+    {
       "id": "aa7c74e1d352325c6c355d23",
       "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
       "summary": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions Reuters",
@@ -5661,6 +5839,8 @@
       "symbols": [
         "AMAT",
         "ASML",
+        "NVDA",
+        "QCOM",
         "TSMC"
       ],
       "source_quality": "Established media",
