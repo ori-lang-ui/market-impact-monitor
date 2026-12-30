@@ -534,14 +534,14 @@ def notify(event):
     token = os.getenv("NTFY_TOKEN")
     if topic:
         headers = {
-            "Title": title,
+            "Title": title.encode("ascii", "replace").decode("ascii"),
             "Priority": "urgent" if event["severity"] == "CRITICAL" else "high",
             "Tags": "warning" if event["direction"] == "negative" else "newspaper"
         }
         if token:
             headers["Authorization"] = "Bearer " + token
         try:
-            SESSION.post("https://ntfy.sh/" + topic, data=body.encode(), headers=headers, timeout=TIMEOUT).raise_for_status()
+            SESSION.post("https://ntfy.sh/" + topic, data=body.encode("utf-8"), headers=headers, timeout=TIMEOUT).raise_for_status()
         except Exception as exc:
             print("ntfy notification error:", str(exc))
     bot, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
