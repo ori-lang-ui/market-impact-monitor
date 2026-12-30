@@ -2,6 +2,8 @@ const $=s=>document.querySelector(s);
 let allEvents=[];
 let deferredInstall=null;
 let activeSymbol=null;
+let dataLoaded=false;
+let dataLoadError="";
 const saved=(()=>{try{return JSON.parse(localStorage.getItem('mim-settings')||'{}')}catch{return {}}})();
 
 const STOCKS={
@@ -96,6 +98,18 @@ function renderStockDetail(){
  $('#stockFocus').textContent=meta.focus;
  $('#stockMarket').textContent=meta.market;
  $('#stockCategory').textContent=meta.category;
+ if(!dataLoaded){
+  $('#stockEventTotal').textContent='—';
+  $('#stockPositiveCount').textContent='—';
+  $('#stockNegativeCount').textContent='—';
+  $('#stockMixedCount').textContent='—';
+  $('#stockUnclearCount').textContent='—';
+  $('#stockEvents').innerHTML=dataLoadError
+   ? '<div class="empty"><b>Company news could not be loaded.</b><p>'+esc(dataLoadError)+'</p><button id="retryCompanyLoad" class="back-button" type="button">Retry loading news</button></div>'
+   : '<div class="empty">Loading company news…</div>';
+  $('#retryCompanyLoad')?.addEventListener('click',load);
+  return;
+ }
  $('#stockEventTotal').textContent=related.length.toLocaleString();
  $('#stockPositiveCount').textContent=counts.positive;
  $('#stockNegativeCount').textContent=counts.negative;
@@ -126,9 +140,15 @@ function showWatchlist(){
 }
 async function load(){
  try{
-  const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
-  if(!r.ok)throw Error('No data file yet');
-  const d=await r.json();allEvents=d.events||[];
+  const dataUrl=new URL('data.json',document.baseURI);
+  dataUrl.searchParams.set('t',String(Date.now()));
+  const r=await fetch(dataUrl.toString(),{cache:'no-store'});
+  if(!r.ok)throw Error('News data request failed (HTTP '+r.status+').');
+  const d=await r.json();
+  if(!d||!Array.isArray(d.events))throw Error('The news data file did not contain a valid event list.');
+  allEvents=d.events;
+  dataLoaded=true;
+  dataLoadError='';
   const sys=d.system||{};
   $('#updated').textContent='Updated '+date(d.updated_at);
   $('#highImpactCount').textContent=allEvents.filter(e=>eventImpact(e)>=70).length;
@@ -143,8 +163,17 @@ async function load(){
   render();
   if(activeSymbol)renderStockDetail();
  }catch(e){
-  $('#events').innerHTML='<div class="empty">No monitoring data has been published yet. Run the GitHub Actions workflow once after setup.</div>';
-  $('#systemStatus').textContent='Awaiting first collection run';
+  dataLoadError=e instanceof Error?e.message:'Unknown network error';
+  if(!dataLoaded){
+   $('#events').innerHTML='<div class="empty"><b>News data could not be loaded.</b><p>'+esc(dataLoadError)+'</p><button id="retryGlobalLoad" class="back-button" type="button">Retry loading news</button></div>';
+   $('#systemStatus').textContent='Data loading failed';
+   $('#systemDetails').textContent='Check your connection, then retry.';
+  }else{
+   $('#systemStatus').textContent='Showing saved data · refresh failed';
+   $('#systemDetails').textContent=esc(dataLoadError);
+  }
+  if(activeSymbol)renderStockDetail();
+  $('#retryGlobalLoad')?.addEventListener('click',load);
  }
 }
 document.querySelectorAll('.holding-button[data-symbol]').forEach(button=>button.addEventListener('click',()=>showStock(button.dataset.symbol)));
