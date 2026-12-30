@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:55:07.146070+00:00",
+  "updated_at": "2026-12-30T05:51:55.261246+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 19
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -89,9 +89,9 @@
     ],
     "errors": [],
     "new_events_this_run": 12,
-    "candidates_this_run": 143,
-    "deduplicated_candidates": 84,
-    "unique_candidates_this_run": 59,
+    "candidates_this_run": 141,
+    "deduplicated_candidates": 83,
+    "unique_candidates_this_run": 58,
     "historical_records_before_pruning": 331,
     "stale_candidates_ignored": 13,
     "last_run_status": "ok"
