@@ -378,7 +378,7 @@ def assess_event(event):
     elif positive_hits and negative_hits:
         direction = "mixed"
     else:
-        direction = "uncertain"
+        direction = "unclear"
     # A company filing by itself is not evidence of a material price-impact event.
     filing_adjustment = 0
     if event.get("source_type") == "SEC filing":
@@ -507,7 +507,7 @@ def plain_language_summary(event):
         "positive": "The wording contains a potentially favourable signal, but this does not prove the investment will benefit.",
         "negative": "The wording contains a potentially unfavourable signal, but the actual financial damage is not established.",
         "mixed": "The wording contains both favourable and unfavourable signals, so the overall effect is unclear.",
-        "uncertain": "The direction is unclear from the available headline and summary."
+        "unclear": "The direction is unclear from the available headline and summary.",
     }.get(event.get("direction", "uncertain"), "The direction is unclear.")
     return (
         f"IN SIMPLE TERMS — {exposure}: {meaning}\n"
