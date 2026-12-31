@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:24:46.540186+00:00",
+  "updated_at": "2026-12-31T04:29:15.764799+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 0
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -69,7 +69,7 @@
       {
         "name": "Reuters semiconductor sector coverage",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Financial Times semiconductor sector coverage",
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 8
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -174,7 +174,7 @@
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Tesla and autonomous mobility company and market news",
@@ -184,33 +184,33 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 87
       },
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 94
       },
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 92
+        "items_matched": 90
       }
     ],
     "errors": [],
-    "new_events_this_run": 20,
+    "new_events_this_run": 13,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 577,
-    "deduplicated_candidates": 178,
-    "unique_candidates_this_run": 399,
-    "historical_records_before_pruning": 520,
-    "stale_candidates_ignored": 43,
+    "candidates_this_run": 565,
+    "deduplicated_candidates": 175,
+    "unique_candidates_this_run": 390,
+    "historical_records_before_pruning": 513,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
@@ -273,8 +273,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -346,8 +346,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance, autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -382,10 +382,10 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "TSLA": "unclear",
+        "005380.KS": "unclear",
         "GOOGL": "unclear",
         "QCOM": "unclear",
-        "005380.KS": "unclear"
+        "TSLA": "unclear"
       },
       "confidence": 35,
       "matched_signals": [
@@ -484,8 +484,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -16978,8 +16978,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -19420,8 +19420,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -21489,11 +21489,11 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "ISRG": "unclear",
+        "005380.KS": "unclear",
         "6954.T": "unclear",
+        "ISRG": "unclear",
         "SYM": "unclear",
         "TER": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       }
     },
@@ -26448,8 +26448,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -27241,6 +27241,74 @@
       "symbol_directions": {
         "TER": "unclear"
       }
+    },
+    {
+      "id": "ce90212a8e03ed9da06f288a",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
+      "summary": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+      "published_at": "2026-12-24T17:45:35+00:00",
+      "publisher": "reuters.com",
+      "publisher_name": "Reuters",
+      "source_type": "News discovery feed",
+      "source_feed": "NVIDIA company and market news",
+      "symbols": [
+        "NVDA",
+        "ASML",
+        "TSMC",
+        "AMAT",
+        "QCOM"
+      ],
+      "source_quality": "Established media",
+      "source_quality_note": "Established financial news publisher; verify the underlying document",
+      "impact_score": 62,
+      "severity": "SIGNIFICANT",
+      "direction": "negative",
+      "direction_basis": [
+        "Negative cues: export restrictions"
+      ],
+      "symbol_directions": {
+        "NVDA": "negative",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear",
+        "QCOM": "unclear"
+      },
+      "confidence": 60,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export restriction"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions Reuters",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "negative",
+        "impact_score_0_100": 62,
+        "confidence_0_100": 60,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, ASML, TSMC, AMAT, QCOM"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Sentiment evidence: Negative cues: export restrictions",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T04:29:15.764799+00:00"
     },
     {
       "id": "4a76bf05614d83f85447",
@@ -32661,51 +32729,6 @@
       ],
       "symbol_directions": {
         "ASML": "unclear"
-      }
-    },
-    {
-      "id": "18d5b28eee73374efb96",
-      "title": "Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor - TechInsights",
-      "summary": "Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor &nbsp;&nbsp; TechInsights",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUlg0a0dMV1NFTmpseVJWY0VLQ3lXWXNfd3ltOENSZFppNTJmbDE0aXBVSzdhMG1wN3A4QmxUSkFuaDJ3RE1FR19YbzdnOE1teE1CdUFpMEoyQkZnUE5GX3lZaTFBZEpwNERzdlFZUXZtT2F4N3hfOERDcVVOVFJGUA?oc=5",
-      "published_at": "2026-12-23T17:55:12+00:00",
-      "publisher": "techinsights.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor &nbsp;&nbsp; TechInsights",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
       }
     }
   ]
