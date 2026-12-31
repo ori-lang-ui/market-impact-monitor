@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:39:13.559959+00:00",
+  "updated_at": "2026-12-31T21:36:34.194864+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 7
+        "items_matched": 8
       },
       {
         "name": "ASML official-domain search",
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 15
+        "items_matched": 14
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "Applied Materials official-domain search",
@@ -179,12 +179,12 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 18
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -203,14 +203,14 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 15,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
     "candidates_this_run": 569,
-    "deduplicated_candidates": 178,
-    "unique_candidates_this_run": 391,
-    "historical_records_before_pruning": 515,
-    "stale_candidates_ignored": 40,
+    "deduplicated_candidates": 174,
+    "unique_candidates_this_run": 395,
+    "historical_records_before_pruning": 517,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
@@ -5414,13 +5414,13 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
+        "AMAT": "unclear",
         "AMZN": "unclear",
-        "QCOM": "unclear",
         "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
+        "GOOGL": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear",
+        "TSMC": "unclear"
       },
       "confidence": 35,
       "matched_signals": [
@@ -6707,6 +6707,72 @@
         "TSMC": "unclear",
         "AMAT": "unclear"
       }
+    },
+    {
+      "id": "afc5eadddb973f6a7da871a7",
+      "title": "Dallas drivers park in garage at Galleria Mall. Then they get stuck behind a Tesla Robotaxi: ‘Ridiculous’ - NewsBreak: Local News & Alerts",
+      "summary": "Dallas drivers park in garage at Galleria Mall. Then they get stuck behind a Tesla Robotaxi: ‘Ridiculous’ NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMzUxWHNValM0QXpremFZQ3BMRUNPd0lJQ2M5SDFRaEFpdENsRFVzMkVHYXgwSGhoUC04NEozM20wUkhPUjl1bklUbnlTbWxCSDJVZXg5Qm81V1pGWkF1aDRHTWdRcXMyZVQxR1VONk45cWZmd0QwRXdFVHJUUjBhblQxYkw0bDdhNi1GMjRWYldjZ2E5V1ZqdV8yTTJHS182Y0FsQ1M5WjA5dlkyRW5UYTlSdE1odGVmZGZJOFAtbmRZUkhjb0cyX2piY0xLZFZqYVV2SEtLeE5paU5qS3diMGpoRmcycEFQX3FHMlhDbnMxWHluOXFV?oc=5",
+      "published_at": "2026-12-30T13:43:35+00:00",
+      "publisher": "newsbreak.com",
+      "publisher_name": "NewsBreak: Local News & Alerts",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Dallas drivers park in garage at Galleria Mall. Then they get stuck behind a Tesla Robotaxi: ‘Ridiculous’ NewsBreak: Local News & Alerts",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T21:36:34.194864+00:00"
     },
     {
       "id": "45f1a96ec294324f063e1ce0",
@@ -33415,51 +33481,6 @@
       ],
       "symbol_directions": {
         "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "8df7a18ae474dafa2c09",
-      "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs - Yahoo Finance",
-      "summary": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
-      "published_at": "2026-12-24T10:09:48+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "negative",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "negative",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: Negative cues: export curbs"
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "Negative cues: export curbs"
-      ],
-      "symbol_directions": {
-        "ASML": "negative"
       }
     }
   ]
