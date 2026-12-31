@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:29:15.764799+00:00",
+  "updated_at": "2026-12-31T05:28:23.604580+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 0
+        "items_matched": 3
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 15
+        "items_matched": 17
       },
       {
         "name": "US BIS official policy search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 7
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -184,7 +184,7 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -203,17 +203,290 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 13,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 565,
-    "deduplicated_candidates": 175,
-    "unique_candidates_this_run": 390,
-    "historical_records_before_pruning": 513,
-    "stale_candidates_ignored": 41,
+    "candidates_this_run": 570,
+    "deduplicated_candidates": 179,
+    "unique_candidates_this_run": 391,
+    "historical_records_before_pruning": 517,
+    "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "8b65ebf50d45acf51e8222ee",
+      "title": "Applied Materials Stock And 2 Chip Equipment Names Facing China Export Control Shifts - Simply Wall St",
+      "summary": "Applied Materials Stock And 2 Chip Equipment Names Facing China Export Control Shifts Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3VGbXJCQ3A1TExZRmw5aVlEMFhCX3RWS3BOT19KdzBPTmU1QmtjMUVPZlEydEVSM09KNHlzczBhSVBmSEhCWWE5VTdKRVlUY3hYdUpxS1NobG5USEw3M0w1Qm83ZmtzTmNmNndCWk02M3h4Wm03SVIzaDRneXJvLTlhNElOUDZXc2RxcUdnTUVsYkZSVDc5U1MtQUc0ak5nQXpSTlEtQk1oS0Q0RXdLYnB4QWEtSVVYOGJhdE1PaVE0cE4wWlFxcm1lX0d2NWt3ZmphcFJYaTcwd9IB3wFBVV95cUxNSy1lWV9GMmJTX3VWTWdHbl9PSnhIVGdnWlBzUEprdzNtaXY5RERINzdFcXNTbkN1ZmdadnFMS3hRdzF4cVdLd012eVhzOHBmcHA0T3JZbmU1Y3RpMU5NZmVfd3ZScFlzM3hzZ21IVWdWSHlNRTF1YkVrYW9Gc0lackFWUGR1NjVVVVU3UERZV0tkQUFHeXZ5RkpIaHVyalFLTlJGaE5BS3ZuU0xMbkpIZlNsTzM0RDFVSjVvQVdzRUlFQkx5Q0lXOHcxNUp0SFdkdHFIdktJUXVNWjQzTE1B?oc=5",
+      "published_at": "2026-12-31T05:13:05+00:00",
+      "publisher": "simplywall.st",
+      "publisher_name": "Simply Wall St",
+      "source_type": "News discovery feed",
+      "source_feed": "Applied Materials company and market news",
+      "symbols": [
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Applied Materials Stock And 2 Chip Equipment Names Facing China Export Control Shifts Simply Wall St",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T05:28:23.604580+00:00"
+    },
+    {
+      "id": "e3ce41f5d4c817f630007a7e",
+      "title": "The Great Data Center Divergence: 8 Trends That Will Determine Which AI Infrastructure Projects Succeed in 2027 - Data Center Frontier",
+      "summary": "The Great Data Center Divergence: 8 Trends That Will Determine Which AI Infrastructure Projects Succeed in 2027 Data Center Frontier",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkI5VmxPM3dHcmpiSllZTmoxc3dmbjdiYThTdHRKWXlqai1HMnNMZG82eGp2cmhtR1Ntc2ZHdWw3VFZxeDFIZ3JjYnFiRzczTzRKdFI4MkVTMEFUQjMwWFBrVnF4RHp5U0szbHRNY3cySXk4LW9GcEhlYTNaN1BjZFFHUVZ3d0U5MU9FV3lqcHJfTFlVZFdQVFotOWthSUpoa29tc2NvNHFfQnBvYjV3TVpfakw0TE1rVEtXUFFRQ0NWbUV4UVdDSnFDYkxDVG1HY09xVFBfMmZES3FpNWNGZ2NQYUFxLTY5VTR4ejNTdGpvZ2RRblFWM1JFclVncTduSUpoWVpZelBSQk0?oc=5",
+      "published_at": "2026-12-31T05:09:36+00:00",
+      "publisher": "datacenterfrontier.com",
+      "publisher_name": "Data Center Frontier",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "The Great Data Center Divergence: 8 Trends That Will Determine Which AI Infrastructure Projects Succeed in 2027 Data Center Frontier",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T05:28:23.604580+00:00"
+    },
+    {
+      "id": "acbfa67eed5feee5b7294115",
+      "title": "The Eve of Full-Scale L3 Autonomous Driving Rollout: Key Milestones, Regulatory Updates, and Industry Impacts - 36Kr",
+      "summary": "The Eve of Full-Scale L3 Autonomous Driving Rollout: Key Milestones, Regulatory Updates, and Industry Impacts 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44SWkxUTd6ek5YYk1ESFdpVnhCTy01c0hOc1RzMGlhektYbVlnNkphT3FWa2JTT3JwMi1hY3pNZ2pfOUJ5aWVNSU1Fa01QYVd1MlNB?oc=5",
+      "published_at": "2026-12-31T04:30:47+00:00",
+      "publisher": "eu.36kr.com",
+      "publisher_name": "36Kr",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 46,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "regulatory_or_legal",
+          "matched_terms": [
+            "regulator"
+          ],
+          "weight": 30
+        },
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "autonomous driving"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "The Eve of Full-Scale L3 Autonomous Driving Rollout: Key Milestones, Regulatory Updates, and Industry Impacts 36Kr",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 46,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: regulatory_or_legal, autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T05:28:23.604580+00:00"
+    },
+    {
+      "id": "78dde5c58159ac38c337983d",
+      "title": "China Likely to Implement Phased Retaliation Against U.S. Semiconductor Export Controls - 재경일보",
+      "summary": "China Likely to Implement Phased Retaliation Against U.S. Semiconductor Export Controls 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yeUIxRlotaEJaY3dfMzZmOFRVRjd2aThOWlJrdktxdkFRQVJ2Z0JOY2RDeXI2eHhwM2NMSXhGbTRBU1F6YUx4Y0tUUnBpbC1WNEJyWGNkY2lNczVncE1NTFln?oc=5",
+      "published_at": "2026-12-31T03:35:03+00:00",
+      "publisher": "news.jkn.co.kr",
+      "publisher_name": "재경일보",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT",
+        "NVDA",
+        "QCOM"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "China Likely to Implement Phased Retaliation Against U.S. Semiconductor Export Controls 재경일보",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT, NVDA, QCOM"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T05:28:23.604580+00:00"
+    },
     {
       "id": "a229d0711c8f3ea8513b27b2",
       "title": "Humanoid Robot Handles PIPAC Room Watch After Clinicians Exit - Unite.AI",
@@ -27299,8 +27572,8 @@
         ],
         "interpretation": [
           "Matched screening categories: geopolitical_or_export_control",
-          "Sentiment evidence: Negative cues: export restrictions",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Negative cues: export restrictions"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -32549,186 +32822,6 @@
       ],
       "symbol_directions": {
         "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "37e405a41a69370ecf24",
-      "title": "ASML Plans Capitol Hill Push to Seek Loopholes in MATCH Act, Preserve China Equipment Servicing Rights - BigGo Finance",
-      "summary": "ASML Plans Capitol Hill Push to Seek Loopholes in MATCH Act, Preserve China Equipment Servicing Rights &nbsp;&nbsp; BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uN1ZXTjdmdnhwWVVxaUFORzdPNzRva1hxSDVLaEpZU3VwVEIyektpQzZheDctbG82UzIzTUtaV09VdElMSExqZ3Q3QkxKRE9tOHl2aFIxY3N0SmpZdG9FQWNnZFdSQ1dWOVhzRnBpbUY3ZmJ0cGc?oc=5",
-      "published_at": "2026-12-23T18:25:00+00:00",
-      "publisher": "finance.biggo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Plans Capitol Hill Push to Seek Loopholes in MATCH Act, Preserve China Equipment Servicing Rights &nbsp;&nbsp; BigGo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "fe54cce91ed2b2cd1129",
-      "title": "ASML Plans to Lobby for Changes to US Chip Bill - marketscreener.com",
-      "summary": "ASML Plans to Lobby for Changes to US Chip Bill &nbsp;&nbsp; marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3pJamZzTF9vdk50VXg1YkdadTIyNk1COG1hVk1rNVA3ZnN0cnRGeTRwbkhfcDNsY2dpSGZyYkx4Y2xhWlJucDZlQXFONG9CQThYVHBuLVVDZ3VzNFlpNXVad3ZiWV9YZkRnV0V6bXNYWDJLMkJiNDFkMTJHN3p6UjV1bkZ4OFlQZURSRmM1NHFEYllfWDdTSXFpQTZ3S2JpTmc?oc=5",
-      "published_at": "2026-12-23T18:19:15+00:00",
-      "publisher": "marketscreener.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Plans to Lobby for Changes to US Chip Bill &nbsp;&nbsp; marketscreener.com",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "2d831928241ddd598bb8",
-      "title": "ASML pushes back against bundled US chip export bill: report - Seeking Alpha",
-      "summary": "ASML pushes back against bundled US chip export bill: report &nbsp;&nbsp; Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZwOXVBeDVqWHdIeGFLbVNCS3dMSnF0NWdqU1JHa0RqS2s4cTNMVHlGS25HMDBlWWVVQ3R5cGREd3Z0cmtKRlZkbVdVWlJoZE1JVlVZWTVtOUlEYUZtX25Ea2FmaEItTTRFakRZQVZvRlNSTmxrTjlsZlNVTEIyY1V6RHFpR3F1V0lNSXlVVEJKd01lOE9rN2tNYW95QQ?oc=5",
-      "published_at": "2026-12-23T18:10:21+00:00",
-      "publisher": "seekingalpha.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML pushes back against bundled US chip export bill: report &nbsp;&nbsp; Seeking Alpha",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "60ad08d1aeea2f896d21",
-      "title": "ASML Launches Lobbying Blitz Against U.S. Chip Export Bill - The Tech Buzz",
-      "summary": "ASML Launches Lobbying Blitz Against U.S. Chip Export Bill &nbsp;&nbsp; The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVF0RHg4czZwQWs1dG9MdTdLUFNMQkExRVFuVW5uZ2lYRTUybHJQcUJ1MTFRbkttZzJnZmNhX1lYTzVpdVZMNnRRczdPa3I4c0RpbHV5WUZwWE5ib0M4ekdyaERpZV9iWkZRQ0lyRU1GbnJjWkozdHZCTXdTellXVkZXcVhpSHlJekZmbEYyd1cyWmV4?oc=5",
-      "published_at": "2026-12-23T17:59:25+00:00",
-      "publisher": "techbuzz.ai",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Launches Lobbying Blitz Against U.S. Chip Export Bill &nbsp;&nbsp; The Tech Buzz",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
       }
     }
   ]
