@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:51:39.928133+00:00",
+  "updated_at": "2026-12-31T15:46:35.971276+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "Applied Materials official-domain search",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Qualcomm official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 4
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -179,12 +179,12 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 19
+        "items_matched": 20
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -194,26 +194,98 @@
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 93
       },
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 90
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 14,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 571,
-    "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 395,
-    "historical_records_before_pruning": 518,
-    "stale_candidates_ignored": 40,
+    "candidates_this_run": 575,
+    "deduplicated_candidates": 177,
+    "unique_candidates_this_run": 398,
+    "historical_records_before_pruning": 514,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "f303fe85995cd8a12b9e0b22",
+      "title": "No. 7: Dell Introduces Direct Liquid-Cooled Storage And New AI Infrastructure Technologies At SC26 | The 10 Biggest Dell Technologies News Stories Of 2026: How AI, Infrastructure, And Channel Moves Reshaped Dell's Partner Strategy - www.crn.com",
+      "summary": "No. 7: Dell Introduces Direct Liquid-Cooled Storage And New AI Infrastructure Technologies At SC26 | The 10 Biggest Dell Technologies News Stories Of 2026: How AI, Infrastructure, And Channel Moves Reshaped Dell's Partner Strategy www.crn.com",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQemNUa2p3NFVCZVk0cERyMVpWNGJYcldnclNzeHNobGdNdjZjXzloWkE5VGZvUGFEMUpQRlZ5LXhCa1dQLVNVTHFHbGFlZHlmdHl1SFVlX0NEOUN1ZmhjTmdjbFF6bGtFY2RTMFZRd1dxWEc0bEZNWm1mTmtDTWsyZ2xZWE9CTllsWlZqQkpPblRwYjVwNHNOZmlDTWEwc01ydVYycE5DTU9VclQ4TXhNcGU5UUpSaHpxSnNQa1dVdnoyOEVFd01VMlNUSmVpeWdCd2JuNUQza0ZRcDg2RG96LXQtMUlUMnpYTk9OR0EtN3l6Y0ktN0RER1J3?oc=5",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "publisher": "crn.com",
+      "publisher_name": "www.crn.com",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 40,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "No. 7: Dell Introduces Direct Liquid-Cooled Storage And New AI Infrastructure Technologies At SC26 | The 10 Biggest Dell Technologies News Stories Of 2026: How AI, Infrastructure, And Channel Moves Reshaped Dell's Partner Strategy www.crn.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 40,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T15:46:35.971276+00:00"
+    },
     {
       "id": "dea68012474b2cb114c77dbe",
       "title": "Waymo Keeps LA Robotaxi Service Suspended as Storm Intensifies - MyNewsLA.com",
@@ -269,8 +341,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -341,8 +413,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -413,8 +485,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -427,7 +499,7 @@
     {
       "id": "63fc6bf65432fbce5f96a931",
       "title": "Riot Extends $573M Financing to Advance Rockdale AI Data Center - TradingView",
-      "summary": "Riot Extends $573M Financing to Advance Rockdale AI Data Center TradingView",
+      "summary": "Riot Extends $573M Financing to Advance Rockdale AI Data Center Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVWdiZTczUDFhc2xlSEdKcnlnZkEtMWZmWDFDekl0bS1WVWFoUmJEQjZXV3BSczkxZGx5bDFLbmFuR1czaXhaTnRITXVXVi1uOEFCQmF0R2VLUzlCdmp5VDN1QnpwWHhvY2d0N0VSUkN3ZEZLVUNYM1hWSThNN1UxTGkzWFpZUXRrczFXeHpwcFFJVVRIZzRRanB2S0xOTVhSSkY3WmFjUVB6S05ZT1VpNWhocHFjckhuR3c?oc=5",
       "published_at": "2026-12-31T11:10:00+00:00",
       "publisher": "tradingview.com",
@@ -435,13 +507,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -485,8 +557,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -831,8 +903,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1772,6 +1844,79 @@
         ]
       },
       "detected_at": "2026-12-31T12:52:18.780525+00:00"
+    },
+    {
+      "id": "e71836920e6c04c0155c7739",
+      "title": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? - CryptoRank",
+      "summary": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTZvbkpKNFYwcy0yTG5MT2FVbUdTUlM2ekF2ZXF5UmdiS1V2dzNmZ1VTSTJkaWJ4Q0JvMXJfb0ZVWHpsUWJlNjFhdkJNM2dkZnJVWjNZMXBiV3dMakhRclpHTnlsSERlYmg1N1BMQ3BPbHN2Zk1VQXhhN3BrOTFaRlVOWnRDcnBFVVk1am5RaEx1dTdsRTd5M2t3WG1UdnFBdVpwWm5wT1l4bzc0SW40?oc=5",
+      "published_at": "2026-12-31T02:34:09+00:00",
+      "publisher": "cryptorank.io",
+      "publisher_name": "CryptoRank",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "005380.KS",
+        "GOOGL",
+        "QCOM",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "005380.KS": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "forecast"
+          ],
+          "weight": 34
+        },
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? CryptoRank",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: 005380.KS, GOOGL, QCOM, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance, autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T15:46:35.971276+00:00"
     },
     {
       "id": "a229d0711c8f3ea8513b27b2",
@@ -5250,8 +5395,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -15530,6 +15675,66 @@
       }
     },
     {
+      "id": "a1be08a6c6006fb21a5629b2",
+      "title": "Samsung-Qualcomm 2nm Foundry Talks Hit Pricing Wall, Pushing Production to 2027 - BigGo Finance",
+      "summary": "Samsung-Qualcomm 2nm Foundry Talks Hit Pricing Wall, Pushing Production to 2027 BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tb1lKLUkzNF85U2VOZ1dwTjNmSHlVLVVNVy1sT2p3R3kwcFZQMmVlZjVTTlNZRXVBX3pZT29sd1JtalQ1VlQ0d2J2ckwtNHZqamVkcS13ZTdocEdHd3BaWTA5d01PcVBZc0lPY2w5VzJRYW1EZ3c?oc=5",
+      "published_at": "2026-12-29T08:30:47+00:00",
+      "publisher": "finance.biggo.com",
+      "publisher_name": "BigGo Finance",
+      "source_type": "News discovery feed",
+      "source_feed": "Qualcomm company and market news",
+      "symbols": [
+        "QCOM"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 28,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "QCOM": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "technology_or_product",
+          "matched_terms": [
+            "2nm"
+          ],
+          "weight": 20
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Samsung-Qualcomm 2nm Foundry Talks Hit Pricing Wall, Pushing Production to 2027 BigGo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 28,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: QCOM"
+        ],
+        "interpretation": [
+          "Matched screening categories: technology_or_product",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T15:46:35.971276+00:00"
+    },
+    {
       "id": "70c480e9b193978c3f5bc032",
       "title": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities - TechNode",
       "summary": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities TechNode",
@@ -16069,8 +16274,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -25354,9 +25559,9 @@
       "source_type": "Autonomous mobility discovery feed",
       "source_feed": "Robotaxi and autonomous mobility",
       "symbols": [
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS",
         "TSLA"
       ],
       "source_quality": "Unverified",
@@ -27280,8 +27485,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -27606,8 +27811,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33187,177 +33392,6 @@
       ],
       "symbol_directions": {
         "SYM": "unclear"
-      }
-    },
-    {
-      "id": "47d95b4ed4fe00e60f8b9c0e",
-      "title": "Bolt considers spinning out autonomous vehicle division - Financial Times",
-      "summary": "Bolt considers spinning out autonomous vehicle division Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcVFGNmxPZXJHc0xmcUVGYlFFbnFFWGxrTlRZZDZIaW9vNlc3NWFvM2xFTEdxS2JiMDZNT0ZlRFAydTlvck9rN0Jvb09QZmRqZEwza2k5eWFhMTV3YVJ2TXcxTG85ZU4yYmxGUXktODdicUFBTFdVSEI1QXZRdVBXSG5YTk4?oc=5",
-      "published_at": "2026-12-24T05:02:06+00:00",
-      "publisher": "ft.com",
-      "publisher_name": "Financial Times",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Established media",
-      "source_quality_note": "Established financial news publisher; verify the underlying document",
-      "impact_score": 42,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 60,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "autonomous vehicle"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Bolt considers spinning out autonomous vehicle division Financial Times",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 42,
-        "confidence_0_100": 60,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "4b7c29aaf6f34941ce842b40",
-      "title": "Waymo facing $2.5 million fine for allowing at least 400 minors to ride alone in its driverless cars over 2-year period - ABC7 Bay Area",
-      "summary": "Waymo facing $2.5 million fine for allowing at least 400 minors to ride alone in its driverless cars over 2-year period ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVY0aGU5WGNqOHllUHlVMWFzS0pMNDZjNUlnMlNsb0FJZVlLUkZWbW03NlhWMWxMZzhIY2FWVEVyZWdLSHY2TlRsTXhRVDh3WkdDZERvdU9tcDZTTW54T0paWkFJdUZySXNETEZsNV9pa3hSNWFOWTZHZGZmZkVLQzBPUDRSMjVTYnNFNkQ5SkQ3N2k5eEZoNVhQZC1mQ2VzVW5vUUFENlJ5MTJSMElLWldCdDd5UmlBTENhWm9qRWJXWVFiaUhEdlFRNNIB0AFBVV95cUxOWUFLNnh4WUJycFMyaDBZWElzRXZwRzVNdnlDeTIyWEtDb1FGVXdwajQ2eEZQNXFWUW94UmQ1ZEdLU0FjeDFjRWhsemwyMHFIRWVVYkplenUwTkFDaFhiMm9SdEhJU3ktc3hYOGNQbzE0M3VJcno0NTc3d2hBSEtpMk5xN1NGV1d0X210SnhFU0kxOXdseVR5WUJIQTVDcll2VjJlc1RWUzN1UXVqUTZuUlFia1ZnM2dNRTRCRWdfU3ZSQk05SC1VcjZ0NFl3dkNq?oc=5",
-      "published_at": "2026-12-24T04:49:04+00:00",
-      "publisher": "abc7news.com",
-      "publisher_name": "ABC7 Bay Area",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "fine"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Waymo facing $2.5 million fine for allowing at least 400 minors to ride alone in its driverless cars over 2-year period ABC7 Bay Area",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear"
-      }
-    },
-    {
-      "id": "3e1a289d2c56fade6b0b",
-      "title": "Brazos County sets public hearing on proposed TSMC tax deals - KBTX News 3",
-      "summary": "Brazos County sets public hearing on proposed TSMC tax deals &nbsp;&nbsp; KBTX News 3",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVBfMW5zNU01aXNTUE9QZE96N01qWmk3YW9MWmZ5UWNqU3o4SG01SFQwRFFFY2xjUzkyT2RVZ2YwX3gwdEg2bFZfd0Mzc1Rxbk1TU2ZraFpnWm1HOFM3WUljZDBtR0lPUTlQQVczbVREbUlMOVNSenE0TXZIdlNFQ0FYMEVLV25Fa244YlRIQTUxRFNs0gGoAUFVX3lxTE8wWVhlOGl3Uk5sYmM0dW9xck1aY0RkODJESWhVWE1WeUQxNmNaU2hRNDd4b2FNMDVOQlMxanhKTzhuYm9rZnc2UUFEcmRQZ1M1TE9XM2YyX2xtWmVDSU1CT1NkZ1RJQXVKSGJGM1c1R3VsOVBkOWI1RUFHcmhFUnlaenpCYjBEN09FY0VKbkFiNFBMVXdPNjUwajh2NXI1VzNqQk1XVlEwcg?oc=5",
-      "published_at": "2026-12-24T04:23:00+00:00",
-      "publisher": "kbtx.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Brazos County sets public hearing on proposed TSMC tax deals &nbsp;&nbsp; KBTX News 3",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
       }
     }
   ]
