@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:52:19.691882+00:00",
+  "updated_at": "2026-12-31T09:50:20.737616+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -174,7 +174,7 @@
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 5
       },
       {
         "name": "Tesla and autonomous mobility company and market news",
@@ -189,28 +189,28 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 87
+        "items_matched": 88
       },
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 95
+        "items_matched": 94
       },
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 91
       }
     ],
     "errors": [],
-    "new_events_this_run": 19,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 570,
-    "deduplicated_candidates": 178,
-    "unique_candidates_this_run": 392,
-    "historical_records_before_pruning": 519,
-    "stale_candidates_ignored": 42,
+    "candidates_this_run": 575,
+    "deduplicated_candidates": 180,
+    "unique_candidates_this_run": 395,
+    "historical_records_before_pruning": 518,
+    "stale_candidates_ignored": 43,
     "last_run_status": "ok"
   },
   "events": [
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -335,6 +335,72 @@
         ],
         "interpretation": [
           "Matched screening categories: orders_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
+      "id": "3ffeb2b33dd41ba7e9d31712",
+      "title": "Waymo Says D.C. Lost Its Robotaxi Hub to Philadelphia, Disputes Job Fears - eletric-vehicles.com",
+      "summary": "Waymo Says D.C. Lost Its Robotaxi Hub to Philadelphia, Disputes Job Fears eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnZyZFY3bm9sSk90elZOVDE0dmpha2Fma3VqTDdxOTJhZ24zU0ZvTnJaVDZ6elZFWHhpczdiM2NITzE1SFEyV010SjFxd1BPU3JCNGRBdXFaNjZ5Q1ZmMUNkelFjWnNKX09reTRWNjk0NW1QcUptWHppeEdCRE9uVmdLdEYzd2hPdVhrR0czSzh2NzMzLXlpNWlFSnR4ajFBUkdNamRoZ1RSSFU?oc=5",
+      "published_at": "2026-12-31T07:40:48+00:00",
+      "publisher": "eletric-vehicles.com",
+      "publisher_name": "eletric-vehicles.com",
+      "source_type": "News discovery feed",
+      "source_feed": "Alphabet and Google company and market news",
+      "symbols": [
+        "005380.KS",
+        "GOOGL",
+        "QCOM",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "005380.KS": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Waymo Says D.C. Lost Its Robotaxi Hub to Philadelphia, Disputes Job Fears eletric-vehicles.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: 005380.KS, GOOGL, QCOM, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
           "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
           "Impact score is a prioritisation heuristic, not a forecast or probability."
         ],
@@ -344,7 +410,7 @@
           "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
         ]
       },
-      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+      "detected_at": "2026-12-31T09:50:20.737616+00:00"
     },
     {
       "id": "8ed42f41f10262e15a66266a",
@@ -407,6 +473,72 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
+      "id": "6f1fd9b375ecc4ba17891f81",
+      "title": "XPeng GX and Robotaxi — Danish Owner Visits Headquarters - eletric-vehicles.com",
+      "summary": "XPeng GX and Robotaxi — Danish Owner Visits Headquarters eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1puVUpEYlFPazF1ZVpSZ3FHd2VkR3Fza2ktMFI5eTFrWVBUNFhaQkpUeWloSHJtQ1JaMkhIM0NBVUhIaWtPanJoSWJqeE5nVFFuVkhhamcyQU9tT1N2OTY4Q1p1dWQ4b1Q1WlZFRV8waU1vcW90ME1fWjRyTWVDS04tZF9KYms3ZHhHV2Z4LUlneU1XNmR6RDlCS0ZBQmNQR2FTeXJCV1hmUQ?oc=5",
+      "published_at": "2026-12-31T06:31:49+00:00",
+      "publisher": "eletric-vehicles.com",
+      "publisher_name": "eletric-vehicles.com",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "XPeng GX and Robotaxi — Danish Owner Visits Headquarters eletric-vehicles.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
           "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
           "Impact score is a prioritisation heuristic, not a forecast or probability."
         ],
@@ -416,7 +548,7 @@
           "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
         ]
       },
-      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+      "detected_at": "2026-12-31T09:50:20.737616+00:00"
     },
     {
       "id": "ea299013ddc6bbeb80eee248",
@@ -1095,6 +1227,78 @@
         ]
       },
       "detected_at": "2026-12-31T06:25:12.578736+00:00"
+    },
+    {
+      "id": "413f94294f39b6d5f583a734",
+      "title": "AI Infrastructure Stocks in 2027: Which Companies Could Double Their Revenue? - CryptoRank",
+      "summary": "AI Infrastructure Stocks in 2027: Which Companies Could Double Their Revenue? CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWjQyOWNTMWFMWU1uQ3RXc3FqRTY1SzZjcHA3ZndkX002cGVtTkJHcWlaU05zR2w1VkFKWTVWY2wwOEpUZi1yb19jQk5DN3hqaGVrUF82RXV4T3dOaHZwR1lMTzEzOTVoaV9UcFdRenhFSTJDLW1seDBmQUpuc0NBMUtlclVVYkN2UE9KWUJBd0o3bXVnMU1iOGJUOVFOSnlHZFl2ZmdYUWZyUXJJRHpRS1dGOA?oc=5",
+      "published_at": "2026-12-31T02:03:48+00:00",
+      "publisher": "cryptorank.io",
+      "publisher_name": "CryptoRank",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "AI Infrastructure Stocks in 2027: Which Companies Could Double Their Revenue? CryptoRank",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T09:50:20.737616+00:00"
     },
     {
       "id": "25744aae1267e1fe3ae9c709",
@@ -2062,6 +2266,79 @@
       "detected_at": "2026-12-30T22:39:14.180643+00:00"
     },
     {
+      "id": "7c24724761f1484286f770b6",
+      "title": "Waymo faces $2.5 mn fine in California over robotaxi rides involving minors - Beinsure",
+      "summary": "Waymo faces $2.5 mn fine in California over robotaxi rides involving minors Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkptZDdTN0ktVk5fd2Q4WHlURE1zcVFVQlowdzljZng0eWhLUG9FcDhwM0U0RFYtcjRjNlNITWJqS2FkRnhpem5ERWUwUFFWTmRJMXBhTnU5M3dJV1kzS1BTdkF6Nkp3aUI5T0dvUk9GaGpNaHlueU5SVjlseDMzMVU5ZU5jcHpTOS1hM3BLUkdRZXVOcS1jUHFGdVVYNzVxbWtv?oc=5",
+      "published_at": "2026-12-30T20:33:57+00:00",
+      "publisher": "beinsure.com",
+      "publisher_name": "Beinsure",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 46,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "regulatory_or_legal",
+          "matched_terms": [
+            "fine"
+          ],
+          "weight": 30
+        },
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Waymo faces $2.5 mn fine in California over robotaxi rides involving minors Beinsure",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 46,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: regulatory_or_legal, autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T09:50:20.737616+00:00"
+    },
+    {
       "id": "47f90c0c46fd2a5060680b0e",
       "title": "CRH Has 38% Upside Potential as Infrastructure and AI Data Center Spending Grows - Yahoo Finance",
       "summary": "CRH Has 38% Upside Potential as Infrastructure and AI Data Center Spending Grows Yahoo Finance",
@@ -2927,8 +3204,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -3495,6 +3772,78 @@
         ]
       },
       "detected_at": "2026-12-30T18:47:17.064799+00:00"
+    },
+    {
+      "id": "ea1ad86491c6ed86194e8f0f",
+      "title": "Intel highlights full-system AI infrastructure and Israeli chip development as industry shifts to AI agents - CTech by Calcalist",
+      "summary": "Intel highlights full-system AI infrastructure and Israeli chip development as industry shifts to AI agents CTech by Calcalist",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HWTE2VEhBTVdPb2xlTUZuNXBOcDRIdUtoRnh3b0xzVlpJUGFNS2hDZGpkam1EM0dJVG9wNVFZODk3RmJJOXRZcE82LVhtRDV2R3d2bDZCOGVfSmxKZUFNeTdRYXQ0T1ZrRVE?oc=5",
+      "published_at": "2026-12-30T16:53:00+00:00",
+      "publisher": "calcalistech.com",
+      "publisher_name": "CTech by Calcalist",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Intel highlights full-system AI infrastructure and Israeli chip development as industry shifts to AI agents CTech by Calcalist",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T09:50:20.737616+00:00"
     },
     {
       "id": "b730bf362654fcc012de14f3",
@@ -5354,8 +5703,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -6644,8 +6993,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -11130,8 +11479,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -24755,10 +25104,10 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "TSLA": "unclear",
+        "005380.KS": "unclear",
         "GOOGL": "unclear",
         "QCOM": "unclear",
-        "005380.KS": "unclear"
+        "TSLA": "unclear"
       }
     },
     {
@@ -32804,283 +33153,6 @@
         "005380.KS": "unclear",
         "GOOGL": "unclear",
         "QCOM": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "8fe2698cdb6d624aead9ece5",
-      "title": "Waymo Faces $2.5 Million Fine for Carrying Minors in California - Gizmodo",
-      "summary": "Waymo Faces $2.5 Million Fine for Carrying Minors in California Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWlTNERaUUhDaFhWVUJYYkFpNFJQeWc3X0t2c0ZmTkx4aWpHN1RnY213Tjc0cWhiOWtiNVBQVU92dEpib0FULUlGQnV4Yl9WX1hybW1XU19ZQjEwV1d4OTVZVEVZSTM1OEduVGV5Q1JueVFfaXFYVGhKOHdTQ2ZMSlhvc0JVd21tODJfVkgyREU0OGFNeUQ5ZGp5XzdlTk5qSDJSOVF0T1JjVVdoSlBGNA?oc=5",
-      "published_at": "2026-12-23T21:50:29+00:00",
-      "publisher": "gizmodo.com",
-      "publisher_name": "Gizmodo",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "fine"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Waymo Faces $2.5 Million Fine for Carrying Minors in California Gizmodo",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear"
-      }
-    },
-    {
-      "id": "8b6070c65ff64bc9cf00",
-      "title": "ASML to Press U.S. Lawmakers for Carve-outs After MATCH Act Vote - Briefs Finance",
-      "summary": "ASML to Press U.S. Lawmakers for Carve-outs After MATCH Act Vote &nbsp;&nbsp; Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZHhhcWdtTnRUTnluMzFTalVWRTZheGh2SkRVbDNOZDdfZTg1RmZHeERGeTJHSF8wVW1qQXF5UG9zeG9yemFKLVluVDVwV0dsNGQ1NEttbmc1MGxJS1QxaXZHWDJVWXB6QlMxbzFoaHVUT09sVnlHT0pKX1FHWFkxd2xGYVVKTVRTUVhQTnBXa1F0QQ?oc=5",
-      "published_at": "2026-12-23T21:46:00+00:00",
-      "publisher": "briefs.co",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML to Press U.S. Lawmakers for Carve-outs After MATCH Act Vote &nbsp;&nbsp; Briefs Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "d0e8b76d4f41aff1f2a8fa3d",
-      "title": "Gabelli's John Belton: ASML not priced for perfection - CNBC",
-      "summary": "Gabelli's John Belton: ASML not priced for perfection &nbsp;&nbsp; CNBC",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGZZRXpOZTB3ZUFBdFl3ZmVaa191Z2Y0QmNoZzN1aXh2VFQ2QUh2S1VRNDRZckZzRkhOUXlMU2hlb08xTjYyaGNwS3U1SHdGRzFraTBPc0Zldi1kOFRZM2dCTXlQNW5GOTFETzVyVmFYNFktbkdBcFdJeDNmdkkyd2hrMDExNHVyenBrTUdqMDFVU1MwY1ZCVGlR?oc=5",
-      "published_at": "2026-12-23T21:43:00+00:00",
-      "publisher": "cnbc.com",
-      "publisher_name": "CNBC",
-      "source_type": "News discovery feed",
-      "source_feed": "ASML company and market news",
-      "symbols": [
-        "ASML"
-      ],
-      "source_quality": "Established media",
-      "source_quality_note": "Established financial news publisher; verify the underlying document",
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 50,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Gabelli's John Belton: ASML not priced for perfection CNBC",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 50,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "5cb4edc0125d9905f6c5f002",
-      "title": "California Weighs $2.5M Waymo Fine Over Transporting Minors - CNET",
-      "summary": "California Weighs $2.5M Waymo Fine Over Transporting Minors CNET",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkQzOEo2WHlkLXg1MERGWDRSLURIc0JaOGd4Xzc2ZC14UWdCZ0NjbTZHNlYyX25sRWZwRGRCaDZYUWZvWEEyYmlKcHhrbnpla2xSNVZnZ1VSSW5BcU01NzVMWV9TeUNkZVJrM1hBb3FteVBEaGxoMFJGUFVUZUlGeDNfRGNIck03OFY5RFdZZzQyNlBNQUVaWHdZa1Y0MGVoMU9tZ3oxdGY?oc=5",
-      "published_at": "2026-12-23T21:41:55+00:00",
-      "publisher": "cnet.com",
-      "publisher_name": "CNET",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "fine"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "California Weighs $2.5M Waymo Fine Over Transporting Minors CNET",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear"
-      }
-    },
-    {
-      "id": "70e19c53a2bdcdfa847bca9f",
-      "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill",
-      "summary": "Tesla faces lawsuit over fatal crash involving driver-assistance technology The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3fSAY8BQVVfeXFMUHNoTWp0VXBCT0V2cWNqeTVqRnNUZEZON3RHMjZEWl9henYwX21sSENuTVh4QmxqcV82OXhjaWM0OExWeV95SnZZamx3Vi11Rjk2a0pXeHNmMjBITUllUXU4OF8tLU1KQTVScFFOZjFXX29ubXd4Sk1iOUZnN3RBcDM0NmJ1VEdCV1BrVjBlWmc?oc=5",
-      "published_at": "2026-12-23T21:25:00+00:00",
-      "publisher": "thehill.com",
-      "publisher_name": "The Hill",
-      "source_type": "News discovery feed",
-      "source_feed": "Tesla and autonomous mobility company and market news",
-      "symbols": [
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "lawsuit"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla faces lawsuit over fatal crash involving driver-assistance technology The Hill",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
         "TSLA": "unclear"
       }
     }
