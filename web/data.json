@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:09:17.252588+00:00",
+  "updated_at": "2026-12-31T01:37:02.471638+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 11
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 0
+        "items_matched": 1
       },
       {
         "name": "Qualcomm official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -184,17 +184,17 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 4
       },
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 87
       },
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 96
+        "items_matched": 95
       },
       {
         "name": "Robotaxi and autonomous mobility",
@@ -203,17 +203,77 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 13,
+    "new_events_this_run": 16,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 574,
+    "candidates_this_run": 575,
     "deduplicated_candidates": 178,
-    "unique_candidates_this_run": 396,
-    "historical_records_before_pruning": 513,
-    "stale_candidates_ignored": 40,
+    "unique_candidates_this_run": 397,
+    "historical_records_before_pruning": 516,
+    "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "1015cffbb052cb7239ad6333",
+      "title": "Qualcomm (NASDAQ: QCOM) Faces Near-Term Earnings Pressure But Projects A 24.6% EPS Rebound Next Fiscal Year - Foreign Policy Journal",
+      "summary": "Qualcomm (NASDAQ: QCOM) Faces Near-Term Earnings Pressure But Projects A 24.6% EPS Rebound Next Fiscal Year Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR05YZ0pRZmZPSXdRQkxxc3J4eWJpUzFIWm82aTNqY1BmaTYwMmZNMm01Qm5UNXZ1bWFmSGxfR004a0R1TEVGNnFVRHlwZDdvdk5vRVZDWWJmamxiRE03c0Y0N0FObWFoR0dvZldNWU5CSXhYUDBlMFZ4SU9sTXdrbmRjeVFmc2lNd1dfeUFjSjBaSzQ5T2FLWnRJbHd5QUdFTUU1U1F5ZDNkV0ZrMDAxWHZEc3hYR3JSTXh1bW40SHVwXzNfVk9Dd2U4d3NmbFhmWjROYVE1SE4tOTBUTXk3WUJadzZGTEU?oc=5",
+      "published_at": "2026-12-31T00:29:00+00:00",
+      "publisher": "foreignpolicyjournal.com",
+      "publisher_name": "Foreign Policy Journal",
+      "source_type": "News discovery feed",
+      "source_feed": "Qualcomm company and market news",
+      "symbols": [
+        "QCOM"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "QCOM": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "earnings"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Qualcomm (NASDAQ: QCOM) Faces Near-Term Earnings Pressure But Projects A 24.6% EPS Rebound Next Fiscal Year Foreign Policy Journal",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: QCOM"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T01:37:02.471638+00:00"
+    },
     {
       "id": "d1e291ed5323f99139b573d3",
       "title": "NRG Energy to build $3.2 billion Texas plant for AI data center - The American Bazaar",
@@ -1713,7 +1773,7 @@
     {
       "id": "c9d02ab08cbc1bf21d0efe2f",
       "title": "AI data center projects likely to face a significant shortage of skilled labor - 10/12 Industry Report",
-      "summary": "AI data center projects likely to face a significant shortage of skilled labor 10/12 Industry Report",
+      "summary": "AI data center projects likely to face a significant shortage of engineers and skilled workers 10/12 Industry Report",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYV9CbzRHalZObFpsZ1dYMlBvMk50c0tFQUlLb1RjN2RZRHpXVmRWcHc5ZExHeEVoMnRZcXJvVzFNOWtxSkdSQzlVdkkzWVE2bE1mbUhlQ1M2WEVFM0NtUjBudk9VVVVWdERrbS1OOVR4ekthYnRZOG82bzhhR3lnUFZMbk1IcGVvWUN2TGtiTnNjOXBUNWtyY0JwLXBHYWpCRWlnZHJjallUcTJTZElVQmFFdS12eFlBVU5yRmJiNldOdw?oc=5",
       "published_at": "2026-12-30T18:18:27+00:00",
       "publisher": "1012industryreport.com",
@@ -1721,13 +1781,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -10048,6 +10108,76 @@
         "005380.KS": "unclear",
         "TSLA": "unclear"
       }
+    },
+    {
+      "id": "d3123d3349d53c36e7c68507",
+      "title": "Humanoid robot karate-kicks vase in Norway - FOX 13 Tampa Bay",
+      "summary": "Humanoid robot karate-kicks vase in Norway FOX 13 Tampa Bay",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aWDNvODAyUnZEcUtvdXUtWGRXb3JCZGJpRDRFUy0wNWRiWE5uSFZTOUlQd0dTc0tvTVlZaTdKbUg5Z3R1WkliME9rbXlKcEdiZlNtc3QzUXVkNTNhY2xYdnRR0gFnQVVfeXFMTUw4a0FOcFNaNkpYS3FnUXoxMl9IbmZ2eUczbC1hWUN1bVZUWnc3UmVFSXU2NVB4ZWNmWDJtNHd5d1JjSWppX2JiSjVYZkpPTnpwYkNQdG84bVJNQk05U2JLM1V3NlNVQQ?oc=5",
+      "published_at": "2026-12-29T15:49:36+00:00",
+      "publisher": "fox13news.com",
+      "publisher_name": "FOX 13 Tampa Bay",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Humanoid robot karate-kicks vase in Norway FOX 13 Tampa Bay",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T01:37:02.471638+00:00"
     },
     {
       "id": "529b6ba3a72c82fb1811d143",
@@ -19228,8 +19358,8 @@
         ],
         "interpretation": [
           "Matched screening categories: capital_and_capacity",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -19956,8 +20086,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -20022,8 +20152,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -20681,6 +20811,72 @@
         "TSMC": "unclear",
         "AMAT": "unclear"
       }
+    },
+    {
+      "id": "e2a54ab8af3d6b549f93960a",
+      "title": "Hyundai Motor Robotics, Autonomous Driving Hopes Stir ETFs; Weekly Returns Up 15% - 뉴스1",
+      "summary": "Hyundai Motor Robotics, Autonomous Driving Hopes Stir ETFs; Weekly Returns Up 15% 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVlU0c1ZtQWFhaU5SeF9mMjJ4cDBSTm9idHpCTElPWU5hMVB6TThEZ2doVW9uYmxKeDR6SjBRajFFaXVnZlc1d0QtOHpPY1NZV3dleA?oc=5",
+      "published_at": "2026-12-27T21:47:43+00:00",
+      "publisher": "news1.kr",
+      "publisher_name": "뉴스1",
+      "source_type": "News discovery feed",
+      "source_feed": "Hyundai and Boston Dynamics company and market news",
+      "symbols": [
+        "005380.KS",
+        "GOOGL",
+        "QCOM",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "005380.KS": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "autonomous driving"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Hyundai Motor Robotics, Autonomous Driving Hopes Stir ETFs; Weekly Returns Up 15% 뉴스1",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: 005380.KS, GOOGL, QCOM, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T01:37:02.471638+00:00"
     },
     {
       "id": "e52775d2c9027744df163145",
@@ -32331,167 +32527,6 @@
       "detected_at": "2026-12-25T03:30:52.292966+00:00",
       "analysis": {
         "what_happened": "Cathie Wood’s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch &nbsp;&nbsp; The Globe and Mail",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "fc59c4e5bcc442612f61696c",
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia - CNBC",
-      "summary": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia &nbsp;&nbsp; CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
-      "published_at": "2026-12-23T16:24:03+00:00",
-      "publisher": "cnbc.com",
-      "publisher_name": "CNBC",
-      "source_type": "News discovery feed",
-      "source_feed": "ASML company and market news",
-      "symbols": [
-        "ASML"
-      ],
-      "source_quality": "Established media",
-      "source_quality_note": "Established financial news publisher; verify the underlying document",
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 50,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia CNBC",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 50,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "14ab597d0671137560cd8dba",
-      "title": "House Unanimously Votes to Tighten Chip Export Restrictions - The New York Times",
-      "summary": "House Unanimously Votes to Tighten Chip Export Restrictions The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
-      "published_at": "2026-12-23T16:19:00+00:00",
-      "publisher": "nytimes.com",
-      "publisher_name": "The New York Times",
-      "source_type": "Policy and regulatory discovery",
-      "source_feed": "Semiconductor export controls and regulation",
-      "symbols": [
-        "AMAT",
-        "ASML",
-        "TSMC"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 50,
-      "severity": "ROUTINE",
-      "direction": "negative",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "geopolitical_or_export_control",
-          "matched_terms": [
-            "export restriction"
-          ],
-          "weight": 42
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "House Unanimously Votes to Tighten Chip Export Restrictions The New York Times",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "negative",
-        "impact_score_0_100": 50,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: geopolitical_or_export_control",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: Negative cues: export restrictions, tighter export controls"
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "Negative cues: export restrictions, tighter export controls"
-      ],
-      "symbol_directions": {
-        "AMAT": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "a1b906bba932465dd8d1",
-      "title": "Brazos County commissioners to consider tax breaks for TSMC's $22.6 billion chip plant Jan. 26 - KXXV",
-      "summary": "Brazos County commissioners to consider tax breaks for TSMC's $22.6 billion chip plant Jan. 26 &nbsp;&nbsp; KXXV",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNU2xJN012eTBjWk1SWXljUi16S3lsdUUxbnM4VU8wQUVMWUliWUZRNGZUWi16aHY2QkVGNnM1eXZocmtQbTV1dDVIX0loQnpoRFBkUTVrbE9ZVTlhOWNCdEJPcUQxMjJFY3RicUlMelloZTZUT3N5dDVVdnRIalIxNld0TEpROU1ocko4ZVA0RDFYU3prUkl6UldQVnhKME5HSnhrQVlKMDZjOWVSTERfb2x0bDhESG9pUmpQVWVJZ09Nc3oxcVhzTTZFd2tVcTBFcGhObjlxc0JobC11NFZjNWZyU3FjS285ZnNySF9zRngtNzlNQlE?oc=5",
-      "published_at": "2026-12-23T16:18:18+00:00",
-      "publisher": "kxxv.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Brazos County commissioners to consider tax breaks for TSMC's $22.6 billion chip plant Jan. 26 &nbsp;&nbsp; KXXV",
         "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
         "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
         "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
