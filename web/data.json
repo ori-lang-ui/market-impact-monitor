@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:50:20.737616+00:00",
+  "updated_at": "2026-12-31T10:48:11.828432+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -174,7 +174,7 @@
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 4
       },
       {
         "name": "Tesla and autonomous mobility company and market news",
@@ -184,12 +184,12 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 89
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -199,21 +199,87 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 91
+        "items_matched": 90
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 16,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 575,
-    "deduplicated_candidates": 180,
-    "unique_candidates_this_run": 395,
-    "historical_records_before_pruning": 518,
-    "stale_candidates_ignored": 43,
+    "candidates_this_run": 573,
+    "deduplicated_candidates": 179,
+    "unique_candidates_this_run": 394,
+    "historical_records_before_pruning": 516,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "c238e749389cc8cefd5b7779",
+      "title": "Tesla-Linked Las Vegas Lot Cleared for 273-Space Robotaxi Depot - eletric-vehicles.com",
+      "summary": "Tesla-Linked Las Vegas Lot Cleared for 273-Space Robotaxi Depot eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVnFoeG9jdi1yYzk5NzM3Zzlxak9wc21sT2xFOG0yMFAtMGp6RlIxQVViZ2ozU2JqbllwR1lXWVNlQmtRby1yeVRYZko3TGp3QVBLNWFodWZ5djZNakdKcV9fWktLUVNnUmJLOG1iQ0VvVHNRVF9WajVLTl93M3IzWk9SZnQ0dTNtZFkwQm9rdkc0azFodW1ndkY5aGdFVHRV?oc=5",
+      "published_at": "2026-12-31T10:22:00+00:00",
+      "publisher": "eletric-vehicles.com",
+      "publisher_name": "eletric-vehicles.com",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla-Linked Las Vegas Lot Cleared for 273-Space Robotaxi Depot eletric-vehicles.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T10:48:11.828432+00:00"
+    },
     {
       "id": "33de4ccfcd5dbd915f586919",
       "title": "Five US Tech Giants Set to Spend $1.2tn on AI Infrastructure in 2027 - Distilled Post",
@@ -285,6 +351,78 @@
         ]
       },
       "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
+      "id": "63df50d66be5a36a63c3c075",
+      "title": "WhiteFiber Receives $200M Loan for North Carolina AI Data Center - AI Insider",
+      "summary": "WhiteFiber Receives $200M Loan for North Carolina AI Data Center AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFhGM3dQQzlVUTA5dHBQVGM0R2hTMkhwR04zeVh6X1VLVWZURGJmRFhGX2U1ZFVyLWM0UE9Ta2owbG81OURzcWladFBLNEZ0UFQ1QkNUdXA5LVQtanYteEVDcEJXNllZb3dUcnktcFZ5Q2dvQjUtMU02blpXYUVBelg4T3RTME9rbjhfbUJaQXRqNGRmZGo0NHZLZFgxS0R1c2lr?oc=5",
+      "published_at": "2026-12-31T08:32:20+00:00",
+      "publisher": "theaiinsider.tech",
+      "publisher_name": "AI Insider",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "WhiteFiber Receives $200M Loan for North Carolina AI Data Center AI Insider",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T10:48:11.828432+00:00"
     },
     {
       "id": "aa7f4a127e7230ba235a9acb",
@@ -401,8 +539,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -539,8 +677,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1289,8 +1427,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -2327,8 +2465,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal, autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -3834,8 +3972,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -10437,6 +10575,78 @@
         "QCOM": "unclear",
         "005380.KS": "unclear"
       }
+    },
+    {
+      "id": "afdc040128576da19f06ca0e",
+      "title": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending - Webull",
+      "summary": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsSmpsZjRocWtMYUg0QmdaWDFFV2Mzdm9Ua2hydl9Pd012VjR0MEJxdVFQeWZ1OGgyU3MtMVIzdUNyQTdsa29Xd2xZN2lvMnJ3elhVRUhKMGk?oc=5",
+      "published_at": "2026-12-29T21:43:42+00:00",
+      "publisher": "webull.com",
+      "publisher_name": "Webull",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending Webull",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T10:48:11.828432+00:00"
     },
     {
       "id": "69d1fae0a9134216d7604679",
@@ -32976,184 +33186,6 @@
       ],
       "symbol_directions": {
         "SYM": "unclear"
-      }
-    },
-    {
-      "id": "fc7956960bfb131caa55",
-      "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? - Yahoo Finance",
-      "summary": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUJjNmRLZ05Xb0lYTkMwZ2NTeHAwTDU5SkJzTjR3aS11QUJVRTJnQ0RKdnZMWF91TXJCakxWV2ZFZHVLYlRsNzhueUJka0dpaGJZT2xhUGpJSGluR25uV19zdlFwZ3dnMUFIOS1NeDQ1MGlsZ25TQmdlQWtIeE5CbXNIbkN6VHFlN1BxVDBwLUhhZDdiaDkwSXFB?oc=5",
-      "published_at": "2026-12-23T23:32:01+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "7bb078fd0473b3e862bca2ef",
-      "title": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors - KQED",
-      "summary": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors KQED",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmtLc0QyN2NlaXlkYmtZeE1yV2RCUUtvcnBmUnktMm5Oa0ozbUhHYmdNSzJHUlJyb1N4eHNVNTJVX2R6TzNSZGc1c0Q4TDh1UE1PWnB5VGdWQlZGMjI1dTRSOWtuMnJ6NW1nU2lnYlhEZFZwcWZFRFlXclBjcDNudVcwMHlaNnlCZUEzZm84bHotUHowWTRYNmxjTFJ3M19fYVdTcVFybjYza1BXeDdDdnlXenU?oc=5",
-      "published_at": "2026-12-23T22:58:19+00:00",
-      "publisher": "kqed.org",
-      "publisher_name": "KQED",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "fine"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors KQED",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear"
-      }
-    },
-    {
-      "id": "b53ba7ed7eee925a8aeea0bc",
-      "title": "Waymo faces proposed $2.5 million California fine over minors’ robotaxi rides - Sacramento Bee",
-      "summary": "Waymo faces proposed $2.5 million California fine over minors’ robotaxi rides Sacramento Bee",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JUndxa2tXWVhWV1ZNcFA5RncyUHFITGxEa3k1bThHQWZvRHIxTlRtLTJaNHctVGdBMXltaFNkbndxQkI1VDBJZHg5ZFBieWJueWFocXFLeU1URm5uTl8wYy1OdFdjQ3JRVjctSWFmMlctUF9NazF3RDJn0gF6QVVfeXFMUE81OXMwc1k4UHktNGZCUmhkaUE5cXFnbTdtc0Jvakp1WlFUUXY4Q2pyQ2tKSHhHNlM0emZvS21MSGZ6RzdKakhvMU1pbmVMRE5sRzRYQmViUENvcmx2dU8xc3FJWFppbEExdGNkX2NoT2NQQkZCMzd2eVE?oc=5",
-      "published_at": "2026-12-23T21:57:10+00:00",
-      "publisher": "sacbee.com",
-      "publisher_name": "Sacramento Bee",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "005380.KS",
-        "GOOGL",
-        "QCOM",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 46,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "fine"
-          ],
-          "weight": 30
-        },
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Waymo faces proposed $2.5 million California fine over minors’ robotaxi rides Sacramento Bee",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 46,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: 005380.KS, GOOGL, QCOM, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal, autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "005380.KS": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "TSLA": "unclear"
       }
     }
   ]
