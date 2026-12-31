@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:46:17.647095+00:00",
+  "updated_at": "2026-12-31T08:52:19.691882+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 7
       },
       {
         "name": "ASML official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 4
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -69,7 +69,7 @@
       {
         "name": "Reuters semiconductor sector coverage",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 0
       },
       {
         "name": "Financial Times semiconductor sector coverage",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 1
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -179,12 +179,12 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 18
+        "items_matched": 20
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -203,17 +203,221 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 12,
+    "new_events_this_run": 19,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 571,
-    "deduplicated_candidates": 179,
+    "candidates_this_run": 570,
+    "deduplicated_candidates": 178,
     "unique_candidates_this_run": 392,
-    "historical_records_before_pruning": 512,
-    "stale_candidates_ignored": 41,
+    "historical_records_before_pruning": 519,
+    "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "33de4ccfcd5dbd915f586919",
+      "title": "Five US Tech Giants Set to Spend $1.2tn on AI Infrastructure in 2027 - Distilled Post",
+      "summary": "Five US Tech Giants Set to Spend $1.2tn on AI Infrastructure in 2027 Distilled Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnY5VEdZMEtWS0VxeXlkbGp1bnJyMUkwQzRPNFotbUhzbUc5eHdzMmxabW53dVVndjgxMzdPaTNXZkJYZEpDVkJyLTJ0dEt1X2dBN0l3UnZfNGJzOHQtVGNSZ0F5bzVFbFdPRjJCV2REOHdqcDhUQnJJdENZR05hZUdTcDI0cG1rM3JCeWdhWmd4Wnl6a3FrUm1lclFlcjdLM2NKcQ?oc=5",
+      "published_at": "2026-12-31T08:41:55+00:00",
+      "publisher": "distilledpost.com",
+      "publisher_name": "Distilled Post",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Five US Tech Giants Set to Spend $1.2tn on AI Infrastructure in 2027 Distilled Post",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
+      "id": "aa7f4a127e7230ba235a9acb",
+      "title": "SK Hynix Orders Older-Tech ASML Chip Scanners Worth 94% of Its Record Cutting-Edge Buy - Tech Times",
+      "summary": "SK Hynix Orders Older-Tech ASML Chip Scanners Worth 94% of Its Record Cutting-Edge Buy Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHhsVHhqdlFRdEs5RVRCVTdjc19kNWVxdHZnOXNhNTJDTXREdlFqT29MdWZ3NHlYaXY5UmduLVRYTXhuMDdRWXJBdkx6VzlkdjZFaVNWRHVtVHlXazFBdnVjVlVnWFFxd0pWLUwwTGVhZzN4UEJyRFFILVR1bmhuM1FRcG1ETFpTMURkWEg4bkVRX0hWZmpoWFRlNWxYd040YV9ROG1XVTJsSUdyRGNjenlDemM0SWNueGx5emRTSGxDSGFpeTlGRXdyZ3g5bGlfTzBN?oc=5",
+      "published_at": "2026-12-31T07:50:35+00:00",
+      "publisher": "techtimes.com",
+      "publisher_name": "Tech Times",
+      "source_type": "News discovery feed",
+      "source_feed": "ASML company and market news",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ASML": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "orders_and_demand",
+          "matched_terms": [
+            "orders"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "SK Hynix Orders Older-Tech ASML Chip Scanners Worth 94% of Its Record Cutting-Edge Buy Tech Times",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: orders_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
+      "id": "8ed42f41f10262e15a66266a",
+      "title": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center - Yahoo Finance",
+      "summary": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNS1DWWxsdU5VSHRaV2VUVXhHZTlIZ09HMWoxNUxGc1Y4N3VoT0xCWlNHeHlTSXlVblhvUkhrVWtoSll6OXR2dE9lSWppYzdJRGxxUGhXRkNIa2h0a19VWk05SXhZTmpLWUh0QzFrN3BJNE4yMlRuOElaaVhvUldES3FveF8?oc=5",
+      "published_at": "2026-12-31T06:55:00+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
     {
       "id": "ea299013ddc6bbeb80eee248",
       "title": "Costlier Debt Could Squeeze AI Data Center Developers - The Defiant",
@@ -1281,8 +1485,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -2661,6 +2865,78 @@
         ]
       },
       "detected_at": "2026-12-30T20:43:01.555688+00:00"
+    },
+    {
+      "id": "fa221be287a384c933e878be",
+      "title": "SK hynix Presents Its Next-Generation AI Infrastructure Vision at OCP Global Summit 2026 - SK hynix",
+      "summary": "SK hynix Presents Its Next-Generation AI Infrastructure Vision at OCP Global Summit 2026 SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWlQOE9OdmdxVFRnQXIwVnNUQTNkTEE5UnVEVUxabV94NGU0MXBTZVN6OFV0NEhZTC05aWJkQUN4VEhuNUI1Z2ZYQ2ZGWHBfZUVlQU1tZ282aDk2anE1bWtDTWpPNmgwOWlIdWV6WUpLUlhibUFpbnVkZGFTZmEwdDNVcVVXYVRVRWpBTTQtTm1wM2NWZXc4Z2lxSVlpMEstRUR1cFdwTmFpdC12RTR3eWZJREFrQjVV?oc=5",
+      "published_at": "2026-12-30T19:15:34+00:00",
+      "publisher": "news.skhynix.com",
+      "publisher_name": "SK hynix",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "SK hynix Presents Its Next-Generation AI Infrastructure Vision at OCP Global Summit 2026 SK hynix",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
     },
     {
       "id": "5a1c5499809d4061141968cd",
@@ -5024,6 +5300,72 @@
       }
     },
     {
+      "id": "540526d7f60c469fbe36e998",
+      "title": "Tesla Robotaxi will be a 24/7 service: here’s when - Teslarati",
+      "summary": "Tesla Robotaxi will be a 24/7 service: here’s when Teslarati",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82cUZpa05VbkFFbnFNb1dRYnVCNER2QUs0S0JyRmVOcE1CLUdNSWJKMmdCTUUxbVltSG85SjYycVdyaXRVcl80TFdfMUp0TlAwWUJqWG1Sa25RR2UzeFRyWThuN3o?oc=5",
+      "published_at": "2026-12-30T12:16:05+00:00",
+      "publisher": "teslarati.com",
+      "publisher_name": "Teslarati",
+      "source_type": "News discovery feed",
+      "source_feed": "Tesla and autonomous mobility company and market news",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Robotaxi will be a 24/7 service: here’s when Teslarati",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
       "id": "c0d3d352dd42c71fe12cc217",
       "title": "Boston Dynamics Prepares for Atlas Mass Production: Aiming for 30,000 Units Annually - 재경일보",
       "summary": "Boston Dynamics Prepares for Atlas Mass Production: Aiming for 30,000 Units Annually 재경일보",
@@ -6252,6 +6594,66 @@
         "TSMC": "unclear",
         "AMAT": "unclear"
       }
+    },
+    {
+      "id": "62748335667743cf8705d22f",
+      "title": "Tesla Full Self-Driving will now overtake manual driving to avoid disaster - Teslarati",
+      "summary": "Tesla Full Self-Driving will now overtake manual driving to avoid disaster Teslarati",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTldaa3FCOEFSanNrT3dBaEdkdF9jby1pcU1XSzlkd1Q0S2dlcC1NZzVqS0FaUXhrVFMwbGJKSlk3NkdwTnJuX0hnOWZJNHo1UEZVOWJEakxxVVQ1SVp0LWEyTDF5RFpMbkVmU0lhSnBFVFhnb3NIUFBuT0tSRVB0TURzOGZjaXhtRVJRZGhBTWhsVE0?oc=5",
+      "published_at": "2026-12-30T10:18:16+00:00",
+      "publisher": "teslarati.com",
+      "publisher_name": "Teslarati",
+      "source_type": "News discovery feed",
+      "source_feed": "Tesla and autonomous mobility company and market news",
+      "symbols": [
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "full self-driving"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Full Self-Driving will now overtake manual driving to avoid disaster Teslarati",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
     },
     {
       "id": "796e45be3eb49eb857f07fb6",
@@ -10668,6 +11070,78 @@
       }
     },
     {
+      "id": "6535d24077dee8c416c1785f",
+      "title": "Investors seen to be more selective on AI infrastructure bets - Asia Asset Management",
+      "summary": "Investors seen to be more selective on AI infrastructure bets Asia Asset Management",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFdJVENFUnlUYlphR0xSNUg1aEhjLUw3ZUo1XzVfeWMxbUpFRjRFdElYWjFXRDJIQnQ2aUZKcGIzdVJCd05GNURRU1l4dnBVZy05a292c1hKZWRpTEttOHNUZUtwcmlFcTY0blRPdTMyb1FKQlU0V3AyT2kzNDVSQlNCWmFKbzRRQU5BbQ?oc=5",
+      "published_at": "2026-12-29T17:24:21+00:00",
+      "publisher": "asiaasset.com",
+      "publisher_name": "Asia Asset Management",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Investors seen to be more selective on AI infrastructure bets Asia Asset Management",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
       "id": "b523e78a4cd7f50f962d8b00",
       "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters",
       "summary": "US regulator expands Tesla door handle probe to 3.7 million vehicles Reuters",
@@ -12626,8 +13100,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -24224,7 +24698,7 @@
     {
       "id": "716c1dd5d338b663b9f2fc32",
       "title": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says - Electric Vehicles",
-      "summary": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says Electric Vehicles",
+      "summary": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says eletric-vehicles.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2cwX1Jpb3pOZUNCeWtINjllNmZ2ZkRYLUZnalh5LXdJM3c0SFRaRjR5ckxveHpNREctLUFtdXJjandqUVBpem9TdG5ETXhnNHlrUkZRZmJtQ0hjRHBlcGJaT2xUR05QU0Uxc3BTWFBnMUYzVGQ4U3RraEFKNzZBOVJ1LThFVzg1Y0dTYzJHS0loV0RiRXJLVFFTbC1BQXV3ektBTVkwRQ?oc=5",
       "published_at": "2026-12-26T22:06:20+00:00",
       "publisher": "eletric-vehicles.com",
@@ -24232,10 +24706,10 @@
       "source_type": "Autonomous mobility discovery feed",
       "source_feed": "Robotaxi and autonomous mobility",
       "symbols": [
-        "TSLA",
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS"
+        "TSLA"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -29653,7 +30127,7 @@
     {
       "id": "cdbe2e456888e1352b7b698c",
       "title": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYL.L) - Yahoo Finance UK",
-      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYL.L) Yahoo Finance UK",
+      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53aDVkT09SOERQWl9yb01CWTBZeHFweU9PemI1T2pocnB6OW9GY0JZcTNXNTBHMm9QMUtLd1BZMFk2X0FXdjhkU0RsdlQ0M1hUdWlXNw?oc=5",
       "published_at": "2026-12-24T12:35:06+00:00",
       "publisher": "uk.finance.yahoo.com",
@@ -32608,343 +33082,6 @@
       ],
       "symbol_directions": {
         "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "9363f5256847faaed45a",
-      "title": "TSMC to Issue NT$6.9 Billion in Green Bonds for Sustainable Buildings - International Business Times",
-      "summary": "TSMC to Issue NT$6.9 Billion in Green Bonds for Sustainable Buildings &nbsp;&nbsp; International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwdEJfTU9Pb0lkcGcySS10RGY3YVIxUWlJVWc1YWM4ekFJLUJpWGJEdERpVkVDcXBrUEs5QUFMZXBUamhaY3pBc213Nk9NYVR4RHVMUGNWa29CcjRHTDA1R3Z6Ny10MExMN25Odw?oc=5",
-      "published_at": "2026-12-23T21:19:15+00:00",
-      "publisher": "mx.ibtimes.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC to Issue NT$6.9 Billion in Green Bonds for Sustainable Buildings &nbsp;&nbsp; International Business Times",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "0acb009a33daf24ea88c",
-      "title": "Applied Materials (AMAT) Is Facing New Export Controls - Simply Wall St",
-      "summary": "Applied Materials (AMAT) Is Facing New Export Controls &nbsp;&nbsp; Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2RLaUU0V3N5cllXb3I5bVBkZkhXZGRSQThlYkpjd3FzWmdzYjBKRzVXRFZxX1p0OVEwQnJscmstSWMxeDVWRlVYaVRlTFZhcXhtajRtbXVKNWJSbmlTcmpLS1ZyMVBMWjRETmpuZGdnMzZ0cnM0NUlzQ05ESWZKYlA1dFFqcXEteWRUVFNNXzJCb3hLWGw4ZTBBeS1qNjNVdUVCMDFXYXZBaC02MG9oWWNFdW5fUW9tZ0p6OXR4QlNqcXZsdmZwSWZOZVJuTU3SAdQBQVVfeXFMTlg4anVLR2lpaEdsZThFdFhGZzZGb2t6WXFvczI4SnNIMjBEMnFGU3h0a2Fyai1YWElFNHRodE5weFlOMjVMMnczWm5USW1tMkxtSzlHZWlMcWxnbkRMLW9mNWFaMS10b09aLTQ5ckRCMm1nMVN2eURrRGltcFVta254djRETFFRLUNucVB2UHhxYTlEbVZiSm5jUU1yTmRxY0tLZC1oSzRTbjItem5XejFzUHBHZl9uMVFxTmhnOHgwNlZORlVhMlB5ODNZeUJRV3d1eHA?oc=5",
-      "published_at": "2026-12-23T21:10:40+00:00",
-      "publisher": "simplywall.st",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT"
-      ],
-      "impact_score": 35,
-      "severity": "ROUTINE",
-      "direction": "negative",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Applied Materials (AMAT) Is Facing New Export Controls &nbsp;&nbsp; Simply Wall St",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "negative",
-        "impact_score_0_100": 35,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: Negative cues: new export controls"
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "Negative cues: new export controls"
-      ],
-      "symbol_directions": {
-        "AMAT": "negative"
-      }
-    },
-    {
-      "id": "b6189fd84dc0c23afe9a",
-      "title": "TSMC taps bond market for $209M green bond, earmarked for buildings - Dealroom",
-      "summary": "TSMC taps bond market for $209M green bond, earmarked for buildings &nbsp;&nbsp; Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOczNTSzNSMHBhM09zMFF1NzdrZ3ZRdGNoZ2Q3dHpoUlBaTldHM1BqUDlCTE5QUEIyeGtqeHkwdDUwWFRFUnp6eW02Q3N0Z3JlZ2tnVFpGNTlodkhhY2dEd3BCbVZQLUgtdk1QblhkZlhHMWh4NjZZek80LUpYYXpHZ3A2eE9xWVgxUGZHUmh4dkE5SFQ5UEluVVhjbUpHYjd0?oc=5",
-      "published_at": "2026-12-23T21:02:44+00:00",
-      "publisher": "app.dealroom.co",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC taps bond market for $209M green bond, earmarked for buildings &nbsp;&nbsp; Dealroom",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "727555b1367c8a0dc8ca1009",
-      "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
-      "summary": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5",
-      "published_at": "2026-12-23T20:44:01+00:00",
-      "publisher": "fool.com",
-      "publisher_name": "The Motley Fool",
-      "source_type": "News discovery feed",
-      "source_feed": "NVIDIA company and market news",
-      "symbols": [
-        "NVDA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 42,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "earnings_or_guidance",
-          "matched_terms": [
-            "earnings"
-          ],
-          "weight": 34
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? The Motley Fool",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 42,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA"
-        ],
-        "interpretation": [
-          "Matched screening categories: earnings_or_guidance",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear"
-      }
-    },
-    {
-      "id": "9fbbd30f1960af7bc641",
-      "title": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint - TradingView",
-      "summary": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint &nbsp;&nbsp; TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUtfY1YzLUJTSTFiY3JPekdYZ2g2LTcyUlJjYVYtQTVuZWplZlNEXzhXMjZVX05mOEhpbHpHa3lyalZVSkd3ZFFXQ2kyZThYaDNESnNJTEpGcElwTlhHbEgta3NQeFNXVThPMTJDQzNDemh0aFRtbmplMlBXaGM5Tk1KTXFZVl83bVJhVUJnYWxLWmlzMld1NXhiMDFSbnBnOG9NOFBRa29mLXlNZFdlckxYVVZGVTlfc0VQR1l4M0NmeHN5ekxtcHJR?oc=5",
-      "published_at": "2026-12-23T20:33:54+00:00",
-      "publisher": "tradingview.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 27,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint &nbsp;&nbsp; TradingView",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 27,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "2fb16b8eb043c27d7459",
-      "title": "ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales - TradingView",
-      "summary": "ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales &nbsp;&nbsp; TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNGlJV0thTGFKRXVHSjhIcXJGTmEyUmdrZWRocFhCLUdtZmhDTGNjTzNaNXFzRlZSd2xjRXBVUHdWN1l1UDRWRWc3LW1lVTRNVWFBeGVyWjJFYVBFT0o4SE1LbldJTmRXN0p5dVc2OWNhVGJveHVpSVMwdmRFeERyNlFZZ1REWXZpa1Z4cnF0LXFPZC05X05iWUhqRTBBOXc0eFhWcWRYemtLcjNudWRvQjlwMlo4ckc0a0VSaEstcVZlNkhEbWpyenhB?oc=5",
-      "published_at": "2026-12-23T20:32:35+00:00",
-      "publisher": "tradingview.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "positive",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales &nbsp;&nbsp; TradingView",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "positive",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: Positive cues: financial metric improves"
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "Positive cues: financial metric improves"
-      ],
-      "symbol_directions": {
-        "ASML": "positive"
-      }
-    },
-    {
-      "id": "70ae431dc2149a8a52309f54",
-      "title": "ASML plans to lobby for changes to US chip export bill after 331-0 House vote - Cryptopolitan",
-      "summary": "ASML plans to lobby for changes to US chip export bill after 331-0 House vote Cryptopolitan",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHhIOGNFWmFWR1ZuM05NV0t6dFRZVzZKNHJOSHZVZEFEQVVyaVhxR2J2WTItQWFSTGRkcWpySklsWXdNS0F2Smd0OFJPRGNJeDJnSFZOZjZUVXdmcllfaGRjZUozNUlXU3hfNkpVU09LbDc5S0RFbnQ4RXE1RDRPMzR6V3BKLS1HN1Q1RG9leVJuc2pkNXRrZzV5QWFRMG12SjJxRkEtUy04a2dM?oc=5",
-      "published_at": "2026-12-23T20:30:58+00:00",
-      "publisher": "cryptopolitan.com",
-      "publisher_name": "Cryptopolitan",
-      "source_type": "News discovery feed",
-      "source_feed": "ASML company and market news",
-      "symbols": [
-        "ASML"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 8,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 25,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "ASML plans to lobby for changes to US chip export bill after 331-0 House vote Cryptopolitan",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 8,
-        "confidence_0_100": 25,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
       }
     }
   ]
