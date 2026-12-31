@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:44:37.567706+00:00",
+  "updated_at": "2026-12-31T19:43:28.981713+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "Applied Materials official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 11
+        "items_matched": 9
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 19
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 19
+        "items_matched": 20
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -189,7 +189,7 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 91
+        "items_matched": 90
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -203,13 +203,13 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 15,
+    "new_events_this_run": 19,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 575,
-    "deduplicated_candidates": 177,
-    "unique_candidates_this_run": 398,
-    "historical_records_before_pruning": 515,
+    "candidates_this_run": 570,
+    "deduplicated_candidates": 175,
+    "unique_candidates_this_run": 395,
+    "historical_records_before_pruning": 519,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -417,6 +417,78 @@
         ]
       },
       "detected_at": "2026-12-31T17:44:20.709992+00:00"
+    },
+    {
+      "id": "bde8dd7a9f39b5bebf6543b9",
+      "title": "2027 will test Europe’s AI infrastructure ambitions - Data Centre Solutions",
+      "summary": "2027 will test Europe’s AI infrastructure ambitions Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFdlMkhERlo0a1hDTVNaV3p4c3hkbVM2RF91clJjQ28wd1d6RDF2V0M3TVpfT1p4bFdzN0VsX0xub3hpOTdyR01VRG5QV19YSUZzUGRBbEEyM2RZc1JSaGl4Tnl0UFBPdW53bHY4NTRNbzhpSTQ0V0pNdnpxRzZxX2JtMFRFcUxlNUM5VVd2NVpIanRGa0E?oc=5",
+      "published_at": "2026-12-31T17:32:25+00:00",
+      "publisher": "datacentre.solutions",
+      "publisher_name": "Data Centre Solutions",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "2027 will test Europe’s AI infrastructure ambitions Data Centre Solutions",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T19:43:28.981713+00:00"
     },
     {
       "id": "0e2557159caaf70d1b9ddf74",
@@ -8676,6 +8748,66 @@
         "QCOM": "unclear",
         "005380.KS": "unclear"
       }
+    },
+    {
+      "id": "d2cda7ef26e91fea85eaed46",
+      "title": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect - Fortune",
+      "summary": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect Fortune",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
+      "published_at": "2026-12-30T09:43:00+00:00",
+      "publisher": "fortune.com",
+      "publisher_name": "Fortune",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "NVDA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect Fortune",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T19:43:28.981713+00:00"
     },
     {
       "id": "6be1c98b97a4796cd10ecb61",
@@ -24741,6 +24873,74 @@
       }
     },
     {
+      "id": "247eb7002f01d44a82fda123",
+      "title": "Trump Says He Will Allow Semiconductor Export Control Law on China to Take Effect Without Signing - news.sbs.co.kr",
+      "summary": "Trump Says He Will Allow Semiconductor Export Control Law on China to Take Effect Without Signing news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ycGJKN3VXVE9ZRXAyQlpxa1pvU2xMLWNCVDF4MjgwOTFKQmhiazdwWWlqZjBTRFh0cloxaUxzREc5YzUwNFNwd1B3SmRjUENfeHhwaTNoTUkxSVBhRlhjcExKUTAtUHVHU3R6NEVn?oc=5",
+      "published_at": "2026-12-27T22:21:49+00:00",
+      "publisher": "news.sbs.co.kr",
+      "publisher_name": "news.sbs.co.kr",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "ASML",
+        "TSMC",
+        "AMAT",
+        "NVDA",
+        "QCOM"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "export control"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Trump Says He Will Allow Semiconductor Export Control Law on China to Take Effect Without Signing news.sbs.co.kr",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML, TSMC, AMAT, NVDA, QCOM"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T19:43:28.981713+00:00"
+    },
+    {
       "id": "67eb2cd1e411d2407ce0a236",
       "title": "Trump Won't Sign Semiconductor Export Control Bill to China - 조선일보",
       "summary": "Trump Won't Sign Semiconductor Export Control Bill, Allows It to Take Effect 조선일보",
@@ -27454,6 +27654,76 @@
         "005380.KS": "unclear",
         "TSLA": "unclear"
       }
+    },
+    {
+      "id": "af56895c14b5dd374b9bf632",
+      "title": "Renesas and Atom Plan Humanoid Robot Chips - remio",
+      "summary": "Renesas and Atom Plan Humanoid Robot Chips remio",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pWHkxVURuMjN6blNadlRDc2Y5VkJaN0FlSGRmUjdKYWhRU05mVTlIc2FLaURXRERKMG5abDlJQkRuR0xVODBrZTFEbHFCWlJ0amhzR3VWVmRUQlhuZ1RieHZBWS1TN3I2QWlaeW5mRGtfa3JDWGFjV1BGdy0?oc=5",
+      "published_at": "2026-12-26T16:28:46+00:00",
+      "publisher": "remio.ai",
+      "publisher_name": "remio",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Renesas and Atom Plan Humanoid Robot Chips remio",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T19:43:28.981713+00:00"
     },
     {
       "id": "11e87af6a19d3b730e764b54",
@@ -33190,245 +33460,6 @@
       ],
       "symbol_directions": {
         "ASML": "negative"
-      }
-    },
-    {
-      "id": "8e265e05abf65a9b34c2bf13",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure - The Hacker News",
-      "summary": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xSzNrR0JSNDlXUnhGdW5hdGhUUjNPV19EZ2ctRHhNRHlFSHRfX19sNzl5MWVyaktmWXA5Z051WktURU1aNldnTUF4VTdiSVg1OXBneTQ3RE1iLWFBOVp5NnZOMENfb04yOXNZd1dIT1U3MFhxbS14Q2xUbjVCU0E?oc=5",
-      "published_at": "2026-12-24T09:24:00+00:00",
-      "publisher": "thehackernews.com",
-      "publisher_name": "The Hacker News",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai infrastructure"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure The Hacker News",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "30ee5a56657ac04a24b2",
-      "title": "The Price at Which ASML Stock Looks Like a Buy to Me After Its Drop of About a Third - Nasdaq",
-      "summary": "The Price at Which ASML Stock Looks Like a Buy to Me After Its Drop of About a Third &nbsp;&nbsp; Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLThlWnl5aUVBcTlTX2dXTzVzUU5rUlNBVzBpYzNaOUZwU3laX1REOEd4Tmpnb3J1T09mVFFiWXlLdnc0ajd4TDlZUVJHZkx5NlpiNjNMRWlWMTBvV05KTkoxMW8yalJxQUlrQnpsLWM0ZEVWYlkxcEVQU01FNGZFU1dUWHFhQXd2eXd4eEJ6VFlsMzctOGw1TTFR?oc=5",
-      "published_at": "2026-12-24T09:18:00+00:00",
-      "publisher": "nasdaq.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "negative",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "The Price at Which ASML Stock Looks Like a Buy to Me After Its Drop of About a Third &nbsp;&nbsp; Nasdaq",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "negative",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: Negative cues: stock price declines"
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "Negative cues: stock price declines"
-      ],
-      "symbol_directions": {
-        "ASML": "negative"
-      }
-    },
-    {
-      "id": "d10230c00fb7d962dbb688b3",
-      "title": "Renesas and Atom hook up for humanoid robot ICs - Electronics Weekly",
-      "summary": "Renesas and Atom hook up for humanoid robot ICs Electronics Weekly",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGtxTE9hbjkyRWkxaktRaFdZNndiUnNkYkM2cDVNYU9kRFdzNmdzVjNUWTY3Y3BtWkd6blcxMUxTTks2VlI4bjdKWTctVzZJSGpYam5YdXJzVkJzSU1mVEFDTENGUEkwcUE1OUtxN3hXQklnZElnRWlabGhSUGthZUZqVjNxNG5QTF84bXAwSWNJd0JTbmsyLTF4ZjZFMlROdzdsQU9kdw?oc=5",
-      "published_at": "2026-12-24T09:07:59+00:00",
-      "publisher": "electronicsweekly.com",
-      "publisher_name": "Electronics Weekly",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Renesas and Atom hook up for humanoid robot ICs Electronics Weekly",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "a9e2ada7570e99d2a94436d3",
-      "title": "Trump Claims TSMC's Texas Investment Will Reach $450 Billion, Nearly 20 Times Official $22.6 Billion Figure - BigGo Finance",
-      "summary": "Trump Claims TSMC's Texas Investment Will Reach $450 Billion, Nearly 20 Times Official $22.6 Billion Figure BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOd2ZKS24tNkx4S1pHVEJPN3IzMThZY1IzRnAzWjRIbWlzN0lEZnBjNnlvczFQLXQwQ3NXUHZoa3lqN195M19aYlVtdFV2R0lfVU9wT0g5ZHA2eDVpZ2pvbHhJQzh5djBwX1Q3NVB5b3dKcmJiWmc?oc=5",
-      "published_at": "2026-12-24T09:05:00+00:00",
-      "publisher": "finance.biggo.com",
-      "publisher_name": "BigGo Finance",
-      "source_type": "News discovery feed",
-      "source_feed": "TSMC company and market news",
-      "symbols": [
-        "TSMC"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 8,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 25,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Trump Claims TSMC's Texas Investment Will Reach $450 Billion, Nearly 20 Times Official $22.6 Billion Figure BigGo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 8,
-        "confidence_0_100": 25,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
       }
     }
   ]
