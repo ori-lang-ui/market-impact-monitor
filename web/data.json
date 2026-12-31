@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:25:12.578736+00:00",
+  "updated_at": "2026-12-31T07:46:17.647095+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 15
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 21
+        "items_matched": 20
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -184,7 +184,7 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 2
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -199,18 +199,18 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 90
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
+    "new_events_this_run": 12,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 575,
+    "candidates_this_run": 571,
     "deduplicated_candidates": 179,
-    "unique_candidates_this_run": 396,
-    "historical_records_before_pruning": 517,
-    "stale_candidates_ignored": 42,
+    "unique_candidates_this_run": 392,
+    "historical_records_before_pruning": 512,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -345,8 +345,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -537,8 +537,8 @@
         ],
         "interpretation": [
           "Matched screening categories: orders_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -881,8 +881,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1215,6 +1215,72 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T06:25:12.578736+00:00"
+    },
+    {
+      "id": "fede54c534f18e4dac38ca5c",
+      "title": "Tesla Robotaxi in Charlotte: What We Know Heading Into 2027 - Creative Loafing Charlotte",
+      "summary": "Tesla Robotaxi in Charlotte: What We Know Heading Into 2027 Creative Loafing Charlotte",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHFDbDFGT0dwQ19LVEFtZHJ0cUtzcVRwRXk3RkZEV2t5VllMdWFqZUtHSXJHRXJiT2c3MjNmMkpvLVVhOFBKMXBiREFKZFQ1Znh6djVhbnA5T3NqazNyOW1HT1Y1R3RBT3JHZTdQWS1lXzlsd2ZEUU41RkQ0ZjlocWYxYTE?oc=5",
+      "published_at": "2026-12-30T23:23:13+00:00",
+      "publisher": "clclt.com",
+      "publisher_name": "Creative Loafing Charlotte",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Robotaxi in Charlotte: What We Know Heading Into 2027 Creative Loafing Charlotte",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
           "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
           "Impact score is a prioritisation heuristic, not a forecast or probability."
         ],
@@ -1224,7 +1290,7 @@
           "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
         ]
       },
-      "detected_at": "2026-12-31T06:25:12.578736+00:00"
+      "detected_at": "2026-12-31T07:46:17.647095+00:00"
     },
     {
       "id": "d1e291ed5323f99139b573d3",
@@ -12502,6 +12568,76 @@
       }
     },
     {
+      "id": "19bea431ffa19969064c8e8c",
+      "title": "Brain-controlled humanoid robot heads for Las Vegas - TechCentral",
+      "summary": "Brain-controlled humanoid robot heads for Las Vegas TechCentral",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvOW9Cc1g1aW0xZ3FoY1UzMWpKNWFkQWM3XzRNYWpVNGNVMTRaUUI5VVBQd3lVaC1sSWIteEEybl84a0hGSWhPYVN1dzdHbWNrSVd1NThCSWkyR2FVckgyT09Kd2w4bDB6eHJaVlZxYlhZMkxTOXVRNg?oc=5",
+      "published_at": "2026-12-29T13:36:34+00:00",
+      "publisher": "techcentral.co.za",
+      "publisher_name": "TechCentral",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Brain-controlled humanoid robot heads for Las Vegas TechCentral",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T07:46:17.647095+00:00"
+    },
+    {
       "id": "b08997d044c6be503a29774a",
       "title": "3M to showcase the materials science driving advances in AI infrastructure, vehicles, devices and space technology at CES 2027 - Nasdaq",
       "summary": "3M to showcase the materials science driving advances in AI infrastructure, vehicles, devices and space technology at CES 2027 Nasdaq",
@@ -12562,8 +12698,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -32809,132 +32945,6 @@
       ],
       "symbol_directions": {
         "ASML": "unclear"
-      }
-    },
-    {
-      "id": "405527648708fb9861ded298",
-      "title": "Audi Obtains Permission to Test Level 4 Autonomous Driving at Autobahn Speeds - Road & Track",
-      "summary": "Audi Obtains Permission to Test Level 4 Autonomous Driving at Autobahn Speeds Road & Track",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVHBsMHZnVE1BVm9zZzltal9UaUV1ZUFYdGV0Wk83dFpneUFYeE93U3hRWnR1WllHOEVoMXBsdWUtQzFTQU0wb05FQnRnR2NNcl9xbHNtVkF0YlpmT1BlclBGOGZFeDF2OUs0RDh1eXdjTVJOLWdZVTlUN0RYUmZsa2E0SmFLcHQ3NW52NGFrb2tpVjVWOTNLeHZkYzNFWDhTTnZSUURPSUExdFlN?oc=5",
-      "published_at": "2026-12-23T20:17:00+00:00",
-      "publisher": "roadandtrack.com",
-      "publisher_name": "Road & Track",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "autonomous driving"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Audi Obtains Permission to Test Level 4 Autonomous Driving at Autobahn Speeds Road & Track",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "fc8920bd71fa185c671801f4",
-      "title": "Waymo could face $2.5 million penalty for transporting minors - Los Angeles Times",
-      "summary": "Waymo could face $2.5 million penalty for transporting minors Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVR0VTVhWXRlNUx1cGs4YWlJYXFsdEpzTkNJN3JBOWljVUdmQlozUThVSkc1X1I5Z0hyNjJzTE9GOFlhZ1UyeWpzSXE0UkZITTdaY2ppUENBS3dqQl9PZkJySnplM29vWWNIN0JRREgzS0twV1ppRVRnMnFJcmExdTctLXZxUGNqZFB5cGI5RS1JZERYNWwyVnhWY1VOTjlDOTd1ZUtfT3lLSmVsVUlR?oc=5",
-      "published_at": "2026-12-23T19:33:42+00:00",
-      "publisher": "latimes.com",
-      "publisher_name": "Los Angeles Times",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "penalty"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Waymo could face $2.5 million penalty for transporting minors Los Angeles Times",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear"
       }
     }
   ]
