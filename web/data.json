@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:44:20.709992+00:00",
+  "updated_at": "2026-12-31T18:44:37.567706+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 6
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -89,7 +89,7 @@
       {
         "name": "NVIDIA company and market news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 3
       },
       {
         "name": "NVIDIA official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -179,12 +179,12 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 19
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -203,17 +203,89 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 26,
+    "new_events_this_run": 15,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 578,
-    "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 402,
-    "historical_records_before_pruning": 526,
-    "stale_candidates_ignored": 41,
+    "candidates_this_run": 575,
+    "deduplicated_candidates": 177,
+    "unique_candidates_this_run": 398,
+    "historical_records_before_pruning": 515,
+    "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "72d6644e39d29506a7cea54e",
+      "title": "Xcel Energy Signs 20-Year AI Data Center Power Deal for About 4.4 GW - ClashReport",
+      "summary": "Xcel Energy Signs 20-Year AI Data Center Power Deal for About 4.4 GW ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUktVandEemoyTTBfME85ZS1sc0hHdGpDTWlPb1ZYN3A2NkY0LWR0Y1JqSlduYVI2MlVBOGVHVld0UkpVcDFrTmZqd0tiUVhUSXR6WDYzT1RSZ25wMVRaa1E5VDVlazBnQ2FabjdMal9NOW5ySVZTUkdZTmc3WjJiWWRydk1qdXhndXVPcUtWVWpTd01YOW9sNnFpa0pkVnQ1Zk5yeENnLVJrYks5QXUwU0Q3NjBqWklyQzVkMUxnR0U?oc=5",
+      "published_at": "2026-12-31T17:48:00+00:00",
+      "publisher": "clashreport.com",
+      "publisher_name": "ClashReport",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Xcel Energy Signs 20-Year AI Data Center Power Deal for About 4.4 GW ClashReport",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T18:44:37.567706+00:00"
+    },
     {
       "id": "e30632adb89cb85934086113",
       "title": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027 - 24/7 Wall St.",
@@ -275,8 +347,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -335,8 +407,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -395,8 +467,8 @@
         ],
         "interpretation": [
           "Matched screening categories: technology_or_product",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -467,8 +539,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -533,8 +605,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -985,11 +1057,11 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "ISRG": "unclear",
+        "005380.KS": "unclear",
         "6954.T": "unclear",
+        "ISRG": "unclear",
         "SYM": "unclear",
         "TER": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       },
       "confidence": 35,
@@ -1209,8 +1281,8 @@
         ],
         "interpretation": [
           "Matched screening categories: fund_or_index",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -17119,13 +17191,13 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
+        "AMAT": "unclear",
         "AMZN": "unclear",
-        "QCOM": "unclear",
         "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
+        "GOOGL": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear",
+        "TSMC": "unclear"
       }
     },
     {
@@ -22535,8 +22607,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -25533,8 +25605,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -26376,8 +26448,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33358,78 +33430,6 @@
       "symbol_directions": {
         "TSMC": "unclear"
       }
-    },
-    {
-      "id": "81a06a1e9400eff31bea7cba",
-      "title": "Megaport in talks on new A$200m AI infrastructure contract - Certified Strategic",
-      "summary": "Megaport in talks on new A$200m AI infrastructure contract Certified Strategic",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1hqMjViaGFTdGNqX1ZFeEdYT1ZNWThXOWlRNFZqdUFVUE1EY09oM1JYZHhqYkhydHY0aTgxOFZXQlRBck5MYURNNjhwQjlseFpiUS04aEJMRHhGWXI2QktZOElweXo3NXlxTXNxcXpQWERhSEUycGVVaTFOQVBnWjVwR2Y2T19HZkJZdA?oc=5",
-      "published_at": "2026-12-24T09:03:58+00:00",
-      "publisher": "certifiedstrategic.com",
-      "publisher_name": "Certified Strategic",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      },
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai infrastructure"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Megaport in talks on new A$200m AI infrastructure contract Certified Strategic",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-31T02:25:44.011380+00:00"
     }
   ]
 }
