@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:46:35.971276+00:00",
+  "updated_at": "2026-12-31T16:46:38.393472+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 10
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Qualcomm official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -189,7 +189,7 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 91
+        "items_matched": 90
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -199,21 +199,81 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 89
       }
     ],
     "errors": [],
-    "new_events_this_run": 14,
+    "new_events_this_run": 15,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 575,
-    "deduplicated_candidates": 177,
+    "candidates_this_run": 573,
+    "deduplicated_candidates": 175,
     "unique_candidates_this_run": 398,
-    "historical_records_before_pruning": 514,
+    "historical_records_before_pruning": 515,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "da7bc750093377a232492424",
+      "title": "Is Alphabet’s (GOOGL) Capex Inflection Near? - Yahoo Finance",
+      "summary": "Is Alphabet’s (GOOGL) Capex Inflection Near? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM1BpVlhiYzZ4OW9NU3E0R011MWJqXzZBN0d5QW4tTVVkSHJMQmhvNVJjUGpUdEZUanZNejE2ekNXNERfMzk1aDJZWnMzbnp0N1A5MUMwMExhSVVzazMxS2FZM2lILUR0Qk9GUnlTcjZESXItSFJ6anU3ekVLcWlNQkNNSHBaaUszSmtKS0lrQTY2NVpjV19IQmxldjBJQUpkNXdV?oc=5",
+      "published_at": "2026-12-31T15:02:37+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "News discovery feed",
+      "source_feed": "Alphabet and Google company and market news",
+      "symbols": [
+        "GOOGL"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 33,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "capital_and_capacity",
+          "matched_terms": [
+            "capex"
+          ],
+          "weight": 25
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Is Alphabet’s (GOOGL) Capex Inflection Near? Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 33,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL"
+        ],
+        "interpretation": [
+          "Matched screening categories: capital_and_capacity",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T16:46:38.393472+00:00"
+    },
     {
       "id": "f303fe85995cd8a12b9e0b22",
       "title": "No. 7: Dell Introduces Direct Liquid-Cooled Storage And New AI Infrastructure Technologies At SC26 | The 10 Biggest Dell Technologies News Stories Of 2026: How AI, Infrastructure, And Channel Moves Reshaped Dell's Partner Strategy - www.crn.com",
@@ -275,8 +335,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -524,13 +584,13 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
+        "AMAT": "unclear",
         "AMZN": "unclear",
-        "QCOM": "unclear",
         "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
+        "GOOGL": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear",
+        "TSMC": "unclear"
       },
       "confidence": 35,
       "matched_signals": [
@@ -1111,6 +1171,66 @@
         ]
       },
       "detected_at": "2026-12-31T09:50:20.737616+00:00"
+    },
+    {
+      "id": "d3996caab35d82d6534eecd5",
+      "title": "FWRGl ETF | Invesco FTSE All-World UCITS ETF (USD Acc) - GuruFocus",
+      "summary": "FWRGl ETF | Invesco FTSE All-World UCITS ETF (USD Acc) GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42aEJQOGxSdWhLaFd3OURiMjJwXzdINVdYdDhLNXpzaHdCWGVBSlVxbDdFdkhKbUI4cEQzaDl0eFcyLUdmaEdMMC0yMUZ1bmwxcXAzT0hFS2VsSVZG?oc=5",
+      "published_at": "2026-12-31T07:28:20+00:00",
+      "publisher": "gurufocus.com",
+      "publisher_name": "GuruFocus",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "VWCE": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "FWRGl ETF | Invesco FTSE All-World UCITS ETF (USD Acc) GuruFocus",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2026-12-31T16:46:38.393472+00:00"
     },
     {
       "id": "8ed42f41f10262e15a66266a",
@@ -1907,8 +2027,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance, autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1989,82 +2109,9 @@
       "detected_at": "2026-12-31T03:24:46.540186+00:00"
     },
     {
-      "id": "f5b0261a1d0683e5904049d2",
-      "title": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? - Coinpaper",
-      "summary": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVrSU9VVkJKb3FnRWVCRnY2bS1WR2c0NU5hWVNTUmJJdFl3TFBvaGctazJvcU5OWG5CV3hrcmZlSHdfN2prbTBWSERRajc3T0g5MjAydW13b2hsTnFpU1hfNHF1ODBvTXRCbzJyR19JQXRsSU9wWUQwNlkzcWNwR2xtVWhwYXNIbzlIY3JuMVlsYzJudkVGR3hSVF9rVlN2UEE?oc=5",
-      "published_at": "2026-12-31T02:21:09+00:00",
-      "publisher": "coinpaper.com",
-      "publisher_name": "Coinpaper",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "TSLA",
-        "GOOGL",
-        "QCOM",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 50,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear"
-      },
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "earnings_or_guidance",
-          "matched_terms": [
-            "forecast"
-          ],
-          "weight": 34
-        },
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? Coinpaper",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 50,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: earnings_or_guidance, autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-31T03:24:46.540186+00:00"
-    },
-    {
       "id": "8e6ebbd01200f30202d6de25",
       "title": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? - Coinpaper",
-      "summary": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? Coinpaper",
+      "summary": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYlhLaUdSYVZyOGp1alM1U3Q1ZGR4UjhpczdxeVBoMTRNblB2TTBNWWRFYmtKZXQ0enF1MXdzeUl4QWNEY1VjcDR1c1ZXM0R1cVpVYTh1MDU3MUUtLUxjVU4wbGRsTTlHeDNhQVVpdjl3UE9HRzVkSXhUSllIRUpfOE5OcDFsZUNhZlB3SUI4QUxyVEdDalcyX0RKay0xTHg1RTJDSw?oc=5",
       "published_at": "2026-12-31T02:21:09+00:00",
       "publisher": "coinpaper.com",
@@ -2072,13 +2119,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -15723,8 +15770,8 @@
         ],
         "interpretation": [
           "Matched screening categories: technology_or_product",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -25608,9 +25655,9 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
+        "005380.KS": "unclear",
         "GOOGL": "unclear",
         "QCOM": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       }
     },
@@ -33332,66 +33379,6 @@
       ],
       "symbol_directions": {
         "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "d9536dc1c79b582783a40842",
-      "title": "Will Mixed Earnings Report Change Symbotic (SYM) Narrative - Simply Wall St",
-      "summary": "Will Mixed Earnings Report Change Symbotic (SYM) Narrative Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGhMa2g0RjBYQnE2R2VlUDZYdXcxanlmQzNZaXR2TFYyd3dpMk81MTJqYzhhUmNkUHBSMTdCeUZiSnBYbmsxR29ONmt5LXlsVE9EVU9jd0pWcHFSX2JvZ2lVb1FWZTlaMzNSMm9raWNMTzhpS0V2dXFmSUZBMWF1aFB5WDlNSDNRQ0dGMDRyeHJKaDYzd0ZIRm1aYVZCS1lTbWpEMk1iSVFpUGUtZ1FtaFVlXzdnYzlGRVhhTUdmY0ZoSlI4aUHSAcsBQVVfeXFMUDQxYWtwTkZZdTNyaDNnWUtWRl9XX0lvUXI4bmpHTWlyODJHQlo3Q3ZqX3FFRGNXTEdIdzhFMTViekhscW9EaWJKZjZldmdSZHZpNzE3aGtWVEtxdFppcVMwQ3dDVjAxZXRIYXVyMzJ5THZVLURoQ0tfUXpBMF92U1lRWFcwd3R4RkZQYnZkVktNWTdWNGZrTDNVWVk0ai1DT3FKam5adGtNVENZN0NXWVBFZWRpQlJkb2QzdlJ5aVltLURZd1I4OFZrdkE?oc=5",
-      "published_at": "2026-12-24T06:09:40+00:00",
-      "publisher": "simplywall.st",
-      "publisher_name": "Simply Wall St",
-      "source_type": "News discovery feed",
-      "source_feed": "Symbotic company and market news",
-      "symbols": [
-        "SYM"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 42,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "earnings_or_guidance",
-          "matched_terms": [
-            "earnings"
-          ],
-          "weight": 34
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Will Mixed Earnings Report Change Symbotic (SYM) Narrative Simply Wall St",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 42,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: SYM"
-        ],
-        "interpretation": [
-          "Matched screening categories: earnings_or_guidance",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "SYM": "unclear"
       }
     }
   ]
