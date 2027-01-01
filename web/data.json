@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:56:09.778096+00:00",
+  "updated_at": "2027-01-01T07:07:47.598803+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 13
       },
       {
         "name": "TSMC official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 18
+        "items_matched": 17
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -184,7 +184,7 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -199,18 +199,18 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 87
       }
     ],
     "errors": [],
-    "new_events_this_run": 20,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 564,
-    "deduplicated_candidates": 177,
-    "unique_candidates_this_run": 387,
-    "historical_records_before_pruning": 520,
-    "stale_candidates_ignored": 43,
+    "candidates_this_run": 562,
+    "deduplicated_candidates": 178,
+    "unique_candidates_this_run": 384,
+    "historical_records_before_pruning": 517,
+    "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
@@ -273,8 +273,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -343,8 +343,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -9076,8 +9076,8 @@
         ],
         "interpretation": [
           "Matched screening categories: orders_and_demand",
-          "Sentiment evidence: Positive cues: financial metric improves",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Positive cues: financial metric improves"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -31620,8 +31620,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
