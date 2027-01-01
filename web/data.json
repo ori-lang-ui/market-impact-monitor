@@ -1,217 +1,257 @@
 {
-  "updated_at": "2027-01-01T08:28:06.760396+00:00",
+  "updated_at": "2027-01-01T09:22:30.685046+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
-    "rss_feeds_ok": 39,
+    "rss_feeds_ok": 0,
     "rss_feeds_total": 39,
     "feed_status": [
       {
         "name": "ASML company and market news",
-        "status": "ok",
-        "items_matched": 7
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "ASML official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "TSMC company and market news",
-        "status": "ok",
-        "items_matched": 13
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "TSMC official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Applied Materials company and market news",
-        "status": "ok",
-        "items_matched": 1
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Applied Materials official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "VWCE and Vanguard fund news",
-        "status": "ok",
-        "items_matched": 2
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Semiconductor export controls and regulation",
-        "status": "ok",
-        "items_matched": 14
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "US BIS official policy search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "European Commission technology and trade policy",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Taiwan official semiconductor and industrial policy",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Reuters semiconductor sector coverage",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Financial Times semiconductor sector coverage",
-        "status": "ok",
-        "items_matched": 1
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Semiconductor industry capacity and demand",
-        "status": "ok",
-        "items_matched": 5
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "NVIDIA company and market news",
-        "status": "ok",
-        "items_matched": 3
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "NVIDIA official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Alphabet and Google company and market news",
-        "status": "ok",
-        "items_matched": 9
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Alphabet and Google official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Intuitive Surgical company and market news",
-        "status": "ok",
-        "items_matched": 2
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Intuitive Surgical official-domain search",
-        "status": "ok",
-        "items_matched": 1
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "FANUC company and market news",
-        "status": "ok",
-        "items_matched": 2
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "FANUC official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Amazon and Amazon Robotics company and market news",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Amazon and Amazon Robotics official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Qualcomm company and market news",
-        "status": "ok",
-        "items_matched": 1
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Qualcomm official-domain search",
-        "status": "ok",
-        "items_matched": 3
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Symbotic company and market news",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Symbotic official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Teradyne and robotics company and market news",
-        "status": "ok",
-        "items_matched": 6
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Teradyne and robotics official-domain search",
-        "status": "ok",
+        "status": "error",
         "items_matched": 0
       },
       {
         "name": "Hyundai and Boston Dynamics company and market news",
-        "status": "ok",
-        "items_matched": 17
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
-        "status": "ok",
-        "items_matched": 3
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Tesla and autonomous mobility company and market news",
-        "status": "ok",
-        "items_matched": 19
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
-        "status": "ok",
-        "items_matched": 2
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "AI infrastructure and accelerator demand",
-        "status": "ok",
-        "items_matched": 89
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Industrial and warehouse robotics",
-        "status": "ok",
-        "items_matched": 94
+        "status": "error",
+        "items_matched": 0
       },
       {
         "name": "Robotaxi and autonomous mobility",
-        "status": "ok",
-        "items_matched": 88
+        "status": "error",
+        "items_matched": 0
       }
     ],
-    "errors": [],
-    "new_events_this_run": 21,
+    "errors": [
+      "ASML company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=ASML+OR+%22EUV+lithography%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
+      "ASML official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aasml.com%2Fen%2Fnews+OR+site%3Aasml.com%2Fen%2Finvestors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 50",
+      "TSMC company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=TSMC+OR+%22Taiwan+Semiconductor+Manufacturing%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error response",
+      "TSMC official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Atsmc.com+news+OR+investor+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
+      "Applied Materials company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Applied+Materials%22+semiconductor+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
+      "Applied Materials official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aappliedmaterials.com+news+OR+investors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'",
+      "VWCE and Vanguard fund news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=VWCE+OR+%22Vanguard+FTSE+All-World%22+OR+%22FTSE+All-World+UCITS%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many",
+      "Vanguard and FTSE Russell official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Avanguard.co.uk+FTSE+All-World+OR+site%3Aftserussell.com+All-World+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('to",
+      "Semiconductor export controls and regulation: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+export+controls+OR+chip+equipment+export+restriction+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many ",
+      "US BIS official policy search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Abis.gov+semiconductor+OR+advanced+computing+export+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
+      "European Commission technology and trade policy: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aec.europa.eu+semiconductor+OR+chips+OR+export+controls+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 ",
+      "Taiwan official semiconductor and industrial policy: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Agov.tw+semiconductor+OR+TSMC+OR+chip+industry+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error res",
+      "Reuters semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Areuters.com+semiconductor+OR+ASML+OR+TSMC+OR+%22Applied+Materials%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('",
+      "Financial Times semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aft.com+semiconductor+OR+ASML+OR+TSMC+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
+      "Semiconductor industry capacity and demand: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+fab+capacity+OR+wafer+equipment+orders+OR+chip+demand+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many",
+      "Taiwan Strait and semiconductor supply chain risk: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Taiwan+Strait+OR+Taiwan+earthquake+semiconductor+supply+chain+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 e",
+      "NVIDIA company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=NVIDIA%20OR%20%22NVIDIA%20Corporation%22%20OR%20%22NVIDIA%20AI%22%20OR%20%22NVIDIA%20data%20center%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Ae",
+      "NVIDIA official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestor.nvidia.com%20OR%20site%3Anvidia.com%2Fen-us%2F%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 5",
+      "Alphabet and Google company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Alphabet%20OR%20%22Google%20DeepMind%22%20OR%20%22Google%20AI%22%20OR%20Waymo%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseErr",
+      "Alphabet and Google official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aabc.xyz%2Finvestor%20OR%20site%3Ablog.google%2F%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error",
+      "Intuitive Surgical company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Intuitive%20Surgical%22%20OR%20%22da%20Vinci%20surgical%20system%22%20OR%20%22Ion%20robotic%20platform%22%20when%3A7d&hl=en-US&gl=US&ceid",
+      "Intuitive Surgical official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aintuitive.com%20OR%20site%3Ainvestor.intuitive.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 er",
+      "FANUC company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=FANUC%20OR%20%22Fanuc%20Robotics%22%20OR%20%22FANUC%20industrial%20robots%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseErro",
+      "FANUC official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Afanuc.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
+      "Amazon and Amazon Robotics company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Amazon.com%22%20OR%20%22Amazon%20Robotics%22%20OR%20%22Amazon%20Web%20Services%22%20OR%20%22AWS%20AI%22%20when%3A7d&hl=en-US&gl=US&ceid=U",
+      "Amazon and Amazon Robotics official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Air.aboutamazon.com%20OR%20site%3Aaboutamazon.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
+      "Qualcomm company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Qualcomm%20OR%20Snapdragon%20OR%20%22Qualcomm%20AI%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error r",
+      "Qualcomm official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestor.qualcomm.com%20OR%20site%3Aqualcomm.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
+      "Symbotic company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Symbotic%20OR%20%22Symbotic%20warehouse%22%20OR%20%22Symbotic%20automation%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseErr",
+      "Symbotic official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestors.symbotic.com%20OR%20site%3Asymbotic.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 err",
+      "Teradyne and robotics company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Teradyne%20OR%20%22Universal%20Robots%22%20OR%20%22MiR%20robots%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too man",
+      "Teradyne and robotics official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestor.teradyne.com%20OR%20site%3Ateradyne.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
+      "Hyundai and Boston Dynamics company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Hyundai%20Motor%20Group%22%20OR%20%22Hyundai%20Motor%22%20OR%20%22Boston%20Dynamics%22%20OR%20%22Atlas%20humanoid%20robot%22%20when%3A7d&",
+      "Hyundai and Boston Dynamics official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ahyundai.com%20OR%20site%3Abostondynamics.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error re",
+      "Tesla and autonomous mobility company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Tesla%20OR%20%22Tesla%20Optimus%22%20OR%20robotaxi%20OR%20%22Tesla%20Full%20Self-Driving%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused ",
+      "Tesla and autonomous mobility official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Air.tesla.com%20OR%20site%3Atesla.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'",
+      "AI infrastructure and accelerator demand: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22AI%20infrastructure%22%20OR%20%22AI%20data%20center%22%20OR%20%22AI%20accelerator%20demand%22%20OR%20%22GPU%20demand%22%20OR%20%22hypersc",
+      "Industrial and warehouse robotics: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22industrial%20robotics%22%20OR%20%22warehouse%20automation%22%20OR%20%22humanoid%20robot%22%20OR%20%22collaborative%20robot%22%20OR%20%22a",
+      "Robotaxi and autonomous mobility: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=robotaxi%20OR%20%22autonomous%20driving%22%20OR%20%22self-driving%20technology%22%20OR%20%22autonomous%20vehicle%22%20when%3A7d&hl=en-US&gl="
+    ],
+    "new_events_this_run": 0,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 561,
-    "deduplicated_candidates": 179,
-    "unique_candidates_this_run": 382,
-    "historical_records_before_pruning": 521,
-    "stale_candidates_ignored": 42,
-    "last_run_status": "ok"
+    "candidates_this_run": 179,
+    "deduplicated_candidates": 144,
+    "unique_candidates_this_run": 35,
+    "historical_records_before_pruning": 500,
+    "stale_candidates_ignored": 33,
+    "last_run_status": "partial"
   },
   "events": [
     {
@@ -273,8 +313,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1381,8 +1421,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -2075,8 +2115,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -9762,8 +9802,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: Positive cues: business rides strong demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Positive cues: business rides strong demand"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -17034,8 +17074,8 @@
         ],
         "interpretation": [
           "Matched screening categories: fund_or_index",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
