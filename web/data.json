@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:34:11.262517+00:00",
+  "updated_at": "2027-01-01T14:26:35.374313+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -114,7 +114,7 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 0
+        "items_matched": 2
       },
       {
         "name": "FANUC company and market news",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Qualcomm official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -179,12 +179,12 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 20
+        "items_matched": 21
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -203,14 +203,14 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 23,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 568,
-    "deduplicated_candidates": 184,
-    "unique_candidates_this_run": 384,
-    "historical_records_before_pruning": 523,
-    "stale_candidates_ignored": 39,
+    "candidates_this_run": 574,
+    "deduplicated_candidates": 186,
+    "unique_candidates_this_run": 388,
+    "historical_records_before_pruning": 517,
+    "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -335,8 +335,8 @@
         ],
         "interpretation": [
           "Matched screening categories: orders_and_demand",
-          "Sentiment evidence: Positive cues: demand surges",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Positive cues: demand surges"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -605,6 +605,72 @@
       "detected_at": "2027-01-01T10:23:40.614119+00:00"
     },
     {
+      "id": "031c80ec716f4267f6e8fec4",
+      "title": "Tesla Cybercabs, Robotaxis Block Streets in Three Cities on New Year’s Eve - eletric-vehicles.com",
+      "summary": "Tesla Cybercabs, Robotaxis Block Streets in Three Cities on New Year’s Eve eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSEtaTDF4VDBHZ0ZpRHgyLWRVMTFTQXR1WDBhZGZ0b0E0VDRrNkFwVFdaM0U1NWZsdDdjT29RU0NQMVU4SmtCLTR1R2pQNjdsX1o1dW5faHNpRVh1NGE5OEpzWE1rSTFKUk0tSHVoNU9TbUxLbDY3dE45SmdLZ2k3aE5hbWw4S29PS3BIZUhTVWFVanR2czFZcDk2azNUNnRDRDJTYmQteGhsZnFZ?oc=5",
+      "published_at": "2027-01-01T08:59:00+00:00",
+      "publisher": "eletric-vehicles.com",
+      "publisher_name": "eletric-vehicles.com",
+      "source_type": "News discovery feed",
+      "source_feed": "Tesla and autonomous mobility company and market news",
+      "symbols": [
+        "005380.KS",
+        "GOOGL",
+        "QCOM",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "005380.KS": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Cybercabs, Robotaxis Block Streets in Three Cities on New Year’s Eve eletric-vehicles.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: 005380.KS, GOOGL, QCOM, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T14:26:35.374313+00:00"
+    },
+    {
       "id": "1e53ab8eabc0bd8cfe7dd3da",
       "title": "Khan is holding up London’s robotaxi revolution - The Telegraph",
       "summary": "Khan is holding up London’s robotaxi revolution The Telegraph",
@@ -697,11 +763,11 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "ISRG": "unclear",
+        "005380.KS": "unclear",
         "6954.T": "unclear",
+        "ISRG": "unclear",
         "SYM": "unclear",
         "TER": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       },
       "confidence": 35,
@@ -1417,8 +1483,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -8557,8 +8623,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -23428,11 +23494,11 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "ISRG": "unclear",
+        "005380.KS": "unclear",
         "6954.T": "unclear",
+        "ISRG": "unclear",
         "SYM": "unclear",
         "TER": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       }
     },
@@ -25282,6 +25348,66 @@
       }
     },
     {
+      "id": "ed84cd6c9164c74c87ea18b8",
+      "title": "Qualcomm wins antitrust case against EU commission - www.alabamas42.com",
+      "summary": "Qualcomm wins antitrust case against EU commission www.alabamas42.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1ZMeWFVMnIzREZpQVJ0R0x3eGl3Rlg4bEFjZGUzRzdLcDRzTDhuMUVRaGx4LWt0NXp3VElPbkcwYmFvT0ZGTlBBVzBKQ1Mya284aFpLQ1BCZG5vc2pkQUo2dG5jTDQza0RTVkVEX3F6UFhONmJOVDBtSW1CYlhzUGk1YmVYQTVRTktfdjNoUWJpWGE5b0Zr?oc=5",
+      "published_at": "2026-12-28T11:09:49+00:00",
+      "publisher": "alabamas42.com",
+      "publisher_name": "www.alabamas42.com",
+      "source_type": "News discovery feed",
+      "source_feed": "Qualcomm company and market news",
+      "symbols": [
+        "QCOM"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 38,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "QCOM": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "regulatory_or_legal",
+          "matched_terms": [
+            "antitrust"
+          ],
+          "weight": 30
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Qualcomm wins antitrust case against EU commission www.alabamas42.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 38,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: QCOM"
+        ],
+        "interpretation": [
+          "Matched screening categories: regulatory_or_legal",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T14:26:35.374313+00:00"
+    },
+    {
       "id": "679a72f066b1b66acbb90241",
       "title": "L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastructure play - Dealroom",
       "summary": "L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastructure play Dealroom",
@@ -25676,8 +25802,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33781,111 +33907,6 @@
         "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
         "direction": "unclear",
         "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "c1735d4cafd6ebe2f73078a5",
-      "title": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit - IPM Newsroom",
-      "summary": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit IPM Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0w0NE84WmE1NXdJUDcyeEJjYXVyb3lTOWc4VzlRTGk4QnNVRERJQldnLTJrTmRROGV5ZHp6cFJCVWctal91Xy0zNjRqTzYySjdHUUlMdWxQSWcxSlo1TDFEQVJ3aGh4U0JnWkJaVHhHSVh0a2pNd05zNXE0VFEtcExubUVCTVJidWRuaHd6RENVY0JtSFE?oc=5",
-      "published_at": "2026-12-24T23:00:00+00:00",
-      "publisher": "ipmnewsroom.org",
-      "publisher_name": "IPM Newsroom",
-      "source_type": "News discovery feed",
-      "source_feed": "Tesla and autonomous mobility company and market news",
-      "symbols": [
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear"
-      },
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "lawsuit"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit IPM Newsroom",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-31T03:24:46.540186+00:00"
-    },
-    {
-      "id": "24e465a3ef8f5fc38f4e",
-      "title": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge - International Business Times",
-      "summary": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge &nbsp;&nbsp; International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UNHJhT3JlelFsUlhtbk9DLVZUdGFDOE9WNDhVY21PY180RFQtQkRvT21Ca2E1bVNUS2RfeEFHMUJLSF9LSG1TVEFUX0FRd3FJY3ZtbzJiZTN1dHR1UHBpNXFJR2Z1Z2lqcDlWbDlB?oc=5",
-      "published_at": "2026-12-24T22:27:25+00:00",
-      "publisher": "mx.ibtimes.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge &nbsp;&nbsp; International Business Times",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
         "confidence_0_100": 35,
         "facts": [
           "Headline and source URL were collected."
