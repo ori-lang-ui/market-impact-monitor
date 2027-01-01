@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:07:47.598803+00:00",
+  "updated_at": "2027-01-01T08:28:06.760396+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 7
       },
       {
         "name": "ASML official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Applied Materials official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 2
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 6
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 18
+        "items_matched": 19
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -199,21 +199,91 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 87
+        "items_matched": 88
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
+    "new_events_this_run": 21,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 562,
-    "deduplicated_candidates": 178,
-    "unique_candidates_this_run": 384,
-    "historical_records_before_pruning": 517,
+    "candidates_this_run": 561,
+    "deduplicated_candidates": 179,
+    "unique_candidates_this_run": 382,
+    "historical_records_before_pruning": 521,
     "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "28e68d73f22299480cb14c24",
+      "title": "7 biggest CES 2027 trends to watch — from Samsung’s first humanoid robot and AI wearables to the electric BMW M3 and camera earbuds - Tom's Guide",
+      "summary": "7 biggest CES 2027 trends to watch — from Samsung’s first humanoid robot and AI wearables to the electric BMW M3 and camera earbuds Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS0ZrVHUxbllmbFNGU1B0elJkVzZ5NkI5SVFXa1hWazBlcEdoN1dUT1Vmbllnc3h5WURWZTlGM0l3NGdyaC1ZVTAxLWJTQUxEb0tORng5UGhWSjIxczl2M2hWakt5aFNxdGh0bVVOekxPUl83bjZJSmdtMU5YcWdQaHNFbVp5bDBONExSZU1kVGVFemZwdGFWV25kTU9jTktmQlBBQm1XWmJVYm45eVFPMWFjcV9JMVk5U25OenF0dk9HU0VoaU4tNkotajhwQmVLbUFYRUhKdnpWczZkT2xIMmE0SVhBMVNNSkRmMXBVdU5YU0luVm1NNg?oc=5",
+      "published_at": "2027-01-01T06:15:00+00:00",
+      "publisher": "tomsguide.com",
+      "publisher_name": "Tom's Guide",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "7 biggest CES 2027 trends to watch — from Samsung’s first humanoid robot and AI wearables to the electric BMW M3 and camera earbuds Tom's Guide",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T08:28:06.760396+00:00"
+    },
     {
       "id": "b54ac0be78f88e3949a398b0",
       "title": "Elon Musk Shows Off Tesla’s Optimus Gen 3 Humanoid Robot Playing Soccer, Carrying Couches — ‘Not Canned D - Benzinga",
@@ -1257,6 +1327,72 @@
       "detected_at": "2026-12-31T23:09:10.825861+00:00"
     },
     {
+      "id": "db461dc1c7255e40d8036534",
+      "title": "Zoox Can Start Charging For Steering Wheel-Free Robotaxis In Las Vegas - Motor1.com",
+      "summary": "Zoox Can Start Charging For Steering Wheel-Free Robotaxis In Las Vegas Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KdXlvTWstMi11OWlnWXpFQzBDMllTTWtrVzJqTWM3XzdoeW1xU2s1Y0hDWEdwY1hwYzlwcVZBX2tRNmVRMGdpV0JSLVNVZ1ozVnRzcG11VXNpZ1FkNXRrc1B5TEFnWXFiN21jRFZkTGJueTJN?oc=5",
+      "published_at": "2026-12-31T20:26:44+00:00",
+      "publisher": "motor1.com",
+      "publisher_name": "Motor1.com",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "GOOGL",
+        "QCOM",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Zoox Can Start Charging For Steering Wheel-Free Robotaxis In Las Vegas Motor1.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T08:28:06.760396+00:00"
+    },
+    {
       "id": "3880c43b2fa07f7c91be6f88",
       "title": "Tesla Unveils Mass-Production Humanoid Robot \"Optimus Gen 3,\" Touts Autonomous Movement but Gives No Sales Timeline - BigGo Finance",
       "summary": "Tesla Unveils Mass-Production Humanoid Robot \"Optimus Gen 3,\" Touts Autonomous Movement but Gives No Sales Timeline BigGo Finance",
@@ -1877,6 +2013,78 @@
         ]
       },
       "detected_at": "2026-12-31T17:44:20.709992+00:00"
+    },
+    {
+      "id": "1923c985f0152b263e8e2fae",
+      "title": "Everything you need to know about the 'world’s largest' AI data center coming to Ohio - Columbus Business First - The Business Journals",
+      "summary": "Everything you need to know about the 'world’s largest' AI data center coming to Ohio - Columbus Business First The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONC1HXzRmSjFVZnJZMzBjcU5nWDRjVEstekRHWGNMd3hLZXRfc0h2SS1faUpjaVFpUDMwVG5FdGtQak5kMUVMeDlWaUtHRmdCMVZKZUNpODZQWlE1bXJnaGFMWTNtSVZmQ1pmNjhKWVk5b2pmSnZCQW9CZE0yUXpSTHJST1JNOWgzdkUtN3RlTlVVSG9NSkNLMmhuUQ?oc=5",
+      "published_at": "2026-12-31T16:32:00+00:00",
+      "publisher": "bizjournals.com",
+      "publisher_name": "The Business Journals",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Everything you need to know about the 'world’s largest' AI data center coming to Ohio - Columbus Business First The Business Journals",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T08:28:06.760396+00:00"
     },
     {
       "id": "c4d98defcd425be8089b8af1",
@@ -9494,6 +9702,78 @@
       }
     },
     {
+      "id": "bd15efd256a3ea87375de531",
+      "title": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC? - The Globe and Mail",
+      "summary": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC? The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaEhsTU5HXzRaV05lWW14eE44Z1ZaeG03dmsxUFFYSmdtY0tJc01PZ1M5NlJzR0p5Tk4zalJBdWJ2UDgxQkVNNXFJem8tUUxzakRxWXFBSUd4VnZab21YR3hPSlZST2hiWF9zWXQ1UGpyVjYyVzRINHBXVDJSd1ducEFwZXY3enZ2SFBkaDJValUtWDYxbDlFTGw0ZEhfd3YtM3RrZF9xYjRINlMtVnlhWExmVnBsYU82aDRzcDRSbXBDWHJLc1RlVzVGelZtRHlPTDVTdDVXci1mbHhsN3RUakZxVFE?oc=5",
+      "published_at": "2026-12-30T11:27:20+00:00",
+      "publisher": "theglobeandmail.com",
+      "publisher_name": "The Globe and Mail",
+      "source_type": "News discovery feed",
+      "source_feed": "Teradyne and robotics company and market news",
+      "symbols": [
+        "AMAT",
+        "AMZN",
+        "ASML",
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "positive",
+      "direction_basis": [
+        "Positive cues: business rides strong demand"
+      ],
+      "symbol_directions": {
+        "AMAT": "unclear",
+        "AMZN": "unclear",
+        "ASML": "unclear",
+        "GOOGL": "unclear",
+        "NVDA": "unclear",
+        "QCOM": "unclear",
+        "TSMC": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC? The Globe and Mail",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "positive",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: AMAT, AMZN, ASML, GOOGL, NVDA, QCOM, TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: Positive cues: business rides strong demand",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T08:28:06.760396+00:00"
+    },
+    {
       "id": "4b8c8bceb43eb51467aa18ca",
       "title": "Texas first responders deserve more protection from robotaxis | Opinion - Austin American-Statesman",
       "summary": "Texas first responders deserve more protection from robotaxis | Opinion Austin American-Statesman",
@@ -16704,6 +16984,66 @@
         "TSMC": "unclear",
         "AMAT": "unclear"
       }
+    },
+    {
+      "id": "1dec1f971704fc81b77ffc0a",
+      "title": "Concert Wealth Management Inc.'s Vanguard FTSE All-World ex-US Index Fund(VEU) Holding History - GuruFocus",
+      "summary": "Concert Wealth Management Inc.'s Vanguard FTSE All-World ex-US Index Fund(VEU) Holding History GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNblRBbmMyclMwZGtRbHJLSFFOaUpYMVFLTjJHU19xS3hIZlF5R2xwbkdsX01kS1hGNVlkc3cwV25aajhzQ0lmVGhpZnpnVDRIQ3ZpLW8wNElDd0JuVHlQQ2V6cjMtenNrTVBlUzVSckhKTTdtT1QtTWtrYTcyVnY1QTZ3TThKeHVM?oc=5",
+      "published_at": "2026-12-29T13:59:20+00:00",
+      "publisher": "gurufocus.com",
+      "publisher_name": "GuruFocus",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "VWCE": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Concert Wealth Management Inc.'s Vanguard FTSE All-World ex-US Index Fund(VEU) Holding History GuruFocus",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T08:28:06.760396+00:00"
     },
     {
       "id": "e0c895b760d4191aa9cace9e",
@@ -33390,308 +33730,6 @@
         ]
       },
       "detected_at": "2026-12-31T04:29:15.764799+00:00"
-    },
-    {
-      "id": "4a76bf05614d83f85447",
-      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. - The Motley Fool",
-      "summary": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. &nbsp;&nbsp; The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaDdGdTdWaWp3bUN5N3F4VlhBLXB6eE11X3RzMFdselZUaDN3NHh6WXRIWC1XRUNDM25IZXZDRWFobjhWRDhRT0VlbDFjTHEwUFE3ZEw1a3JYLTcyN2Qyd1VwakFzTUUtSjFMeDZnajVvUDBPOFZwbGRhaDBNYnRZbmJnQWVoekx3bVllNkJmNF91WkR4V3k5aUlTdkc1dUFmWU84bndvSEN5dEx0UERnSjJmdlIyZTBxR3AyNDVaTHl0WlhSM0tNZnZxTlV6LV83Z1ZKWGtKd0VLU2d0c2tDSndPbmpvS3Z0Q3J4cw?oc=5",
-      "published_at": "2026-12-24T17:45:02+00:00",
-      "publisher": "fool.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. &nbsp;&nbsp; The Motley Fool",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "f6b707be75f7115bb00e",
-      "title": "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China - TradingView",
-      "summary": "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China &nbsp;&nbsp; TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVFNFQXQtdEg2di12MXpickNwQXR6SjdPU1lZeTZFaHk1eDFCbDBWTmxXUmdzNmlSelY5Z0RoNkdxYjRBdTZEYVljY3c4WkVudHB0WGk2eW1jR09fdXBQTnNHazlOTXBWVzVScjZpY2hybVhtUEdnSk9SOXZaWTVhbEkwdkVaV0FiVnFTNm1sb3hQUk82TE05Yy1RYlp5ZHh0XzBrQTVLcVhnUEJzX0tuX09MN0l1RElIZkNpUTZyV1F3QTRPRUZLS29RNFdocWg4bG9V?oc=5",
-      "published_at": "2026-12-24T17:37:30+00:00",
-      "publisher": "tradingview.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China &nbsp;&nbsp; TradingView",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "8712456b94433382c85abf44",
-      "title": "Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months - New York Post",
-      "summary": "Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months New York Post",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOTE3cmsxUVd5MWNqS3lrTTgySlNhTHVGMmpfRHlGUTJ6M05jdnlZblV3WGlfMVF6YWVwU1pOS0dMT2pKZzVMY2hNMTVickdxTG50RnptQWVwd2Y3NkNiakh2azVwcjIydWk1a01TWDlYX0lLelhraFYyUlcyeG5sWDBHWldrMUlVUjZCbGFqNUFEUQ?oc=5",
-      "published_at": "2026-12-24T17:37:00+00:00",
-      "publisher": "nypost.com",
-      "publisher_name": "New York Post",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai data center"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months New York Post",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "74a012fab93ff440fcfd0c0b",
-      "title": "Meet Zela: The Humanoid Robot Bringing a New Era of Entertainment to New York City - NewJerseyStage.com",
-      "summary": "Meet Zela: The Humanoid Robot Bringing a New Era of Entertainment to New York City NewJerseyStage.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVdZN0E2cFd0NlJWTTNEYVhmZkc2ZVNmSWRfeXBPLV9reEQxVGNQNzRyMkZ0dGtiUEFjZzVReEtZTXNoUW5BR2ZFZ2hGbUtxS3BaczZDNlFXYWlScHI0RG51OHkwaG5nY1psRm5hRDdhbVZ4OE8wWGJ3NXN6ek5mbEFwTm5Yak5XeTZuYW5xNEZ3aFBsMFpwcm5tQUtuUXdOZWRpdGRIcjMxUlJ1alZQcDVTOXBBR2VTUGdBQXkzTmRyUmpXUkxjS1g5SUM4dHM?oc=5",
-      "published_at": "2026-12-24T17:20:13+00:00",
-      "publisher": "newjerseystage.com",
-      "publisher_name": "NewJerseyStage.com",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Meet Zela: The Humanoid Robot Bringing a New Era of Entertainment to New York City NewJerseyStage.com",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "577375ca939e1aea54cf0341",
-      "title": "Panasonic Bets on Noble Machines' Moby Humanoid Robot That Learns on the Job - Industrial Equipment News",
-      "summary": "Panasonic Bets on Noble Machines' Moby Humanoid Robot That Learns on the Job Industrial Equipment News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORy1fZ3VzQ00zRmxNbXlILU9sM1cxV0ZFZ0pCMEhqamdKaUIyeGtTNzlXMFJxUVNfaXpMYXRUZTJQSkdLRmhNZmUzTDRyMm55YmlQVXVaWmsxbzNXdktMWHpMekhzNmZmaVl5RjdvdkswaDFDNDZNbFZxWTRqOE5SSFQtUkp0a2xndUZYTTZEYXR3QklxeGlORlF5bnZRY1phX1doUVZyZnlHQ2pGdkFrUm0tZzhTMEZzTXRlZA?oc=5",
-      "published_at": "2026-12-24T17:00:19+00:00",
-      "publisher": "ien.com",
-      "publisher_name": "Industrial Equipment News",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Panasonic Bets on Noble Machines' Moby Humanoid Robot That Learns on the Job Industrial Equipment News",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
     }
   ]
 }
