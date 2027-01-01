@@ -1,259 +1,289 @@
 {
-  "updated_at": "2027-01-01T09:22:30.685046+00:00",
+  "updated_at": "2027-01-01T10:23:40.614119+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
-    "rss_feeds_ok": 0,
+    "rss_feeds_ok": 39,
     "rss_feeds_total": 39,
     "feed_status": [
       {
         "name": "ASML company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 7
       },
       {
         "name": "ASML official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "TSMC company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 13
       },
       {
         "name": "TSMC official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Applied Materials company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 1
       },
       {
         "name": "Applied Materials official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "VWCE and Vanguard fund news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Semiconductor export controls and regulation",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 14
       },
       {
         "name": "US BIS official policy search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "European Commission technology and trade policy",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Taiwan official semiconductor and industrial policy",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Reuters semiconductor sector coverage",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Financial Times semiconductor sector coverage",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 1
       },
       {
         "name": "Semiconductor industry capacity and demand",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 4
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "NVIDIA company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 3
       },
       {
         "name": "NVIDIA official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Alphabet and Google company and market news",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Alphabet and Google official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Intuitive Surgical company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 2
       },
       {
         "name": "Intuitive Surgical official-domain search",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 1
       },
       {
         "name": "FANUC company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 2
       },
       {
         "name": "FANUC official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Amazon and Amazon Robotics company and market news",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Amazon and Amazon Robotics official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Qualcomm company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 1
       },
       {
         "name": "Qualcomm official-domain search",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 3
       },
       {
         "name": "Symbotic company and market news",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Symbotic official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Teradyne and robotics company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 6
       },
       {
         "name": "Teradyne and robotics official-domain search",
-        "status": "error",
+        "status": "ok",
         "items_matched": 0
       },
       {
         "name": "Hyundai and Boston Dynamics company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 17
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 3
       },
       {
         "name": "Tesla and autonomous mobility company and market news",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 17
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 2
       },
       {
         "name": "AI infrastructure and accelerator demand",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 89
       },
       {
         "name": "Industrial and warehouse robotics",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 94
       },
       {
         "name": "Robotaxi and autonomous mobility",
-        "status": "error",
-        "items_matched": 0
+        "status": "ok",
+        "items_matched": 88
       }
     ],
-    "errors": [
-      "ASML company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=ASML+OR+%22EUV+lithography%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "ASML official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aasml.com%2Fen%2Fnews+OR+site%3Aasml.com%2Fen%2Finvestors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 50",
-      "TSMC company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=TSMC+OR+%22Taiwan+Semiconductor+Manufacturing%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error response",
-      "TSMC official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Atsmc.com+news+OR+investor+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Applied Materials company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Applied+Materials%22+semiconductor+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Applied Materials official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aappliedmaterials.com+news+OR+investors+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'",
-      "VWCE and Vanguard fund news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=VWCE+OR+%22Vanguard+FTSE+All-World%22+OR+%22FTSE+All-World+UCITS%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many",
-      "Vanguard and FTSE Russell official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Avanguard.co.uk+FTSE+All-World+OR+site%3Aftserussell.com+All-World+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('to",
-      "Semiconductor export controls and regulation: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+export+controls+OR+chip+equipment+export+restriction+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many ",
-      "US BIS official policy search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Abis.gov+semiconductor+OR+advanced+computing+export+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
-      "European Commission technology and trade policy: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aec.europa.eu+semiconductor+OR+chips+OR+export+controls+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 ",
-      "Taiwan official semiconductor and industrial policy: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Agov.tw+semiconductor+OR+TSMC+OR+chip+industry+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error res",
-      "Reuters semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Areuters.com+semiconductor+OR+ASML+OR+TSMC+OR+%22Applied+Materials%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('",
-      "Financial Times semiconductor sector coverage: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aft.com+semiconductor+OR+ASML+OR+TSMC+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Semiconductor industry capacity and demand: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=semiconductor+fab+capacity+OR+wafer+equipment+orders+OR+chip+demand+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many",
-      "Taiwan Strait and semiconductor supply chain risk: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Taiwan+Strait+OR+Taiwan+earthquake+semiconductor+supply+chain+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 e",
-      "NVIDIA company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=NVIDIA%20OR%20%22NVIDIA%20Corporation%22%20OR%20%22NVIDIA%20AI%22%20OR%20%22NVIDIA%20data%20center%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Ae",
-      "NVIDIA official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestor.nvidia.com%20OR%20site%3Anvidia.com%2Fen-us%2F%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 5",
-      "Alphabet and Google company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Alphabet%20OR%20%22Google%20DeepMind%22%20OR%20%22Google%20AI%22%20OR%20Waymo%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseErr",
-      "Alphabet and Google official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aabc.xyz%2Finvestor%20OR%20site%3Ablog.google%2F%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error",
-      "Intuitive Surgical company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Intuitive%20Surgical%22%20OR%20%22da%20Vinci%20surgical%20system%22%20OR%20%22Ion%20robotic%20platform%22%20when%3A7d&hl=en-US&gl=US&ceid",
-      "Intuitive Surgical official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Aintuitive.com%20OR%20site%3Ainvestor.intuitive.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 er",
-      "FANUC company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=FANUC%20OR%20%22Fanuc%20Robotics%22%20OR%20%22FANUC%20industrial%20robots%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseErro",
-      "FANUC official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Afanuc.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'))",
-      "Amazon and Amazon Robotics company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Amazon.com%22%20OR%20%22Amazon%20Robotics%22%20OR%20%22Amazon%20Web%20Services%22%20OR%20%22AWS%20AI%22%20when%3A7d&hl=en-US&gl=US&ceid=U",
-      "Amazon and Amazon Robotics official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Air.aboutamazon.com%20OR%20site%3Aaboutamazon.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
-      "Qualcomm company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Qualcomm%20OR%20Snapdragon%20OR%20%22Qualcomm%20AI%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error r",
-      "Qualcomm official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestor.qualcomm.com%20OR%20site%3Aqualcomm.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
-      "Symbotic company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Symbotic%20OR%20%22Symbotic%20warehouse%22%20OR%20%22Symbotic%20automation%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseErr",
-      "Symbotic official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestors.symbotic.com%20OR%20site%3Asymbotic.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 err",
-      "Teradyne and robotics company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Teradyne%20OR%20%22Universal%20Robots%22%20OR%20%22MiR%20robots%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too man",
-      "Teradyne and robotics official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ainvestor.teradyne.com%20OR%20site%3Ateradyne.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 erro",
-      "Hyundai and Boston Dynamics company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Hyundai%20Motor%20Group%22%20OR%20%22Hyundai%20Motor%22%20OR%20%22Boston%20Dynamics%22%20OR%20%22Atlas%20humanoid%20robot%22%20when%3A7d&",
-      "Hyundai and Boston Dynamics official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ahyundai.com%20OR%20site%3Abostondynamics.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error re",
-      "Tesla and autonomous mobility company and market news: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Tesla%20OR%20%22Tesla%20Optimus%22%20OR%20robotaxi%20OR%20%22Tesla%20Full%20Self-Driving%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen (Caused ",
-      "Tesla and autonomous mobility official-domain search: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Air.tesla.com%20OR%20site%3Atesla.com%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen (Caused by ResponseError('too many 503 error responses'",
-      "AI infrastructure and accelerator demand: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22AI%20infrastructure%22%20OR%20%22AI%20data%20center%22%20OR%20%22AI%20accelerator%20demand%22%20OR%20%22GPU%20demand%22%20OR%20%22hypersc",
-      "Industrial and warehouse robotics: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22industrial%20robotics%22%20OR%20%22warehouse%20automation%22%20OR%20%22humanoid%20robot%22%20OR%20%22collaborative%20robot%22%20OR%20%22a",
-      "Robotaxi and autonomous mobility: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=robotaxi%20OR%20%22autonomous%20driving%22%20OR%20%22self-driving%20technology%22%20OR%20%22autonomous%20vehicle%22%20when%3A7d&hl=en-US&gl="
-    ],
-    "new_events_this_run": 0,
+    "errors": [],
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 179,
-    "deduplicated_candidates": 144,
-    "unique_candidates_this_run": 35,
-    "historical_records_before_pruning": 500,
-    "stale_candidates_ignored": 33,
-    "last_run_status": "partial"
+    "candidates_this_run": 552,
+    "deduplicated_candidates": 175,
+    "unique_candidates_this_run": 377,
+    "historical_records_before_pruning": 518,
+    "stale_candidates_ignored": 42,
+    "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "b155d0cbe7f1077174c7e4a4",
+      "title": "Video: Galbot’s humanoid robot learns breakdance moves by watching human dancer perform - Interesting Engineering",
+      "summary": "Video: Galbot’s humanoid robot learns breakdance moves by watching human dancer perform Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNanRpQ0tnSVZYU1lPMFMwMUo4ZUhJTGxGaFc0VGNCZFBpZXRFM0JyeW9nd3RhZ0QtX1VsOXhhTjZ0c25BRExiMkU0TllZdTZJRHBGdTFLS1lwRWhYVHlmejBOdnptejVyVUlsbUpOeExXT0h1RkdsY2VKaEhmTG9YTWxNSkZBNm5mUTh4MTFqZGQ?oc=5",
+      "published_at": "2027-01-01T10:00:00+00:00",
+      "publisher": "interestingengineering.com",
+      "publisher_name": "Interesting Engineering",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Video: Galbot’s humanoid robot learns breakdance moves by watching human dancer perform Interesting Engineering",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T10:23:40.614119+00:00"
+    },
     {
       "id": "28e68d73f22299480cb14c24",
       "title": "7 biggest CES 2027 trends to watch — from Samsung’s first humanoid robot and AI wearables to the electric BMW M3 and camera earbuds - Tom's Guide",
@@ -619,13 +649,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -1017,6 +1047,72 @@
         ]
       },
       "detected_at": "2027-01-01T00:04:01.390510+00:00"
+    },
+    {
+      "id": "e77f4bf6f9d52254c0438232",
+      "title": "Tesla Robotaxi — 2026 Year in Review - eletric-vehicles.com",
+      "summary": "Tesla Robotaxi — 2026 Year in Review eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjNGZVVpVko0MlV0YUlERlFJdm9BZEY3aklya3RoUzk4bmE2bWNHVm5VcFJ5eDJHZmt1MlJLRGJKVWhYTW9FQnlSeV9xV1luWVBUd21IeENZX1pIeDFrSGNTb2VyYjZqeG81Y0N3ck9HZDMxSzNUdEk5RlQwWFdpTURjVlJ0S25DWE83a1BzZw?oc=5",
+      "published_at": "2026-12-31T23:05:00+00:00",
+      "publisher": "eletric-vehicles.com",
+      "publisher_name": "eletric-vehicles.com",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Robotaxi — 2026 Year in Review eletric-vehicles.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T10:23:40.614119+00:00"
     },
     {
       "id": "1ad8b9fd47a83471961f1df4",
@@ -17552,6 +17648,76 @@
       }
     },
     {
+      "id": "65ded9fa12cb739bf0dc2f1d",
+      "title": "AGIBOT launches advanced AI-powered hyper-humanoid robot NORA - The Standard (HK)",
+      "summary": "AGIBOT launches advanced AI-powered hyper-humanoid robot NORA The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlVELWE1VERSWTRLbmFYdjZzWVNpa2hDN2tXZDNtdDJUUHRSeFE0WGhfdncwMWhaclJ3bHp0N2xFYnZhcE5TdERLWXNnUFFuY2x1bHRNM2JYbERIdndOanFSY0xfQnZUZ1RlUlAzYktySUZZU0RaMXM5MWVjcHhObGN1VVhUdXlxZkpfVHliQjdZUnZiNXdMYmJBYUlNR3hxd3R6cllJcTFjZlYyZUdFNmVBSGEyMklZOWc?oc=5",
+      "published_at": "2026-12-29T12:10:23+00:00",
+      "publisher": "thestandard.com.hk",
+      "publisher_name": "The Standard (HK)",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "AGIBOT launches advanced AI-powered hyper-humanoid robot NORA The Standard (HK)",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T10:23:40.614119+00:00"
+    },
+    {
       "id": "4d82c63a1d53356ddb7283d4",
       "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences - AgiBot",
       "summary": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences AgiBot",
@@ -33597,179 +33763,6 @@
       "symbol_directions": {
         "NVDA": "unclear"
       }
-    },
-    {
-      "id": "a405122fc4edfbbcdb5c",
-      "title": "Taiwan Semiconductor (TSM) Stock Price Quote & News - Moomoo",
-      "summary": "Taiwan Semiconductor (TSM) Stock Price Quote & News &nbsp;&nbsp; Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONkpla3dsYWpJNGpNa2RHRkw1ZlEtNUxhTENDTk9pcmc0UDN4UGVIMEZxQ256SW9tbHZTME5ReEUyOVZUOVdkZlV1eEtWZzJDbEIxaGhpeUUxX05maHR4ZW42X2wxNHVBbi1Tb0xzX2luNDFwTU1hWThXNi14M3d3dkdXNWJEano4bFNTWklzQ0pEM1l2NHFjZjFVamNWZ2JtTlF0Vl9yN1JqblBXQm1xQjZrOV9rR3daczJiZ3N6ZVpEZlRZdlFGekJ4R3hHekZ6Zjk0YnF5QzBHNnFfeEtvR3FSRUNpQjBqWVd2bDYxWjJ6Mjc3OW5WOTFqT0VhZ1FHcjVPQUxtU1FIQ1o0dV9XU1N4OGNtUUgwaTBuQXNpNWo2S0RUN0E?oc=5",
-      "published_at": "2026-12-24T18:00:00+00:00",
-      "publisher": "moomoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Taiwan Semiconductor (TSM) Stock Price Quote & News &nbsp;&nbsp; Moomoo",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "3ca9b451b5fc7b29d54a8686",
-      "title": "Teradyne (TER) Earnings Dates, Call Summary & Reports - TipRanks",
-      "summary": "Teradyne (TER) Earnings Dates, Call Summary & Reports TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GOHh0bk5hanVBYWtralJtVXdFQzBZdmd4bWVENEZVNzlBSFFpNjR4QkZFU2VlOWNubDNHMzRCNS1KQ0cwVEpTRU54WW5YRUlEOUpLbVY5WQ?oc=5",
-      "published_at": "2026-12-24T18:00:00+00:00",
-      "publisher": "tipranks.com",
-      "publisher_name": "TipRanks",
-      "source_type": "News discovery feed",
-      "source_feed": "Teradyne and robotics company and market news",
-      "symbols": [
-        "TER"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 42,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "earnings_or_guidance",
-          "matched_terms": [
-            "earnings"
-          ],
-          "weight": 34
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Teradyne (TER) Earnings Dates, Call Summary & Reports TipRanks",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 42,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TER"
-        ],
-        "interpretation": [
-          "Matched screening categories: earnings_or_guidance",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TER": "unclear"
-      }
-    },
-    {
-      "id": "ce90212a8e03ed9da06f288a",
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
-      "summary": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-      "published_at": "2026-12-24T17:45:35+00:00",
-      "publisher": "reuters.com",
-      "publisher_name": "Reuters",
-      "source_type": "News discovery feed",
-      "source_feed": "NVIDIA company and market news",
-      "symbols": [
-        "NVDA",
-        "ASML",
-        "TSMC",
-        "AMAT",
-        "QCOM"
-      ],
-      "source_quality": "Established media",
-      "source_quality_note": "Established financial news publisher; verify the underlying document",
-      "impact_score": 62,
-      "severity": "SIGNIFICANT",
-      "direction": "negative",
-      "direction_basis": [
-        "Negative cues: export restrictions"
-      ],
-      "symbol_directions": {
-        "NVDA": "negative",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear",
-        "QCOM": "unclear"
-      },
-      "confidence": 60,
-      "matched_signals": [
-        {
-          "category": "geopolitical_or_export_control",
-          "matched_terms": [
-            "export restriction"
-          ],
-          "weight": 42
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions Reuters",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "negative",
-        "impact_score_0_100": 62,
-        "confidence_0_100": 60,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, ASML, TSMC, AMAT, QCOM"
-        ],
-        "interpretation": [
-          "Matched screening categories: geopolitical_or_export_control",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: Negative cues: export restrictions"
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-31T04:29:15.764799+00:00"
     }
   ]
 }
