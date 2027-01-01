@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:37:08.667570+00:00",
+  "updated_at": "2027-01-01T21:13:56.752853+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 6
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -203,13 +203,13 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 19,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 565,
-    "deduplicated_candidates": 182,
-    "unique_candidates_this_run": 383,
-    "historical_records_before_pruning": 519,
+    "candidates_this_run": 567,
+    "deduplicated_candidates": 183,
+    "unique_candidates_this_run": 384,
+    "historical_records_before_pruning": 517,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -553,6 +553,66 @@
         ]
       },
       "detected_at": "2027-01-01T16:20:08.209974+00:00"
+    },
+    {
+      "id": "ecaeca6e1f9d89beac750ed3",
+      "title": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) - Yahoo! Finance Canada",
+      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wM21qN19NRTNhS3llQ1NoN1UwZU1NUWxrcVk2TlJiUVVGZDN2MGtTMlhnelh6dS01MTRMaUljWmdGdGNsUmhsZU91SEtuV1FPYWdHSg?oc=5",
+      "published_at": "2027-01-01T13:18:05+00:00",
+      "publisher": "ca.finance.yahoo.com",
+      "publisher_name": "Yahoo! Finance Canada",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "VWCE": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) Yahoo! Finance Canada",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T21:13:56.752853+00:00"
     },
     {
       "id": "568663e870b58b40d2a2e945",
@@ -5690,6 +5750,76 @@
       "detected_at": "2026-12-31T09:50:20.737616+00:00"
     },
     {
+      "id": "edabdc5d31e4c902c6285a55",
+      "title": "Humanoid robot takes on first operating room duty in China - Modern Ghana",
+      "summary": "Humanoid robot takes on first operating room duty in China Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XODFXeUpyTDVqXzA4blYtb2lxUENnYk40QnNzbWo0dU4tYjJDdktrTFZGSWRYb010UEtzc2FhdTI3cS1ZSWx0UlZ6RTdMQVlxcUFMckptZ0tRd3VSQ1Qyb9IBXEFVX3lxTE9FZnZDTmNsaGpHeDZ6SXI3UDRsb1pOc0FjQ3NWTjhtdWpsdmxzUjBBS3VyTlNWWldZU1NraGdBRFpGQjlSSGU1cVBqcE03bXE5UjZRME1NWFgtX0c4?oc=5",
+      "published_at": "2026-12-31T02:00:00+00:00",
+      "publisher": "modernghana.com",
+      "publisher_name": "Modern Ghana",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Humanoid robot takes on first operating room duty in China Modern Ghana",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T21:13:56.752853+00:00"
+    },
+    {
       "id": "25744aae1267e1fe3ae9c709",
       "title": "Tesla Robotaxi Accessibility: Blind Rider Wants 1 Fix - shattered.io",
       "summary": "Tesla Robotaxi Accessibility: Blind Rider Wants 1 Fix shattered.io",
@@ -6138,8 +6268,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: Negative cues: expanded investigation or probe",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: Negative cues: expanded investigation or probe"
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -23062,8 +23192,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33875,148 +34005,6 @@
         "ASML": "unclear",
         "TSMC": "unclear",
         "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "22bd242817d0b9ef3b2e5ea2",
-      "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth - Yahoo Finance",
-      "summary": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDhoTmpEOWFlTzZ1UV9qOTlzNUVIcS1JRW9tbkhjaHZqY3BMZlpIWmJfdWhybFMyYTZKSElnbHVIOXBIWnhkVEJJcVd6a0hqeERRWEJFbHUtUC0yRGR0ejBtQk5lMzh4ZVhwRlJEZF9CYmQ4LWQ1VmhvQ00wX1E2X0FKOUdfWDVTdXl0SnFhNU02OFRBbTRncU1yNUo?oc=5",
-      "published_at": "2026-12-25T09:11:30+00:00",
-      "publisher": "finance.yahoo.com",
-      "publisher_name": "Yahoo Finance",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai infrastructure"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth Yahoo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "bdb368189a0b20800d71af76",
-      "title": "F.02 humanoid robot safety - Startup Fortune",
-      "summary": "F.02 humanoid robot safety Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05Tk1nQXBZZ1g1NVZ6LTNTbjFQdjBIR2xLRjJNR1kwZkpzc3E2ME5zYmYzU2pPdEZwaUVXV0VUSWtzTnRJc2tmZ2huVFN1TTNOTEViYlNEa0xrMDYwbEFnT29vNUpHdWtz?oc=5",
-      "published_at": "2026-12-25T08:43:21+00:00",
-      "publisher": "startupfortune.com",
-      "publisher_name": "Startup Fortune",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "F.02 humanoid robot safety Startup Fortune",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
       }
     }
   ]
