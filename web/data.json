@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:49:33.890176+00:00",
+  "updated_at": "2027-01-01T19:43:05.667179+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -114,7 +114,7 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "FANUC company and market news",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 19
+        "items_matched": 17
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -189,7 +189,7 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 91
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -199,18 +199,18 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 85
+        "items_matched": 86
       }
     ],
     "errors": [],
     "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 564,
-    "deduplicated_candidates": 185,
-    "unique_candidates_this_run": 379,
+    "candidates_this_run": 565,
+    "deduplicated_candidates": 184,
+    "unique_candidates_this_run": 381,
     "historical_records_before_pruning": 518,
-    "stale_candidates_ignored": 40,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
@@ -263,8 +263,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -4465,8 +4465,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -8754,7 +8754,7 @@
     {
       "id": "1905588cf2d284e9edfbd08f",
       "title": "Waymo Pauses Los Angeles Robotaxis as Storm Keeps Bay Area Offline - eletric-vehicles.com",
-      "summary": "Waymo Pauses Los Angeles Robotaxis as Storm Keeps Bay Area Offline eletric-vehicles.com",
+      "summary": "Waymo Pauses Los Angeles Robotaxis as Storm Keeps Bay Area Offline | EV eletric-vehicles.com",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1R5TmtBRWtLbk5mRExYVF9hX0tObHJKRDFrLVRlak9Zd3Utc051b3ZTWWhKZ1RWQVBrQ2RxSjhaMmYwU1hGY3JCREVabEVxMDhUMlU4MkZwNlpnWE5QYVA3LXdBaDhOd0k0b0h5dkZMVnp6NlFEc3paTlNLQm1DZjl5SWRYZnE4OWJnR1dFYmVDTDU5bHFDcV9uVno0dS1YVjlwRA?oc=5",
       "published_at": "2026-12-30T15:23:47+00:00",
       "publisher": "eletric-vehicles.com",
@@ -8762,9 +8762,9 @@
       "source_type": "News discovery feed",
       "source_feed": "Alphabet and Google company and market news",
       "symbols": [
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS",
         "TSLA"
       ],
       "source_quality": "Unverified",
