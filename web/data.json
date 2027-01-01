@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:43:05.667179+00:00",
+  "updated_at": "2027-01-01T20:37:08.667570+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -89,7 +89,7 @@
       {
         "name": "NVIDIA company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "NVIDIA official-domain search",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Qualcomm official-domain search",
@@ -203,17 +203,89 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 19,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
     "candidates_this_run": 565,
-    "deduplicated_candidates": 184,
-    "unique_candidates_this_run": 381,
-    "historical_records_before_pruning": 518,
+    "deduplicated_candidates": 182,
+    "unique_candidates_this_run": 383,
+    "historical_records_before_pruning": 519,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "0439649468ee7ff0a9c2c72a",
+      "title": "Why America's AI data center boom is facing growing resistance - DW.com",
+      "summary": "Why America's AI data center boom is facing growing resistance DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUNtMGtsR3RPbVVHMHZiSWFVSEFVUnF5TVZJZGZ3RDlEaXZBMHRoUHdXRFdidVZSQ21VQWpnXzh0alJCT3BRaWhUNE5lSVU3bDB2ZFduSXNNZ3hpT0VKWnlLOFlPRUJzRTlJQ1owaUJXM1hlUmplUU5QYWhPQmx6S0tJZGN3LVUxTEZuT3hHV2NiQUdTc21qb3h6WF9oU0E?oc=5",
+      "published_at": "2027-01-01T20:23:58+00:00",
+      "publisher": "dw.com",
+      "publisher_name": "DW.com",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Why America's AI data center boom is facing growing resistance DW.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T20:37:08.667570+00:00"
+    },
     {
       "id": "99b751a4fc4cabb415afdaa2",
       "title": "ASML Stock Price Prediction 2027-2028 | ASML Forecast - 24/7 Wall St.",
@@ -6018,6 +6090,66 @@
       "detected_at": "2026-12-31T07:46:17.647095+00:00"
     },
     {
+      "id": "695f6ed1d59b02feadcb09c3",
+      "title": "Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles - CNET",
+      "summary": "Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles CNET",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmJ3NDFhS1FNVTNZOTNEMUpZaDFzeEhhLUhVQmVvNG9VRUpYWHhyX2cxQ3YtUXRMRjlELU41ZTAyRF9Eb0VpaUdPa1BRLTZyemdqR0JOQWtES3lPbWsxdVN6NXlxTjdqMEZSSzQ1OGFQcG9kNFd4RFFfVC1YY3ZIaUdtN28xcGFwakJEQzFoWHM4eUtfNHpDS0hua0RlQzZ1NXNhT1U4aEVudDdlYk5BVw?oc=5",
+      "published_at": "2026-12-30T23:13:27+00:00",
+      "publisher": "cnet.com",
+      "publisher_name": "CNET",
+      "source_type": "News discovery feed",
+      "source_feed": "Tesla and autonomous mobility company and market news",
+      "symbols": [
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 38,
+      "severity": "ROUTINE",
+      "direction": "negative",
+      "direction_basis": [
+        "Negative cues: expanded investigation or probe"
+      ],
+      "symbol_directions": {
+        "TSLA": "negative"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "regulatory_or_legal",
+          "matched_terms": [
+            "investigation"
+          ],
+          "weight": 30
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles CNET",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "negative",
+        "impact_score_0_100": 38,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: regulatory_or_legal",
+          "Sentiment evidence: Negative cues: expanded investigation or probe",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T20:37:08.667570+00:00"
+    },
+    {
       "id": "d1e291ed5323f99139b573d3",
       "title": "NRG Energy to build $3.2 billion Texas plant for AI data center - The American Bazaar",
       "summary": "NRG Energy to build $3.2 billion Texas plant for AI data center The American Bazaar",
@@ -8776,9 +8908,9 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
+        "005380.KS": "unclear",
         "GOOGL": "unclear",
         "QCOM": "unclear",
-        "005380.KS": "unclear",
         "TSLA": "unclear"
       },
       "confidence": 35,
@@ -22872,6 +23004,76 @@
       }
     },
     {
+      "id": "403ff322637f979bb53b91bb",
+      "title": "Agility Robotics Can Upend Humanoid Robot Markets - NewsBreak: Local News & Alerts",
+      "summary": "Agility Robotics Can Upend Humanoid Robot Markets NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2o3cU9ubGY2ZFZiNjJEZ2Q1MHp2WllNeFNlVGFyQy1oM0UxbkRqdkhmcTJ2MFM5dXhpaDZVOWEydkxXLUN0RFNTSHhmOGNSRGlES2hGVDJxNHEyaHNqRFU1MF9KR1NuWHd0dUR3TWZmMm41MllkeW0tWFpubnNLaHJkTHRFT2hBS0hEcmpsckoxU3RTQy1pRXlRN1hFVDZNYzhqaldyLTJENmEybVo0?oc=5",
+      "published_at": "2026-12-28T19:39:03+00:00",
+      "publisher": "newsbreak.com",
+      "publisher_name": "NewsBreak: Local News & Alerts",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Agility Robotics Can Upend Humanoid Robot Markets NewsBreak: Local News & Alerts",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T20:37:08.667570+00:00"
+    },
+    {
       "id": "bd01daa84321373ee79266e5",
       "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally - Yahoo Finance",
       "summary": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally Yahoo Finance",
@@ -23487,7 +23689,7 @@
     {
       "id": "5d58d5a548479709e6ba6ede",
       "title": "Tesla Cybercabs Fill Chicago Lot as Illinois Robotaxi Bill Stalls - eletric-vehicles.com",
-      "summary": "Tesla Cybercabs Fill Chicago Lot as Illinois Robotaxi Bill Stalls eletric-vehicles.com",
+      "summary": "Tesla Cybercabs Fill Chicago Lot as Illinois Robotaxi Bill Stalls | EV eletric-vehicles.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVGstT0pEYjd3MTN4WEtfcGR6S1BVSld0LXNCQklzQlNzaUU2c01waEpyU2Ffc2lGSFlDdHFIS1U3WnJXakpDRmtMRkNEdGpZdVpjbmFfVkNldVVGa01qcFM2YXMzcVdhVXpvQ2dxVXctWjlubXN5RmhOT012Zmc5allGMVJOVS0xMDBSX1ZaanNoS1liWEVsREpfaVFTLTZydUlv?oc=5",
       "published_at": "2026-12-28T17:25:00+00:00",
       "publisher": "eletric-vehicles.com",
@@ -33815,208 +34017,6 @@
         "TER": "unclear",
         "005380.KS": "unclear",
         "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "ba93e801b276cb2e5d42e4fe",
-      "title": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans - BigGo Finance",
-      "summary": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5",
-      "published_at": "2026-12-25T08:25:00+00:00",
-      "publisher": "finance.biggo.com",
-      "publisher_name": "BigGo Finance",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "TSLA",
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans BigGo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear"
-      }
-    },
-    {
-      "id": "68ab12e9f197881814fd1f29",
-      "title": "UK defense company to get RAPTOR 6×6 autonomous vehicle - The Defence Blog",
-      "summary": "UK defense company to get RAPTOR 6×6 autonomous vehicle The Defence Blog",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN28zOEt2OFRXUEZyN2pkZ2xJWl9GZE8wQXZJX2JhNHhrYVJqTy02bnBab0I1eWR4b1c0b01BVGpXZTlJczFvWk52U0NzaFVndDRQWno2RWRra0xXejgyN2tCeENFYmhSalE4Y3N3QWdKRTR6bnF3ZWZyOW1qOG42Tkdna0IzX0pH0gGOAUFVX3lxTFBGenlWSC1Pb3FnQTBKRHZIeVItdE9sOEhMNDl4VFZEajhxSllvRXl2SDFWVXJsNXkzQmt3REpaaW9UUWZPVDRVRDZxeWx4N18xZGhfbnJqMEV2T1hiZnR4MS1Fb1p6RVRzem5zaEJVSWVxMmF3eTVwbTJLaUY0a0l0Tmx6MXNPUFRNOFJqcnc?oc=5",
-      "published_at": "2026-12-25T08:18:19+00:00",
-      "publisher": "defence-blog.com",
-      "publisher_name": "The Defence Blog",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "autonomous vehicle"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "UK defense company to get RAPTOR 6×6 autonomous vehicle The Defence Blog",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "8f20565e03c661d570bf60f3",
-      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week? - CleanTechnica",
-      "summary": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week? CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTRuWTBRTUhyREthSDBsLXZSRGZVYmRjSG1ELUJYS0xBd1pBbWtWUDY5SFFnVmdGcW1OeFVrX2VvV2lwMVJwSmdJRHFSVjhPbnFiWmZvQUpEOXNCMGo4akVaQ2F3Q0pleTZXUjdfQ3diSE9jdmRySXQyeWloZGdaM296bWhJeWhkUWJNUXVxdDdGOWVwUnhVbE1neVVhMjdIUmFWWk9Hcw?oc=5",
-      "published_at": "2026-12-25T04:34:09+00:00",
-      "publisher": "cleantechnica.com",
-      "publisher_name": "CleanTechnica",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "TSLA",
-        "GOOGL",
-        "QCOM",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week? CleanTechnica",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear"
       }
     }
   ]
