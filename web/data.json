@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:52:38.818427+00:00",
+  "updated_at": "2027-01-01T03:53:59.041892+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 15
+        "items_matched": 14
       },
       {
         "name": "US BIS official policy search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 5
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -189,7 +189,7 @@
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 89
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -203,17 +203,233 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 20,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
     "candidates_this_run": 561,
-    "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 385,
-    "historical_records_before_pruning": 518,
+    "deduplicated_candidates": 177,
+    "unique_candidates_this_run": 384,
+    "historical_records_before_pruning": 520,
     "stale_candidates_ignored": 39,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "88967df8efd67b8e465e08f0",
+      "title": "FCC Grants Second Approval For An Orbital AI Data Center - Engadget",
+      "summary": "FCC Grants Second Approval For An Orbital AI Data Center Engadget",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEpPUmVVWmtMVnlpOWNQTkJoajVnUGFQc0xFempQQkprNF9XelNDNnl0V3EtQkpTekcwN1lyY1Z1bTh2TmFqTDM4Ulp0MGF1MjJCaWV4UVZmcEFWT3JWQ3RiREF2TUFNVkl1emxfMXU3c3ZRTERPWEZiNmpqMTBRRFdVMTM3MGt4NzQ4?oc=5",
+      "published_at": "2027-01-01T03:39:00+00:00",
+      "publisher": "engadget.com",
+      "publisher_name": "Engadget",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "FCC Grants Second Approval For An Orbital AI Data Center Engadget",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T03:53:59.041892+00:00"
+    },
+    {
+      "id": "56467ec72321279e7abcf754",
+      "title": "3 AI Infrastructure Stocks Riding South Korea’s Export Boom - Yahoo Finance",
+      "summary": "3 AI Infrastructure Stocks Riding South Korea’s Export Boom Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnRROFQ3MTNwZU5ON0hDZXdIY2RWeXFyQ0wzNmRaMlMybnY4Smx0ODFoQ0t4QzI0MUNiQk1SLUd1aVFOcGx1b0pnSFBFRUZrZHlpOEhUbjYydGtGT0dpOUpKOGpyUlZJa1BIYlBhcjhSeEhqcTBHNlhjS1FFRTJMNExBYXBqYjhxakowUWJDQkh2NHJiVnNTUWZ0YTZaUQ?oc=5",
+      "published_at": "2027-01-01T03:16:00+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "3 AI Infrastructure Stocks Riding South Korea’s Export Boom Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T03:53:59.041892+00:00"
+    },
+    {
+      "id": "afac25be3b89200e84a56533",
+      "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit - SiliconANGLE",
+      "summary": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw?oc=5",
+      "published_at": "2027-01-01T03:04:00+00:00",
+      "publisher": "siliconangle.com",
+      "publisher_name": "SiliconANGLE",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit SiliconANGLE",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T03:53:59.041892+00:00"
+    },
     {
       "id": "0943d651968c4b54127135b8",
       "title": "TSLA: Tesla Shows Off Optimus Gen 3 Humanoid Robot Demo - GuruFocus",
@@ -273,8 +489,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -343,8 +559,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -835,6 +1051,76 @@
       "detected_at": "2026-12-31T23:09:10.825861+00:00"
     },
     {
+      "id": "3880c43b2fa07f7c91be6f88",
+      "title": "Tesla Unveils Mass-Production Humanoid Robot \"Optimus Gen 3,\" Touts Autonomous Movement but Gives No Sales Timeline - BigGo Finance",
+      "summary": "Tesla Unveils Mass-Production Humanoid Robot \"Optimus Gen 3,\" Touts Autonomous Movement but Gives No Sales Timeline BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzdW0zTWhDWFlHa29PRjdkc3AwaVVtTEhRMmEtTDRScWZnZHVOOU1CWjdyWEtSb25MUUNZSEFfNHU2NVlKbnRDNjdfMGFkUWZ1RmE2VEdPNWU4clJzQm10eVdoZkRtZUtUMm56N203NkNuVDB2eUE?oc=5",
+      "published_at": "2026-12-31T20:25:00+00:00",
+      "publisher": "finance.biggo.com",
+      "publisher_name": "BigGo Finance",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "TSLA",
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Unveils Mass-Production Humanoid Robot \"Optimus Gen 3,\" Touts Autonomous Movement but Gives No Sales Timeline BigGo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T03:53:59.041892+00:00"
+    },
+    {
       "id": "f69b50da790e495512845976",
       "title": "'Why am I being penalized?': Residents voice AI data center traffic concerns - KTXS",
       "summary": "'Why am I being penalized?': Residents voice AI data center traffic concerns KTXS",
@@ -895,8 +1181,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -967,8 +1253,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -14102,6 +14388,66 @@
       }
     },
     {
+      "id": "f33a3dbec7ee1ed497cc0b06",
+      "title": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America - InsideEVs",
+      "summary": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tTkczdDl2ZnZKM1p1STN4MFNBUXZxOVBsYWFJRFpyLXBHS2x2XzVBOEwwWHM2Wl9DVmtUUlFLWS0wV1h3emI1dTNmRnd6ckUwUmVnS0pzY1REMTVKRVZTWGtSemVXQUpWNnRLV2ZiZm5oT201YVE?oc=5",
+      "published_at": "2026-12-29T18:41:00+00:00",
+      "publisher": "insideevs.com",
+      "publisher_name": "InsideEVs",
+      "source_type": "News discovery feed",
+      "source_feed": "Tesla and autonomous mobility company and market news",
+      "symbols": [
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 38,
+      "severity": "ROUTINE",
+      "direction": "negative",
+      "direction_basis": [
+        "Negative cues: expanded investigation or probe"
+      ],
+      "symbol_directions": {
+        "TSLA": "negative"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "regulatory_or_legal",
+          "matched_terms": [
+            "investigation"
+          ],
+          "weight": 30
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America InsideEVs",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "negative",
+        "impact_score_0_100": 38,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: regulatory_or_legal",
+          "Sentiment evidence: Negative cues: expanded investigation or probe",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T03:53:59.041892+00:00"
+    },
+    {
       "id": "acb59fcf790ca1b825923def",
       "title": "New Partnership Develops Brain-Controlled Humanoid Robot - Tomorrow’s World Today",
       "summary": "New Partnership Develops Brain-Controlled Humanoid Robot Tomorrow’s World Today",
@@ -21867,13 +22213,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -33342,313 +33688,6 @@
         ]
       },
       "detected_at": "2026-12-30T18:03:01.095178+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "bf04b023e54e2cc78ac5",
-      "title": "Rep. Hern Trims ASML Holding NV Holdings Again, Selling Up To $50,000 - Benzinga",
-      "summary": "Rep. Hern Trims ASML Holding NV Holdings Again, Selling Up To $50,000 &nbsp;&nbsp; Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGJRaG14OTFWY0RpRi1qdl95eVhTREJFRmlpSU1NOWphcE12VDFGN3loZEdtTEVRQ093SkF2ckktYnhwVGEyaHozYkdSNHRGTkE1SzJxQkRfUm9vcXhUekdGdWk1SGVWSTFRMDVWWDJLa0FvYmVwUkF1MjM3ekRyMk1FMXhBTHNqNjRHLW10WkszTUY4WkNKMFliX04xVE84SV9takhjNHktM0EycTdxSy1QWXVabFFpUGdJ?oc=5",
-      "published_at": "2026-12-24T15:45:17+00:00",
-      "publisher": "benzinga.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "ASML"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Rep. Hern Trims ASML Holding NV Holdings Again, Selling Up To $50,000 &nbsp;&nbsp; Benzinga",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "f4c243f17cc11c45d3a9797c",
-      "title": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock - The Business Journals",
-      "summary": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5",
-      "published_at": "2026-12-24T15:41:00+00:00",
-      "publisher": "bizjournals.com",
-      "publisher_name": "The Business Journals",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock The Business Journals",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "998b2d466dc804b79d41f017",
-      "title": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys - Tom's Hardware",
-      "summary": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys &nbsp;&nbsp; Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNUmRsbzFTdXlJOTJCQllhVGtzUmRFd0VkQVRpWDhUeU9fYVV5WE1tX2hldGZsbmVpX1VWTHRzXzFMVmxxblpMWWphbTVDMHNvUV9zRzdPZFpsb3kyRlBTV3I2bl9LV0hqdnQzVGs2VnV2ZVJZblVJZjFoOG9TU0hLYTdYeHJvVzkwUzVrS04wMXlwYUZibDFyNGEtZXR5M2tTcWJkUUNlR09tT1NRM1FWMEZ0bnBtaURydDI3Q3A2TzZPMi1XR2h0ZEJ6VDNXQjY2MEprSVZYaXk4a25FU2JNWWRWSW5ESExQNnh4SHFmelRsTTZYZGZIN2xuYWhtdFdUcFV0VUVfN3A2RVQ4QzNWeTVMVU4xcDZCbU1vOHk0OTJ0b0dWNGNFVUN5dTk?oc=5",
-      "published_at": "2026-12-24T14:30:00+00:00",
-      "publisher": "tomshardware.com",
-      "publisher_name": "Tom's Hardware",
-      "source_type": "News discovery feed",
-      "source_feed": "ASML company and market news",
-      "symbols": [
-        "AMAT",
-        "ASML",
-        "TSMC"
-      ],
-      "source_quality": "Industry media",
-      "source_quality_note": "Specialist semiconductor / technology publisher",
-      "impact_score": 15,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 40,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys Tom's Hardware",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 15,
-        "confidence_0_100": 40,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "AMAT": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "f70e09ca8be4c0ff49cea569",
-      "title": "Zoox is gearing up to catch Waymo in 2027 with robotaxis rolling out in San Francisco - The Business Journals",
-      "summary": "Zoox is gearing up to catch Waymo in 2027 with robotaxis rolling out in San Francisco The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0JfeFF1Q3V4cEZlYVlpRHFyYjVUN2hSMXNkOFg4YjEtclVXeGc3RXlPWmhPd0JXU21HUUd6QmFOdUwyQlpFcmtWN19acklYZFpxOG9lbW9zSnJnd09Sc3NScEJCUDIzN1VVdk1CRVctU09FVy1sbmF3QmlJMmRvaW11bUI4RW54cUEwZjNFQnAydnBwVWFLaVNYcUpRRUREVDd5TEV3?oc=5",
-      "published_at": "2026-12-24T14:12:00+00:00",
-      "publisher": "bizjournals.com",
-      "publisher_name": "The Business Journals",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Zoox is gearing up to catch Waymo in 2027 with robotaxis rolling out in San Francisco The Business Journals",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T18:22:55.400820+00:00",
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "882c246532b8c115fd685a2e",
-      "title": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work - IEEE Spectrum",
-      "summary": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work IEEE Spectrum",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IUDVmZDBZbWRTWHE2ZjNGZ2diMkt0VUYwbFpROG80RV9oRWlKMFBNXzE1ajNnbURKVzNvb0JXa3F3ZzJacXhLWFNyT3ZTXzF2ckt2aHVHbS16Q2NH?oc=5",
-      "published_at": "2026-12-24T14:02:23+00:00",
-      "publisher": "spectrum.ieee.org",
-      "publisher_name": "IEEE Spectrum",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work IEEE Spectrum",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
       "direction_basis": [
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
