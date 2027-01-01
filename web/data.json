@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:05:52.492869+00:00",
+  "updated_at": "2027-01-01T18:49:33.890176+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 9
+        "items_matched": 10
       },
       {
         "name": "ASML official-domain search",
@@ -114,12 +114,12 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 1
       },
       {
         "name": "FANUC company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "FANUC official-domain search",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Qualcomm official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 18
+        "items_matched": 17
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -203,17 +203,77 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 16,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 568,
-    "deduplicated_candidates": 186,
-    "unique_candidates_this_run": 382,
-    "historical_records_before_pruning": 516,
-    "stale_candidates_ignored": 41,
+    "candidates_this_run": 564,
+    "deduplicated_candidates": 185,
+    "unique_candidates_this_run": 379,
+    "historical_records_before_pruning": 518,
+    "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "99b751a4fc4cabb415afdaa2",
+      "title": "ASML Stock Price Prediction 2027-2028 | ASML Forecast - 24/7 Wall St.",
+      "summary": "ASML Stock Price Prediction 2027-2028 | ASML Forecast 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXA5ZXFlTTZrSDJuenpzRUpNaGxuSDhGTjJadGQxaDl1OGhKeFhTVHo3emxYeVJQUTJHT3BlSzRrX2FxU0M2Q2xSQlI3cUExV1lNZHhudjZSZ0VuSnNCTnJCOG5hQm1YeEFIUTdXdnFTelJnU2YwdWNEd2FNcFo2cC1PUm9qY055ei1PZ3p5TUxfdw?oc=5",
+      "published_at": "2027-01-01T16:04:57+00:00",
+      "publisher": "247wallst.com",
+      "publisher_name": "24/7 Wall St.",
+      "source_type": "News discovery feed",
+      "source_feed": "ASML company and market news",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ASML": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "forecast"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "ASML Stock Price Prediction 2027-2028 | ASML Forecast 24/7 Wall St.",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T18:49:33.890176+00:00"
+    },
     {
       "id": "57610ce03aea194e872d50bb",
       "title": "ESA Contracts NeuralAgent to Advance Technologies for Europe's Autonomous AI Infrastructure in Orbit - AFP.com",
@@ -275,8 +335,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -4343,6 +4403,78 @@
         ]
       },
       "detected_at": "2026-12-31T08:52:19.691882+00:00"
+    },
+    {
+      "id": "6547c0ef4111fd41c6648816",
+      "title": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center - Crude Oil Prices Today | OilPrice.com",
+      "summary": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYlg2ekdjMi1tc0VLblhtX2JaMzZrcWZEYjBSS0w0RlhmMEhuQXo2b0hvbzQ4LThMc2dpZk9KOXRZRmhGOU1JSGxrdmJqXzFDeHVoSHVobms1VUFzN044ZERIRWxmSzBsLUd0eElmZUJ1U2pZUEw5aENfZWl4T19XV0tRaFNxVzVEMi01bENJNzlzX1l5OEExeFBfNjhoSlg40gGmAUFVX3lxTFA4NGV2dG5wbGpmRVhDRm96UG5tNHI0R29RaDZfVEtYcFlUQ3JFX0FMaFhnWkJNRFNZc0ZTR2pfcjdxamZYZ1BRSTZWT3IxQ0xTbE1qNVpPaWxLU3NrQWZZazlxYkdLMzdSUVdmRlFISkVhT1hwaHVnSWpaRTFkWkhFRjVEOWJtM05NU2U2ZW5uLWQ0dW5helJ6a3JYX08wOVl0dHZlRUE?oc=5",
+      "published_at": "2026-12-31T06:55:00+00:00",
+      "publisher": "oilprice.com",
+      "publisher_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center Crude Oil Prices Today | OilPrice.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T18:49:33.890176+00:00"
     },
     {
       "id": "6f1fd9b375ecc4ba17891f81",
@@ -33885,121 +34017,6 @@
         "GOOGL": "unclear",
         "QCOM": "unclear",
         "005380.KS": "unclear"
-      }
-    },
-    {
-      "id": "7a1b059040a6e9b32237d86a",
-      "title": "Dreame-Backed Humanoid Robot Firm MagicLab Denies Sale Rumors, Says Financing on Track - BigGo Finance",
-      "summary": "Dreame-Backed Humanoid Robot Firm MagicLab Denies Sale Rumors, Says Financing on Track BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9faXRPX0NFSkxYVXBqMGx4ZWhPbXRrM0w0aUFSNERodldOQnMzZTJlTG92dUprdm5DZk5xdlBmc2otTWRZbHdoblplTzVyUHpKREdqVHdiZ21jWWFvSFFwbmJ4WTVOLVJua19XN0dTWGgwcE13anc?oc=5",
-      "published_at": "2026-12-25T03:25:00+00:00",
-      "publisher": "finance.biggo.com",
-      "publisher_name": "BigGo Finance",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Dreame-Backed Humanoid Robot Firm MagicLab Denies Sale Rumors, Says Financing on Track BigGo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T18:21:39.477677+00:00",
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "f24a2ffa1af467b711ed",
-      "title": "Will New China Export Rules Change Applied Materials Stock Narrative - Simply Wall St",
-      "summary": "Will New China Export Rules Change Applied Materials Stock Narrative &nbsp;&nbsp; Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX3had09rYXYwSjZ0TWQyQXc5OEVnUUFCM21qaFZSYXVyeW1nbE9SamhiZzMxVUJoclh4MU15UkRINXhQbWNjZVZfMWZQRDE5Y3EydWhGRnRZcC1CekRPcTFxbHh3bFQxazJOblp1c1ZoYWVvb0h4TzlmcUpRNmowNzVZSGcxMVVJWWc1clF5UWlRU19SNzBOUXpqM0lNRXVsM3VpY3VVeUhuckJSbFpLN19XV0F4VjBRWVNMREptWjdwUERmZEdzSmkyNHBnblE0ZmdhMTJmLUZLd9IB3wFBVV95cUxQVzJ4UnA0enlzZ0JYMVNTRHRseER2TWtJR1czMWN2SHBHSVhvSkIzY3RaczRvUUZSTkllZnRiWk9rZXJkSG1PZTFEbHowMGpEMlVnazdmXzF5QmJ6d2s5bHdqTlJEMWw1SkE4Y3dibVF1X1NXUnU4X0Jjcm9nTjdHd3NITmUwMmYwWGZOSXhERHZqWVhqcE81Zlg1aDRGbGtTVDN5aTFpbE02ZHdNYUhHT3ZKMEZjLUNzZm9pVGpXZkR2Z0VqMHFhdW5fR2tLQXQ0cmRDdHdoZzhIX3dHc0Uw?oc=5",
-      "published_at": "2026-12-25T03:12:20+00:00",
-      "publisher": "simplywall.st",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "Will New China Export Rules Change Applied Materials Stock Narrative &nbsp;&nbsp; Simply Wall St",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "AMAT": "unclear"
       }
     }
   ]
