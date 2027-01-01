@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:09:10.825861+00:00",
+  "updated_at": "2027-01-01T00:04:01.390510+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 2
       },
       {
         "name": "Applied Materials official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 19
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 17
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -203,17 +203,89 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 19,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 565,
-    "deduplicated_candidates": 174,
-    "unique_candidates_this_run": 391,
-    "historical_records_before_pruning": 519,
+    "candidates_this_run": 563,
+    "deduplicated_candidates": 176,
+    "unique_candidates_this_run": 387,
+    "historical_records_before_pruning": 518,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "4ccd97d969b54e63e221fd0c",
+      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? - Yahoo Finance",
+      "summary": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjZxelJhUTVxSkZfZFFQOTJ3WW5hc1pNOVZMdVhUbUtVRElheXpEb1JCS3E4dWN2WXdBVThwZlJyNE05emRBalNOTnFXclVYLUxiN2YwNTBkMFhnMnh2VzJ6YkdOUThJNGFPMHFqc1JRMzRGRk5KZkdHU011LUZpSEZ3V1VqaC15S29uVlFRWENvM2RiUnJPYkN1cHk?oc=5",
+      "published_at": "2026-12-31T23:13:31+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T00:04:01.390510+00:00"
+    },
     {
       "id": "1ad8b9fd47a83471961f1df4",
       "title": "Unpopular Prediction: Autonomous Driving Will Be the Next Business That Tesla Abandons - autoevolution",
@@ -269,8 +341,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -479,8 +551,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -1497,8 +1569,8 @@
         ],
         "interpretation": [
           "Matched screening categories: regulatory_or_legal",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -2633,6 +2705,66 @@
         ]
       },
       "detected_at": "2026-12-31T06:25:12.578736+00:00"
+    },
+    {
+      "id": "fe372a92d28cc2c8167de094",
+      "title": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) - Yahoo Finance Singapore",
+      "summary": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BRzVpWF9hVjdRVXhZbU5MVWRjUTI3RnpTYU9jMU5pVG9WNzlSaE9wVlppeVFlX1NMTE1BSjh1cWZoUkxUbnhhb2xqMU1qLWF3Y3d0VA?oc=5",
+      "published_at": "2026-12-31T04:56:36+00:00",
+      "publisher": "sg.finance.yahoo.com",
+      "publisher_name": "Yahoo Finance Singapore",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "VWCE": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing (VHYD.L) Yahoo Finance Singapore",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T00:04:01.390510+00:00"
     },
     {
       "id": "acbfa67eed5feee5b7294115",
@@ -10064,8 +10196,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -11572,7 +11704,7 @@
     {
       "id": "6798c074148d11a91ca4cce1",
       "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi - Stocktwits",
-      "summary": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi Stocktwits",
+      "summary": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT2JLTE1MVU9OcVA5UjZEUkIzcG1POTZfYS1IVkhOUjdMaExDYVNwWWl0RUJQb3pKdklhZG9JOHpuZFRXdHAtV3ZGajZhelp4ekhxOVR3VVF5Z1FxWFdyU082eUNOMy1HQ05CT2NhM1VnY3BJUXp4Ym5EVDJycWV5UlUwLTVZNTd4ZWVQNXBhajdCTzhYemVCT2I2S2NkbjJMR1hXbHYzU1hubEpYenlrbXg3MXBPdkw2ZDhYSVIwS0dQUHJwZV9uVmNxLUtxMWR6NktUWFhmMlJMZWJiS0ozaHUwV3ZZQXM?oc=5",
       "published_at": "2026-12-30T02:26:00+00:00",
       "publisher": "stocktwits.com",
@@ -11580,10 +11712,10 @@
       "source_type": "Autonomous mobility discovery feed",
       "source_feed": "Robotaxi and autonomous mobility",
       "symbols": [
-        "TSLA",
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS"
+        "TSLA"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -27930,6 +28062,66 @@
       }
     },
     {
+      "id": "b122ecff46654e8475852d23",
+      "title": "Vanguard Funds PLC - Vanguard FTSE All-World Ex-U.S. UCITS ETF USD Acc (VXUS.L) - Yahoo Finance Singapore",
+      "summary": "Vanguard Funds PLC - Vanguard FTSE All-World Ex-U.S. UCITS ETF USD Acc (VXUS.L) Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80bzlxTGVpaG5GMHplR3NfcDR1bXNaVjlTWEY0OFhIVWlJZjVBLVpvZDdJcUttUzlTN3c3WTF0eHhHdXZBaUtQMXdOTmtKVjAxenBPMQ?oc=5",
+      "published_at": "2026-12-27T00:23:50+00:00",
+      "publisher": "sg.finance.yahoo.com",
+      "publisher_name": "Yahoo Finance Singapore",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "VWCE": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Vanguard Funds PLC - Vanguard FTSE All-World Ex-U.S. UCITS ETF USD Acc (VXUS.L) Yahoo Finance Singapore",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T00:04:01.390510+00:00"
+    },
+    {
       "id": "716c1dd5d338b663b9f2fc32",
       "title": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says - Electric Vehicles",
       "summary": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says eletric-vehicles.com",
@@ -33391,181 +33583,6 @@
       ],
       "symbol_directions": {
         "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "29fbb572c78468b547889739",
-      "title": "Vanguard FTSE All-World UCITS ETF (VWRL.AS) stock price, news, quote and history - Yahoo Finance UK",
-      "summary": "Vanguard FTSE All-World UCITS ETF (VWRL.AS) stock price, news, quote and history Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZR0F6QzBQaDBzOHJzZkNXNWx1M3Y2TXcyUE1UUHlGenFtRjBYYmlyVFY3Wlp3VDlmdHlSWW1aYkNzSDluZktFVmljME9hRjJxbnJ0aXdn?oc=5",
-      "published_at": "2026-12-24T13:00:28+00:00",
-      "publisher": "uk.finance.yahoo.com",
-      "publisher_name": "Yahoo Finance UK",
-      "source_type": "News discovery feed",
-      "source_feed": "VWCE and Vanguard fund news",
-      "symbols": [
-        "VWCE"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "fund_or_index",
-          "matched_terms": [
-            "ftse all-world"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Vanguard FTSE All-World UCITS ETF (VWRL.AS) stock price, news, quote and history Yahoo Finance UK",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: VWCE"
-        ],
-        "interpretation": [
-          "Matched screening categories: fund_or_index",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-27T06:51:22.607646+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "VWCE": "unclear"
-      }
-    },
-    {
-      "id": "0c4d60b2791222905bf13489",
-      "title": "China’s humanoid robot makers pivot from entertainment to manufacturing - South China Morning Post",
-      "summary": "China’s humanoid robot makers pivot from entertainment to manufacturing South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkF2WWV6Sm1JY0FkY3RtcXZPS3FsZ3dwX2xMd3FDb2didUdHZjdZWnFGb21wcFRsaElHV0JrRTBWbFRic1FQM25weVpCcUdzWWxRNGFGd21aZ1hPb2NGLVlfYXBvc0M0Rmo5dmFZclJEVW9mbnBsUTctZXVRNHdhQjZxYlhFZjc5OFFpdFlCXzVmZmNTaWdsb1doa3dDbTM2ZUxPM3gtZWxYdy1oOF9yQzh3WXhvaDF6NGdVeHFnYzdibEYtXzBidUcwcVM1ZlFLWHZxT9IB1AFBVV95cUxQTllCOW05V0dtVTdtSW5idkdLX3Jsd2wxLXd4U3dKQzdPbVFuOUtab0NOd256QUdTd29UMXRwaXBDV0pLSnRfdzM0a0VnT0JwTDZQVEJZRi1MYkZSQ29EdDhHUzBqaWItTmY5NVVLTzJqSkRWRXBYVzJxQzM2R2JNX0s5RGxIRnduNnlhTjQ3WnY0STJWSHdWZVpVQXFfWVB6VWdMLUREeVd1TTE4ZjcyUDRzb3ZLbW5PTnZYN3BKTmJDOXc4bkFyWERMMU01dml3Yy1NYQ?oc=5",
-      "published_at": "2026-12-24T13:00:08+00:00",
-      "publisher": "scmp.com",
-      "publisher_name": "South China Morning Post",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "China’s humanoid robot makers pivot from entertainment to manufacturing South China Morning Post",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "0ec472002ecefe04f245",
-      "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion ... - eeNews Europe",
-      "summary": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion ... &nbsp;&nbsp; eeNews Europe",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS21lcU10MkdDRFVWakx1UG4wbUVBVF9HM1VJWEpzQk95RXBLNnp2cFJfRzdxdU5PcnRBQXFoUGg3d0Frdm16XzFnQmZycUVXQmc5RWEtMHJiMVdPVi1SRENaTVcwdU9GcnlGclhUWkNmdF9Xbmt6RUFiV09XWHM4SUFOVnBCRDR1ZDdnS1ZVRDVQTVVtNlE?oc=5",
-      "published_at": "2026-12-24T12:52:38+00:00",
-      "publisher": "eenewseurope.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion ... &nbsp;&nbsp; eeNews Europe",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
       }
     }
   ]
