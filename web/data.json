@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:06:26.191734+00:00",
+  "updated_at": "2027-01-01T23:37:21.884334+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 10
+        "items_matched": 9
       },
       {
         "name": "ASML official-domain search",
@@ -203,13 +203,13 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 561,
-    "deduplicated_candidates": 183,
+    "candidates_this_run": 560,
+    "deduplicated_candidates": 182,
     "unique_candidates_this_run": 378,
-    "historical_records_before_pruning": 518,
+    "historical_records_before_pruning": 517,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
@@ -18740,8 +18740,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
