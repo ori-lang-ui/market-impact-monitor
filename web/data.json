@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:13:56.752853+00:00",
+  "updated_at": "2027-01-01T22:07:32.812654+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -114,7 +114,7 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "FANUC company and market news",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 16
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -203,13 +203,13 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 567,
+    "candidates_this_run": 566,
     "deduplicated_candidates": 183,
-    "unique_candidates_this_run": 384,
-    "historical_records_before_pruning": 517,
+    "unique_candidates_this_run": 383,
+    "historical_records_before_pruning": 518,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
@@ -603,8 +603,8 @@
         ],
         "interpretation": [
           "Matched screening categories: fund_or_index",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -5808,8 +5808,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -13158,7 +13158,7 @@
     {
       "id": "cd4f3b7aba2d4ee278edcb2c",
       "title": "5 AI Infrastructure Stocks With Massive Upside in 2027 - Nasdaq",
-      "summary": "5 AI Infrastructure Stocks With Massive Upside in 2027 Nasdaq",
+      "summary": "5 AI Infrastructure Stocks With Massive Upside in 2027 Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQU40X2lTMzF0bzJZYUdIZXBRd2lQQXJ2dF9vVWoxWWNnSG5aWW94S2ZPRXgxYm1tQjE1SlhzNExiN1pXcklMTUlYaWF0dVVwWi0wbWQyRndvQ1dGWW5MTFROSHhwN1dkSks0bUR3NlFZRTF5Z2pWbkJKUVVUMkdSM2RrX0g?oc=5",
       "published_at": "2026-12-30T07:20:00+00:00",
       "publisher": "nasdaq.com",
@@ -13166,13 +13166,13 @@
       "source_type": "AI industry discovery feed",
       "source_feed": "AI infrastructure and accelerator demand",
       "symbols": [
-        "NVDA",
-        "GOOGL",
+        "AMAT",
         "AMZN",
-        "QCOM",
         "ASML",
-        "TSMC",
-        "AMAT"
+        "GOOGL",
+        "NVDA",
+        "QCOM",
+        "TSMC"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -16148,7 +16148,7 @@
     {
       "id": "b1765b6c82596773b696dbdb",
       "title": "UK Faces A Dilemma: The Country Wants Autonomous Driving, But the Roads Are No Longer Up To It - Auto Spies",
-      "summary": "UK Faces A Dilemma: The Country Wants Autonomous Driving, But the Roads Are No Longer Up To It Auto Spies",
+      "summary": "UK Faces A Dilemma: The Country Wants Autonomous Driving, But the Roads Are No Longer Up To It AutoSpies.com",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPclJ1LVY1VEdxVTdPRkdjVlRjYUdqQjlpNTA1cmN4cWtqNWlTdkFfbm05MDdfUFhmTVlQWUdQNkNrVG8yQllWSXNmMWl6ZWJzMmRQT1ZIeXpVYlVLWmwyRmhJdmhiYnZyYmJ1Vl9WM1FMWE9DWHh1MGQ1cTAtNk94ZWpHTk1SakgtYnFhdzR5V1BhaUZ2WDRWeEsyemFZejVRMGs5RHQ1QzIzOWZSN1BQdlpKRmlnTUttSGgwSkw1c0dySml5Y2M4THp6UQ?oc=5",
       "published_at": "2026-12-29T20:49:09+00:00",
       "publisher": "autospies.com",
@@ -16156,9 +16156,9 @@
       "source_type": "Autonomous mobility discovery feed",
       "source_feed": "Robotaxi and autonomous mobility",
       "symbols": [
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS",
         "TSLA"
       ],
       "source_quality": "Unverified",
