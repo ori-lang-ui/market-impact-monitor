@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:03:31.599589+00:00",
+  "updated_at": "2027-01-01T02:52:38.818427+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Applied Materials official-domain search",
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -114,7 +114,7 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "FANUC company and market news",
@@ -184,12 +184,12 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 1
       },
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 90
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -199,21 +199,161 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 88
       }
     ],
     "errors": [],
-    "new_events_this_run": 14,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 564,
+    "candidates_this_run": 561,
     "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 388,
-    "historical_records_before_pruning": 514,
-    "stale_candidates_ignored": 42,
+    "unique_candidates_this_run": 385,
+    "historical_records_before_pruning": 518,
+    "stale_candidates_ignored": 39,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "0943d651968c4b54127135b8",
+      "title": "TSLA: Tesla Shows Off Optimus Gen 3 Humanoid Robot Demo - GuruFocus",
+      "summary": "TSLA: Tesla Shows Off Optimus Gen 3 Humanoid Robot Demo GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQam5DSTJvRWtSTlZ5Q1p1LWo3N1dMbElSUzBDY3N4QnN5NnZKWVU2VExQcngxZzlwY3hUbi0tcFM2QXpjeHE0Sk92VzdDdlVlOTZYY0dJVW5HeHlKYjRRaTRtQjR6dmxkemczaDdDdVptdjhYQnAxNWRGWjdYdWxmQTVHZ1dJTUNyVHdGSngxNklDZVJqMGpZTA?oc=5",
+      "published_at": "2027-01-01T02:04:07+00:00",
+      "publisher": "gurufocus.com",
+      "publisher_name": "GuruFocus",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "TSLA",
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "TSLA: Tesla Shows Off Optimus Gen 3 Humanoid Robot Demo GuruFocus",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T02:52:38.818427+00:00"
+    },
+    {
+      "id": "1afc3a2302e266cfbc0df199",
+      "title": "TSLA: Tesla Unveils Optimus Gen 3 Humanoid Robot Demo - GuruFocus",
+      "summary": "TSLA: Tesla Unveils Optimus Gen 3 Humanoid Robot Demo GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaE5USnFJOEY3QndSZmsxMlVrTU9KNWdDeldfSXF2bDNESENyaUNNN2oyR3psMFgzLU1UVGNzallJX0pSa1RLMngxNzlXRk94WElDUnp3cmJESzN3MVVBdkJLek13NXRIS0VNNElnVkw1MUF4VjNzdzJ0ck5UNmJPTXZMQnpLbzVWS1lkVjNUNEYtZnpQSXc?oc=5",
+      "published_at": "2027-01-01T02:04:06+00:00",
+      "publisher": "gurufocus.com",
+      "publisher_name": "GuruFocus",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "TSLA",
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "TSLA: Tesla Unveils Optimus Gen 3 Humanoid Robot Demo GuruFocus",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T02:52:38.818427+00:00"
+    },
     {
       "id": "ac139c0dbb5e3324aa42e61f",
       "title": "Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years - TradingView",
@@ -693,6 +833,150 @@
         ]
       },
       "detected_at": "2026-12-31T23:09:10.825861+00:00"
+    },
+    {
+      "id": "f69b50da790e495512845976",
+      "title": "'Why am I being penalized?': Residents voice AI data center traffic concerns - KTXS",
+      "summary": "'Why am I being penalized?': Residents voice AI data center traffic concerns KTXS",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXFnUWpscVBNdmhKcDdIX3VxU3FuUVBFRnRvSjJ6TGRCQ2czY1NvR2dLbTk4N01haUp6VXhGSXpkRVJ2bkpnLXFyb0U0ZEp0WWJlMmo4cnBIZHo1S210TTJrc194REZrNmJXLV9iVnZEQkRJclhwTjBXdk82T1QxYzdzN1JNWUY1Uy1KdTQxV2d1ZTZ0MHpkMldlSzVydkszM3p6MWRJWXVZdzVaLUZGeVEtWWhWdzE3dW1VVWtR?oc=5",
+      "published_at": "2026-12-31T19:35:51+00:00",
+      "publisher": "ktxs.com",
+      "publisher_name": "KTXS",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "'Why am I being penalized?': Residents voice AI data center traffic concerns KTXS",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T02:52:38.818427+00:00"
+    },
+    {
+      "id": "88d362fe5f956d6b0e542b28",
+      "title": "MDCs accelerate AI infrastructure deployment - Data Centre Solutions",
+      "summary": "MDCs accelerate AI infrastructure deployment Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3huN1M2S2RqMXBJb1lHRWRGQ3hzU2MzeEhpSlhNN0d4UmVCdEtPR3Q2cHRTdGk0WF9PRTNvczJVUEN2b3p4Qy0zcEYzcXRQRFd5aDJ5UWx5NEdJTHNFOXNhR3V1YWc3YkpZX0VLUjd5Y3FmSjNfZXNPSVdwNUFQeEpwZ0txWWZveXpIRXBn?oc=5",
+      "published_at": "2026-12-31T18:10:08+00:00",
+      "publisher": "datacentre.solutions",
+      "publisher_name": "Data Centre Solutions",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "MDCs accelerate AI infrastructure deployment Data Centre Solutions",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T02:52:38.818427+00:00"
     },
     {
       "id": "72d6644e39d29506a7cea54e",
@@ -33375,249 +33659,6 @@
         "TER": "unclear",
         "005380.KS": "unclear",
         "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "7556bb1988fe254286e793ab",
-      "title": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber — But There's a Big Problem Standing in the Way - Tesla - Benzinga",
-      "summary": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber — But There's a Big Problem Standing in the Way - Tesla Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdGZ5VW9wa3p2QkdjdGxRRlU5TDZrNERHbWpoMlNpSHZ2ZlQ2UmVJRDRfWmFPTDF2czBTM0cxMXBEb2pPWS1LMGVwR2ZGc2JpM1JtMXJYOTRQWHhHMW56dTVRTjFNRm14WXM0bzF5bUpZRWl4U04xSFhtQ3k4VXk5ell2dlgwbDlORXNTMmhqdVVaYThOaHZfeUpiWGFCTkFJS1A0ZVpFY1oydnFIRnFKLXdFMlMxQmp6bG8xLXgxYmZnTXJXeFRvOHZfR1l2VmJ5TWRqM0dlVVZiVHVidy1lNjk1QWpxWkpuTW4yQVEyak5kaHU1WFZKQmZR?oc=5",
-      "published_at": "2026-12-24T14:00:08+00:00",
-      "publisher": "benzinga.com",
-      "publisher_name": "Benzinga",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "TSLA",
-        "QCOM",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber — But There's a Big Problem Standing in the Way - Tesla Benzinga",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, TSLA, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T18:26:56.986974+00:00",
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "TSLA": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear"
-      }
-    },
-    {
-      "id": "57349275244e4df5e066",
-      "title": "TSMC Is 28% Below Its High. A Vice President and Another Executive’s Spouse Just Bought $171,000 of Stock - Yahoo Finance",
-      "summary": "TSMC Is 28% Below Its High. A Vice President and Another Executive’s Spouse Just Bought $171,000 of Stock &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjlXeFFLbzJMRlFveFJxR01vRTI3Tk9vTkpuWDFOUnUtYll4TFBDTkJWM3VZd2JaRkRqUUlYa3A2NWZvQl8xUXN1MlJKdUJjVHR5MHFFeGMxTjYyQWNTQ3UtUjFwVktsZGY4bmZYdXhXaXFKdzZ4T0JVUEdrZTEyamktSlRwN180ODdVVzdKcE9Odw?oc=5",
-      "published_at": "2026-12-24T13:44:12+00:00",
-      "publisher": "finance.yahoo.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "TSMC"
-      ],
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "TSMC Is 28% Below Its High. A Vice President and Another Executive’s Spouse Just Bought $171,000 of Stock &nbsp;&nbsp; Yahoo Finance",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "5b8ece8d29d2239b19b93852",
-      "title": "Vanguard FTSE All-World UCITS ETF USD Accumulation (VWRA.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "summary": "Vanguard FTSE All-World UCITS ETF USD Accumulation (VWRA.L) Stock Price, News, Quote & History Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wYVpFVUNkLURKb1RETXlZZ29XNGx6MEphQXA3NGVobWctdFRqLTVzMUNMbElORXkxUnh5TzJZcUhtOWs2SFEwUDFwcTFJNFR6SldvVA?oc=5",
-      "published_at": "2026-12-24T13:43:43+00:00",
-      "publisher": "ca.finance.yahoo.com",
-      "publisher_name": "Yahoo! Finance Canada",
-      "source_type": "News discovery feed",
-      "source_feed": "VWCE and Vanguard fund news",
-      "symbols": [
-        "VWCE"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "fund_or_index",
-          "matched_terms": [
-            "ftse all-world"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Vanguard FTSE All-World UCITS ETF USD Accumulation (VWRA.L) Stock Price, News, Quote & History Yahoo! Finance Canada",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: VWCE"
-        ],
-        "interpretation": [
-          "Matched screening categories: fund_or_index",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-26T17:59:38.725605+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "VWCE": "unclear"
-      }
-    },
-    {
-      "id": "964b1274695b19b4b41b6a76",
-      "title": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 - The Motley Fool",
-      "summary": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU1kWnBHNlo2TVdxMXNmWjB4c3NPMW5tazl5a3ZWYWFtbjgteS1HWjYxZG9OV0JTOXhkeUZCbVFjZTJvVTNNd2E0c0lDbGxVUTlZSVJ4SDYxeVdHOEZlVTA3Y2lzdmJ4RzhwdF9qeW1qVVVvN3FuMzFqVnhWNG1wX2JZMHpublFha25NZ0xWMmNBUm1ELThMVTBwaGJPMkk4bnJnQ2R3bzZGdTVsQjFQNEFMQm1ialBzOVA4bnd1Z2Y?oc=5",
-      "published_at": "2026-12-24T13:29:02+00:00",
-      "publisher": "fool.com",
-      "publisher_name": "The Motley Fool",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai infrastructure"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 The Motley Fool",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
       }
     }
   ]
