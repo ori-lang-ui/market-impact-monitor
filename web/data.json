@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:57:56.826404+00:00",
+  "updated_at": "2027-01-01T05:56:09.778096+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 13
+        "items_matched": 14
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 4
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -114,7 +114,7 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "FANUC company and market news",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 4
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 18
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -179,12 +179,12 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 19
+        "items_matched": 18
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 4
+        "items_matched": 3
       },
       {
         "name": "AI infrastructure and accelerator demand",
@@ -199,21 +199,161 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 88
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
+    "new_events_this_run": 20,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 568,
-    "deduplicated_candidates": 179,
-    "unique_candidates_this_run": 389,
-    "historical_records_before_pruning": 517,
-    "stale_candidates_ignored": 44,
+    "candidates_this_run": 564,
+    "deduplicated_candidates": 177,
+    "unique_candidates_this_run": 387,
+    "historical_records_before_pruning": 520,
+    "stale_candidates_ignored": 43,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "b54ac0be78f88e3949a398b0",
+      "title": "Elon Musk Shows Off Tesla’s Optimus Gen 3 Humanoid Robot Playing Soccer, Carrying Couches — ‘Not Canned D - Benzinga",
+      "summary": "Elon Musk Shows Off Tesla’s Optimus Gen 3 Humanoid Robot Playing Soccer, Carrying Couches — ‘Not Canned D Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeEFtek84SVRkVnA5TS1DR0w0bHpqaEJzMXZ1eEt2OWZER0ZZa0xleUNtMWE0aXkzdkdRb3d5bWNoRG0yTVB2VDhkVlBfNzBHMERwWXNIR25PdnVlaC1QV3FjaUtVMGtTVC1zcFFrWHpXOGZWM1ZNNjBGb1ZTM3NhN0RKSXpVd1RNYVZvamhIRjFqM2F3MUlTaG9MWVRBMVZxYVBiUEVQZG1UQXFzTGYtMVZPWUR1dUJqUGZFMTQ5YUZrY2lpei1mUDZha2xMTDBVVUFhdm04SmhyWUZRSHpUdDFUNUVXV1FsamgwSU93UFNlbjZYemxUTGppTEJtS2hT?oc=5",
+      "published_at": "2027-01-01T05:51:19+00:00",
+      "publisher": "benzinga.com",
+      "publisher_name": "Benzinga",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "TSLA",
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Elon Musk Shows Off Tesla’s Optimus Gen 3 Humanoid Robot Playing Soccer, Carrying Couches — ‘Not Canned D Benzinga",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T05:56:09.778096+00:00"
+    },
+    {
+      "id": "399cfa5cf49320367b570d79",
+      "title": "Tesla Unveils Optimus 3rd Generation Humanoid Robot - 조선일보",
+      "summary": "Tesla Unveils Optimus 3rd Generation Humanoid Robot 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVliekFBRUY2OHZSemdqRFpTb3pTWUg0aVM0dHJZcUstSXpTYUpyYXpWdUZrUEhGQlRHaWJCd3JmeWY0dUY2SGM1UHN2UGUtU0hVTGp2MXhMb3ZQVFhQUzl5V1lZSm1wRjBHNVNjeTd2ODI4R1lGSGhPU056dk9wQmZmOFpZSEpZ?oc=5",
+      "published_at": "2027-01-01T04:41:25+00:00",
+      "publisher": "chosun.com",
+      "publisher_name": "조선일보",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "TSLA",
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla Unveils Optimus 3rd Generation Humanoid Robot 조선일보",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T05:56:09.778096+00:00"
+    },
     {
       "id": "88967df8efd67b8e465e08f0",
       "title": "FCC Grants Second Approval For An Orbital AI Data Center - Engadget",
@@ -485,8 +625,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -8886,6 +9026,66 @@
       "symbol_directions": {
         "005380.KS": "unclear"
       }
+    },
+    {
+      "id": "de70cc7412ec826d538af884",
+      "title": "Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC - TIKR.com",
+      "summary": "Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUR3UVFVM3IyZi1nRXVoOThaZ0JnVGJxUF9QWG9XU1Zvc2pZcjVGUlBQZEZwRTFHckVPdlc0UGI0SHIzWm5pcGlEZ25qWXl2Wl9NcnNiMlZkLXBzdGhzaFBNemxydVRDcmxEM2Y3bkl0cVM4NjlrQUtqaTJqSjBWbWFyb2oxTzJCVzd4cEFGcjVOQ3pNZzk2c3I4aTJodzVER3NRNXRZWjNCckxsVGs2OFVFRzM3RGFVSU1mWjRTVE5GaFl3aTBuN1BObw?oc=5",
+      "published_at": "2026-12-30T12:03:50+00:00",
+      "publisher": "tikr.com",
+      "publisher_name": "TIKR.com",
+      "source_type": "News discovery feed",
+      "source_feed": "TSMC company and market news",
+      "symbols": [
+        "TSMC"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "positive",
+      "direction_basis": [
+        "Positive cues: financial metric improves"
+      ],
+      "symbol_directions": {
+        "TSMC": "positive"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "orders_and_demand",
+          "matched_terms": [
+            "orders"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC TIKR.com",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "positive",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSMC"
+        ],
+        "interpretation": [
+          "Matched screening categories: orders_and_demand",
+          "Sentiment evidence: Positive cues: financial metric improves",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T05:56:09.778096+00:00"
     },
     {
       "id": "df83d80afa162e2231ecdf6f",
@@ -19837,10 +20037,10 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
+        "005380.KS": "unclear",
         "GOOGL": "unclear",
-        "TSLA": "unclear",
         "QCOM": "unclear",
-        "005380.KS": "unclear"
+        "TSLA": "unclear"
       }
     },
     {
@@ -31362,6 +31562,76 @@
       }
     },
     {
+      "id": "96b613046a3540d0a1d8965b",
+      "title": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor - Tech Times",
+      "summary": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUcwcmNHUTZxVUc0NHZsWWc2UHRSRkJybjZpcU1aaFRJSGxCX2J3ZHpGcmZhbHg3OEw1X1o5LUhqLUFKX2ZncE1uZ2FmNDFEVzRvc2JFWlpmWm14Y2hFaFVNakR1aXRVbVNUeVFaWmw3ZVpKOGM5ZXN2cjFNWE9mTzJ6SUJjOTRvSWpab2ZrQk1KWEk4UzJsR1NOQWN3VTdDVDBidWpPNnU4V3RwUExGR1M3WFQ2WEJxMkpCZjM3TQ?oc=5",
+      "published_at": "2026-12-25T11:07:02+00:00",
+      "publisher": "techtimes.com",
+      "publisher_name": "Tech Times",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor Tech Times",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T05:56:09.778096+00:00"
+    },
+    {
       "id": "570a6db67f143c4cd7273c1f",
       "title": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is. - RIA - Real Investment Advice",
       "summary": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is. - RIA Real Investment Advice",
@@ -33421,279 +33691,6 @@
         "TER": "unclear",
         "005380.KS": "unclear",
         "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "80dc47488f2650977fcb4d74",
-      "title": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing - Futurism",
-      "summary": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing Futurism",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWElTOGIyS0tBcGl0SjVtd1E2Y3FGTXZPTFVaWm9KVTdHUWpYVDdCRjdZTkhsazN5MFZYX0RRMFdJMS1vUmdoZWRHNGMtdmdYamU5T2o3WGdtRjNEc3JlNjQyT20xcUN4SkpleGVtcUJUbmQyNFdHR2N2RFpSQ3VmVQ?oc=5",
-      "published_at": "2026-12-24T16:56:15+00:00",
-      "publisher": "futurism.com",
-      "publisher_name": "Futurism",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "TSLA",
-        "GOOGL",
-        "QCOM",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing Futurism",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear"
-      }
-    },
-    {
-      "id": "259ce751d2f65573ba6d14c0",
-      "title": "Renesas will develop humanoid robot chips with Japanese startup Atom - The Next Web",
-      "summary": "Renesas will develop humanoid robot chips with Japanese startup Atom The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBONTYyTkJ4dzFRTXVPM1B3ZnB0V0U0NWthbFJuVGNrR2Q3ejFqNzg5NGh4WlFaemFnOGNPdTZXRjM2V2NpeUw5TlRpTXZ1YVdieElpTjZzSEdMY2dFa1RrbWFxZG9Yc2NjcFE5dzFEcGR3b2c?oc=5",
-      "published_at": "2026-12-24T16:52:14+00:00",
-      "publisher": "thenextweb.com",
-      "publisher_name": "The Next Web",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Renesas will develop humanoid robot chips with Japanese startup Atom The Next Web",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "13c977d3665c0b0ed32ef31d",
-      "title": "U.S. chip export restrictions raise uncertainty for global supply chains: expert - 巴士的報",
-      "summary": "U.S. chip export restrictions raise uncertainty for global supply chains: expert 巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONGUtUU9fWF9INGJscmFzMExXci1Iay1BQ3VQMDJaWmxMQ2dYRm1od1pTWnI3Qm01NlZmWHhENkVhS1MyMXBRZzQ1OUdmUTBJaDlZS3U0UDVlalFiX0o1bFNIdGVGTnlKTU9ubnYtdjQteVdieTZQSTZHTHhZS05wMm9iYWU2T2pUd1Jzc25jX2JfOFBKOWx4aWgwSjdSNUU0TTE4YjBTVm52UDR0djRETEJ0ZWc5Q29BdnN1SXBwZFBJMlpFNDF1ZHRR?oc=5",
-      "published_at": "2026-12-24T16:52:00+00:00",
-      "publisher": "bastillepost.com",
-      "publisher_name": "巴士的報",
-      "source_type": "Policy and regulatory discovery",
-      "source_feed": "Semiconductor export controls and regulation",
-      "symbols": [
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 50,
-      "severity": "ROUTINE",
-      "direction": "negative",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "geopolitical_or_export_control",
-          "matched_terms": [
-            "export restriction"
-          ],
-          "weight": 42
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "U.S. chip export restrictions raise uncertainty for global supply chains: expert 巴士的報",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "negative",
-        "impact_score_0_100": 50,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: geopolitical_or_export_control",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: Negative cues: export restrictions"
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T15:41:36.826173+00:00",
-      "direction_basis": [
-        "Negative cues: export restrictions"
-      ],
-      "symbol_directions": {
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "fc36ad7685ba9a4c949d5272",
-      "title": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year - Yahoo Finance",
-      "summary": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEZ2RVBRMHhjeEJSdTB6bUphUzdTdHVDZHdHS0NqX2l6ZFpjcm9OeTJaandMUzZjLVNJQXdTTVF2NW53VzJkS0c2UmlUUUFwaVE1S0hhRmFWaDZKNVV2RERlcHBEOTBQWENRbDJhVlB0a0F1eXFSWlA5eE9SSkI4UzczenpJOU44YnpsVko3aW9mRWJPbXl1d3VRZGgzbXFkT3ZzTmhEN28?oc=5",
-      "published_at": "2026-12-24T16:31:48+00:00",
-      "publisher": "finance.yahoo.com",
-      "publisher_name": "Yahoo Finance",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "TSLA",
-        "GOOGL",
-        "QCOM",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 44,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "autonomous vehicle"
-          ],
-          "weight": 22
-        },
-        {
-          "category": "corporate_transaction",
-          "matched_terms": [
-            "merger"
-          ],
-          "weight": 28
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year Yahoo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 44,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility, corporate_transaction",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear"
       }
     }
   ]
