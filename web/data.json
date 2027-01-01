@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:04:01.390510+00:00",
+  "updated_at": "2027-01-01T01:00:34.260638+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -9,7 +9,7 @@
       {
         "name": "ASML company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "ASML official-domain search",
@@ -29,7 +29,7 @@
       {
         "name": "Applied Materials company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "Applied Materials official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -184,12 +184,12 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 3
+        "items_matched": 4
       },
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 90
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -203,17 +203,77 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 563,
+    "candidates_this_run": 568,
     "deduplicated_candidates": 176,
-    "unique_candidates_this_run": 387,
-    "historical_records_before_pruning": 518,
-    "stale_candidates_ignored": 41,
+    "unique_candidates_this_run": 392,
+    "historical_records_before_pruning": 517,
+    "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "ac139c0dbb5e3324aa42e61f",
+      "title": "Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years - TradingView",
+      "summary": "Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUThhVVRRckRxR3FDd293d3QwaU1CekFQNUVhdnFXVjBZSlBHeFQtYXNiRGcwY2FNOXBIa2VZbllBOW1sYzNCVTdBQWhFTUg0RGg5UkJ0VnBQaEFNdFB3dmVuQllXQXcxZEhla2pnSGdCazlxZmZVUnRPSTBQc21fY2l2UnNwOFhZSC04ZmROZUhDSUdjakVmNWphT3NzaG1aeDEtWjVfWlpDcnpVNzVRbFkzbGJ2TGl5TjR3cTVmN2NLV3Z2QlBDMW9sVzZYOHU5a0FwcVE4MEcwaWJVMWhvOGE4cw?oc=5",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "publisher": "tradingview.com",
+      "publisher_name": "TradingView",
+      "source_type": "News discovery feed",
+      "source_feed": "ASML company and market news",
+      "symbols": [
+        "ASML"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 33,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ASML": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "capital_and_capacity",
+          "matched_terms": [
+            "mass production"
+          ],
+          "weight": 25
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years TradingView",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 33,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ASML"
+        ],
+        "interpretation": [
+          "Matched screening categories: capital_and_capacity",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T01:00:34.260638+00:00"
+    },
     {
       "id": "4ccd97d969b54e63e221fd0c",
       "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? - Yahoo Finance",
@@ -275,8 +335,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -351,6 +411,78 @@
         ]
       },
       "detected_at": "2026-12-31T23:09:10.825861+00:00"
+    },
+    {
+      "id": "06709a61b6ba7075e01294c0",
+      "title": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity - TechRadar",
+      "summary": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ3hSeGdDbzYtMGppcVlIRDhQZDNhcjNaLUZOVWx0XzRMWUhMTDZBaXc4N2dGRUdOcjRzVUdVWndIWFZES2VmYW5vVjRRS2NZT1FrcXFKeHN4SEhTbUJtVzB3cU9LcVBSVVVUeDMyOG9VWXpkUU9LY0RjbS1oY0xSZTNjZUREajltN3VJb2cwaVNCb3YtaDk0Xy1EcFgyZ2VMQmVxUnZMb1VhazZtZndpenNQem1NUVNqZWVnQ2p6VTVIaVFySGJlb2JoYzdFc1lvaGxQdVdLWlhaQQ?oc=5",
+      "published_at": "2026-12-31T22:20:00+00:00",
+      "publisher": "techradar.com",
+      "publisher_name": "TechRadar",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity TechRadar",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-01T01:00:34.260638+00:00"
     },
     {
       "id": "eef034997b47d408a2de4f42",
@@ -2755,8 +2887,8 @@
         ],
         "interpretation": [
           "Matched screening categories: fund_or_index",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -11761,10 +11893,10 @@
         "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
       ],
       "symbol_directions": {
-        "TSLA": "unclear",
+        "005380.KS": "unclear",
         "GOOGL": "unclear",
         "QCOM": "unclear",
-        "005380.KS": "unclear"
+        "TSLA": "unclear"
       }
     },
     {
@@ -19868,7 +20000,7 @@
     {
       "id": "4d186cfbd0f21baddbc3a37b",
       "title": "TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint - TradingView",
-      "summary": "TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint TradingView",
+      "summary": "TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckM3YVVQYzd4OVAzd0U2VVhmbkdBME9CdDJfeHlNS1g2NjdhTVRSYlhHOThydU8tNTVvcDJPcEdhRm1ENVZOTWZhTDBtRG11LXVzcXV6c05zcmpkeUdvbmh1MXUtRU1RdWk3LTdnRFJFWGljQU5MTG5kdlJGQVZiWkN2S05vSkctejh0Nm4xc3BYUl96Um91YVR5Z2swb1VpRTJFcThQUnNDbkUxdUVENGllQnhTYVpwRGtxTWtQUDFrZEJXb0VJZ2FIWThvc2FORXdlWVBGSQ?oc=5",
       "published_at": "2026-12-28T20:36:21+00:00",
       "publisher": "tradingview.com",
@@ -28110,8 +28242,8 @@
         ],
         "interpretation": [
           "Matched screening categories: fund_or_index",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33485,103 +33617,6 @@
         "QCOM": "unclear",
         "ASML": "unclear",
         "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "d4c204db7c94d849a95e550a",
-      "title": "Watch Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk - Bloomberg.com",
-      "summary": "Watch Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk &nbsp;&nbsp; Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdk9zMjFKbEwtRUtNOURhS082VVE4X2xJbzM0eFVUOVVNSjBWQkltMkxsMEF1Q1h2bWpWVThaUUhLZ3ZHX2MyOGtTVHZVNC1uSGZ3M2ctNlRGU0hLbmRObi1UM2hnVDZWbWZMZmIzRXRtVDdTNWxXYktGZk02aTJuREZucHF1ejd2TThmSFlGQTZOVlFNaTJZSHpJbFZVUzJXMHN6Q3p4V0ZKWEU?oc=5",
-      "published_at": "2026-12-24T13:25:00+00:00",
-      "publisher": "bloomberg.com",
-      "publisher_name": "Bloomberg.com",
-      "source_type": "News discovery feed",
-      "source_feed": "ASML company and market news",
-      "symbols": [
-        "ASML"
-      ],
-      "source_quality": "Established media",
-      "source_quality_note": "Established financial news publisher; verify the underlying document",
-      "impact_score": 20,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 50,
-      "matched_signals": [],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Watch Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk Bloomberg.com",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 20,
-        "confidence_0_100": 50,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML"
-        ],
-        "interpretation": [
-          "Matched screening categories: none; low-information headline",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T03:39:42.741205+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear"
-      }
-    },
-    {
-      "id": "355c1990de516c49137e",
-      "title": "U.S. Congress Passes New Export Rules for Applied Materials - JournalArta",
-      "summary": "U.S. Congress Passes New Export Rules for Applied Materials &nbsp;&nbsp; JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX1RvcU4tOGlaWEhhdERPSmFkbjBDMG4xbFc3a2pHUl96SUZfbEQ0MnRpMS1DdmxGalQzU2ZUM05XT2xCaG5hQktGU2l6WXU4LWt0a20xS1Voa216ZUprbFROVm5jOXJPLURKWVdCYVVtdENlX0ZvcVBLb1lJN3p3alZwcTBkWnp5NzNiWWxQaXBRS3laTWVKNEFRaTE?oc=5",
-      "published_at": "2026-12-24T13:03:06+00:00",
-      "publisher": "journalarta.com",
-      "source_type": "News search / RSS",
-      "symbols": [
-        "AMAT"
-      ],
-      "impact_score": 12,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "analysis_mode": "Rule-based preliminary screening",
-      "credibility": "Unrated",
-      "credibility_note": "News aggregator; original publisher must be checked",
-      "detected_at": "2026-12-25T03:30:52.292966+00:00",
-      "analysis": {
-        "what_happened": "U.S. Congress Passes New Export Rules for Applied Materials &nbsp;&nbsp; JournalArta",
-        "financial_relevance": "Potential relevance inferred from monitored company and keywords. No financial conclusion has been established.",
-        "short_term_implications": "Not assessed automatically; verify the original report and market reaction.",
-        "long_term_implications": "Not assessed automatically; evaluate against company filings and operating results.",
-        "direction": "unclear",
-        "impact_score_0_100": 12,
-        "confidence_0_100": 35,
-        "facts": [
-          "Headline and source URL were collected."
-        ],
-        "interpretation": [
-          "Severity is a transparent keyword-based screening estimate, not a validated financial model.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No AI provider configured; this is preliminary triage only."
-        ]
-      },
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
         "AMAT": "unclear"
       }
     }
