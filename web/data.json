@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:34:32.217874+00:00",
+  "updated_at": "2027-01-02T15:07:44.610972+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 11
       },
       {
         "name": "TSMC official-domain search",
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "US BIS official policy search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 7
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -194,7 +194,7 @@
       {
         "name": "Industrial and warehouse robotics",
         "status": "ok",
-        "items_matched": 91
+        "items_matched": 90
       },
       {
         "name": "Robotaxi and autonomous mobility",
@@ -203,17 +203,87 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 22,
+    "new_events_this_run": 29,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 568,
+    "candidates_this_run": 567,
     "deduplicated_candidates": 179,
-    "unique_candidates_this_run": 389,
-    "historical_records_before_pruning": 522,
+    "unique_candidates_this_run": 388,
+    "historical_records_before_pruning": 529,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "9c61c6be3823e471375b581a",
+      "title": "Futronic Shows Humanoid Robot Actuators at CES 2027 - Hardware Busters",
+      "summary": "Futronic Shows Humanoid Robot Actuators at CES 2027 Hardware Busters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xal93ODhDd052d3ZmTkswX1hkdFctUTJFSk9fX2Nrd1ZGQUtxVHkzR3JYa20xcmNYbjR3WnJjQnZTWURBcTBRc2tGajg3NGhVR3RTRF94ZUJ4RFJaUmRwUXY3QnU1QjVTMmx3eEctMXYxWkdULTNTZWxB?oc=5",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "publisher": "hwbusters.com",
+      "publisher_name": "Hardware Busters",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Futronic Shows Humanoid Robot Actuators at CES 2027 Hardware Busters",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T15:07:44.610972+00:00"
+    },
     {
       "id": "5c8b9b75cfcd948538357c2d",
       "title": "The Next Humanoid Robot Winners May Not Build Robots at All - InvestorPlace",
@@ -273,6 +343,66 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T14:34:32.217874+00:00"
+    },
+    {
+      "id": "708a29207847146cba3b8ce1",
+      "title": "Teradyne (NASDAQ:TER) Clears All Eight High-Growth Tests as Earnings and Cash Flow Surge - ChartMill",
+      "summary": "Teradyne (NASDAQ:TER) Clears All Eight High-Growth Tests as Earnings and Cash Flow Surge ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUowaTJvYVpvTC01Q1NXUjFVMGxXUVBHckV3S251ZWFDTEY4ZGJZOVlvMURxNmVWQ0tSRkw5NC10b2xxYzItcTQyN1ZDanFNZlNubEExSGdZTkIxb1U2bWtJTmlVZzJHVVFSbEd6ZUFGUXdzdUUwMC1zMG00Y09icUt3VzYtN0ZhaG5Dc0F5QVlxZkJCTExXUWg0SXFNZ3hoSy13VFAybDBMWXA3MlZpc1MzTEktcTBLT3BHU05xbHd5R2EzWTBGcUNZNUxPMFY1TEE?oc=5",
+      "published_at": "2027-01-02T13:40:52+00:00",
+      "publisher": "chartmill.com",
+      "publisher_name": "ChartMill",
+      "source_type": "News discovery feed",
+      "source_feed": "Teradyne and robotics company and market news",
+      "symbols": [
+        "TER"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TER": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "earnings"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Teradyne (NASDAQ:TER) Clears All Eight High-Growth Tests as Earnings and Cash Flow Surge ChartMill",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TER"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
           "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
           "Impact score is a prioritisation heuristic, not a forecast or probability."
         ],
@@ -282,7 +412,7 @@
           "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
         ]
       },
-      "detected_at": "2027-01-02T14:34:32.217874+00:00"
+      "detected_at": "2027-01-02T15:07:44.610972+00:00"
     },
     {
       "id": "31f426e41eac0d8e94ec2ffa",
@@ -345,8 +475,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -509,10 +639,10 @@
       "source_type": "Autonomous mobility discovery feed",
       "source_feed": "Robotaxi and autonomous mobility",
       "symbols": [
-        "TSLA",
+        "005380.KS",
         "GOOGL",
         "QCOM",
-        "005380.KS"
+        "TSLA"
       ],
       "source_quality": "Unverified",
       "source_quality_note": "Publisher has not been independently assessed by this rule set",
@@ -12261,6 +12391,72 @@
       "detected_at": "2026-12-30T23:36:29.642465+00:00"
     },
     {
+      "id": "d2ab15b075e2312af9e75d54",
+      "title": "Baird Keeps Tesla Price Target at $375, Says Robotaxi and Optimus Will Contribute Little to Next Year's Results - BigGo Finance",
+      "summary": "Baird Keeps Tesla Price Target at $375, Says Robotaxi and Optimus Will Contribute Little to Next Year's Results BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mc2tuNWtWMndRTW9ia0hzd2NvQWlXRHRvUTVraExUQXFtNWFrQk9uTUZTLW9mNXI2X1J6ZWg0SlVZalFoX3lROUxfWFp1cEtTSGpkcTJPUFFGc014Zl82cE5FYTgyRDVwV09QT09haFBycGxuV0E?oc=5",
+      "published_at": "2026-12-30T12:55:00+00:00",
+      "publisher": "finance.biggo.com",
+      "publisher_name": "BigGo Finance",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Baird Keeps Tesla Price Target at $375, Says Robotaxi and Optimus Will Contribute Little to Next Year's Results BigGo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T15:07:44.610972+00:00"
+    },
+    {
       "id": "a7601bf964467a7b42e27c14",
       "title": "Korea Issues Fence-Free Humanoid Robot Safety Guide: Cutting Power Can Topple Walking Robots - Tech Times",
       "summary": "Korea Issues Fence-Free Humanoid Robot Safety Guide: Cutting Power Can Topple Walking Robots Tech Times",
@@ -21137,6 +21333,72 @@
         "QCOM": "unclear",
         "TSLA": "unclear"
       }
+    },
+    {
+      "id": "e5b94b57649c998d611ea9c7",
+      "title": "Tesla's 227x Forward Multiple Faces Robotaxi, Optimus Reality Check Before Q4 Call - BigGo Finance",
+      "summary": "Tesla's 227x Forward Multiple Faces Robotaxi, Optimus Reality Check Before Q4 Call BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmRDJOaXpVWjdaOWFCNlJWZUNQVDE5TjFmTmZJMU5yTU0xTjV1Z1J5SXFQbXk0VTlsWmZGY21iZGdyS3VGanBXU0VqYXhSVTZuZk14SEdJLTBJNTRpc0dLbnZabFBOOHlyMW82RmVLMVZjSl9CNlE?oc=5",
+      "published_at": "2026-12-29T13:55:00+00:00",
+      "publisher": "finance.biggo.com",
+      "publisher_name": "BigGo Finance",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla's 227x Forward Multiple Faces Robotaxi, Optimus Reality Check Before Q4 Call BigGo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T15:07:44.610972+00:00"
     },
     {
       "id": "34212795f0a59c277f0816ee",
@@ -33779,274 +34041,6 @@
         ]
       },
       "detected_at": "2027-01-01T00:04:01.390510+00:00"
-    },
-    {
-      "id": "716c1dd5d338b663b9f2fc32",
-      "title": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says - Electric Vehicles",
-      "summary": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says eletric-vehicles.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2cwX1Jpb3pOZUNCeWtINjllNmZ2ZkRYLUZnalh5LXdJM3c0SFRaRjR5ckxveHpNREctLUFtdXJjandqUVBpem9TdG5ETXhnNHlrUkZRZmJtQ0hjRHBlcGJaT2xUR05QU0Uxc3BTWFBnMUYzVGQ4U3RraEFKNzZBOVJ1LThFVzg1Y0dTYzJHS0loV0RiRXJLVFFTbC1BQXV3ektBTVkwRQ?oc=5",
-      "published_at": "2026-12-26T22:06:20+00:00",
-      "publisher": "eletric-vehicles.com",
-      "publisher_name": "Electric Vehicles",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "005380.KS",
-        "GOOGL",
-        "QCOM",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla Puts ‘Finishing Touches’ on Cybercab Grab Bar, Robotaxi Lead Says Electric Vehicles",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "005380.KS": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "34e60fa5242fb2a81a005339",
-      "title": "Uber (UBER) Stock Looks Fully Priced On Fresh Robotaxi Expansion News - Yahoo Finance",
-      "summary": "Uber (UBER) Stock Looks Fully Priced On Fresh Robotaxi Expansion News Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdktyM3NrTUVjMUtRVUgtR0RUV0NabTc1SzhxWmpfYTVGSF9DMk5hSjgwM3FLUlpCWm8yeDhDdVZCRWNGWEVuM3ZYSV9LT05fQm5tYzN4WV96d0E0a0J5VmZ1V2RHRHVkenk2QmMteWIzOGFrX3JUMDZJRmlGX1RCZDk3VkN4cHB2STBTUF9YQ1Vhb3daaVhJ?oc=5",
-      "published_at": "2026-12-26T22:05:17+00:00",
-      "publisher": "finance.yahoo.com",
-      "publisher_name": "Yahoo Finance",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Uber (UBER) Stock Looks Fully Priced On Fresh Robotaxi Expansion News Yahoo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "dbcaa1505500bc88b928f685",
-      "title": "18 Stocks Without Betting on a Single Humanoid Robot… - Longbridge",
-      "summary": "18 Stocks Without Betting on a Single Humanoid Robot… Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hWGJZbGtKY3BwVFJqNnRmQVRTY3ZSRE43c01oQ2dNNkRJWUt1MmVTLVVBeU1COW5LU25DandibmRmdkFqZ0VISXJacmZKZmxKOWtn?oc=5",
-      "published_at": "2026-12-26T18:42:08+00:00",
-      "publisher": "longbridge.com",
-      "publisher_name": "Longbridge",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      },
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "18 Stocks Without Betting on a Single Humanoid Robot… Longbridge",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T20:43:01.555688+00:00"
-    },
-    {
-      "id": "ad73ac2f79a0cfa608043dea",
-      "title": "Burglars Turn Waymo Robotaxi Into Getaway Car After San Francisco Heist - Gadget Review",
-      "summary": "Burglars Turn Waymo Robotaxi Into Getaway Car After San Francisco Heist Gadget Review",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJyOVhWX2RnMWdHVUszVXpfU0EwRC05OHJTMnNWTU1fV0pmc2l6aGdQTE5GZFdzem5qaHVlM0lKb1ctZzRSdkY4d2xqa1E0ajNYeU8zZXJLdUhrNG0xOEVwM01oQlpMRFF5S2NPbTFfa2pCWDgtT1NSTGpZSDNGODktSk1GVEs5cVlBR2xEWlpaSnp3b2Nxa2ZTZWNfR29DbHc?oc=5",
-      "published_at": "2026-12-26T17:13:29+00:00",
-      "publisher": "gadgetreview.com",
-      "publisher_name": "Gadget Review",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      },
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Burglars Turn Waymo Robotaxi Into Getaway Car After San Francisco Heist Gadget Review",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T19:50:20.251265+00:00"
     }
   ]
 }
