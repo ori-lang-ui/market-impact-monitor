@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:51:14.419630+00:00",
+  "updated_at": "2027-01-02T07:52:02.678284+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 7
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 14
       },
       {
         "name": "US BIS official policy search",
@@ -109,7 +109,7 @@
       {
         "name": "Intuitive Surgical company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "Intuitive Surgical official-domain search",
@@ -149,7 +149,7 @@
       {
         "name": "Symbotic company and market news",
         "status": "ok",
-        "items_matched": 1
+        "items_matched": 2
       },
       {
         "name": "Symbotic official-domain search",
@@ -159,7 +159,7 @@
       {
         "name": "Teradyne and robotics company and market news",
         "status": "ok",
-        "items_matched": 6
+        "items_matched": 5
       },
       {
         "name": "Teradyne and robotics official-domain search",
@@ -199,17 +199,17 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 88
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 568,
-    "deduplicated_candidates": 180,
-    "unique_candidates_this_run": 388,
-    "historical_records_before_pruning": 517,
+    "candidates_this_run": 564,
+    "deduplicated_candidates": 179,
+    "unique_candidates_this_run": 385,
+    "historical_records_before_pruning": 518,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
@@ -263,8 +263,8 @@
         ],
         "interpretation": [
           "Matched screening categories: geopolitical_or_export_control",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -823,8 +823,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -3317,6 +3317,78 @@
       "detected_at": "2027-01-01T02:52:38.818427+00:00"
     },
     {
+      "id": "d1dbe5ad03c43b78c632933a",
+      "title": "Is AI Infrastructure Demand Altering The Investment Case For Cisco Stock (CSCO)? - Webull",
+      "summary": "Is AI Infrastructure Demand Altering The Investment Case For Cisco Stock (CSCO)? Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xaE9IWWxHQjNmemdVU0o2cDVZWFkzOFhrMzYtNUtnMjhzeUE1cE9pbHRMYUVya0JkUkM2cjlCMjhIdzNPWUZCNHAtSGJxSXhTeEZnOUNVSEw?oc=5",
+      "published_at": "2026-12-31T18:39:34+00:00",
+      "publisher": "webull.com",
+      "publisher_name": "Webull",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Is AI Infrastructure Demand Altering The Investment Case For Cisco Stock (CSCO)? Webull",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T07:52:02.678284+00:00"
+    },
+    {
       "id": "88d362fe5f956d6b0e542b28",
       "title": "MDCs accelerate AI infrastructure deployment - Data Centre Solutions",
       "summary": "MDCs accelerate AI infrastructure deployment Data Centre Solutions",
@@ -5735,6 +5807,66 @@
         ]
       },
       "detected_at": "2027-01-01T00:04:01.390510+00:00"
+    },
+    {
+      "id": "071fda3058087b76a70219fe",
+      "title": "Vanguard FTSE All-World UCITS ETF (VWRL.L) stock price, news, quote and history - Yahoo Finance UK",
+      "summary": "Vanguard FTSE All-World UCITS ETF (VWRL.L) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yUXRpMFpOQml3MVBaYy1RUFU2OU5XMWdDSjVhdE5Sc000eGxWV2trbzhfdXZiT0RJTzBleU1pU0xHczNCZExpZUdkNDZfVXNfaTk4Mg?oc=5",
+      "published_at": "2026-12-31T04:43:21+00:00",
+      "publisher": "uk.finance.yahoo.com",
+      "publisher_name": "Yahoo Finance UK",
+      "source_type": "News discovery feed",
+      "source_feed": "VWCE and Vanguard fund news",
+      "symbols": [
+        "VWCE"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "VWCE": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "fund_or_index",
+          "matched_terms": [
+            "ftse all-world"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Vanguard FTSE All-World UCITS ETF (VWRL.L) stock price, news, quote and history Yahoo Finance UK",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: VWCE"
+        ],
+        "interpretation": [
+          "Matched screening categories: fund_or_index",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T07:52:02.678284+00:00"
     },
     {
       "id": "acbfa67eed5feee5b7294115",
@@ -33882,138 +34014,6 @@
         "005380.KS": "unclear",
         "TSLA": "unclear"
       }
-    },
-    {
-      "id": "c5150877ccc1de5ce332d3fe",
-      "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides - Yahoo Finance",
-      "summary": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ01WczZidk9NSjZob1BzMHhXanM0cF9kU1FCSmlXZVV4blphWmZfM2ZtZzJVWkM3b1Bjc0tzMXdDeWYtS3hZQi15MTJFdzBLRFF5SldqU1RfZWNHT1lUdUpXeHRXUzRGVW1fMFQ3eWhIUDR6bl9wVnJES3hmS0JMSGJOTVFCOE1uYnF1LXdEZGtWdkE?oc=5",
-      "published_at": "2026-12-26T02:05:00+00:00",
-      "publisher": "finance.yahoo.com",
-      "publisher_name": "Yahoo Finance",
-      "source_type": "News discovery feed",
-      "source_feed": "Alphabet and Google company and market news",
-      "symbols": [
-        "GOOGL"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 38,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "regulatory_or_legal",
-          "matched_terms": [
-            "fine"
-          ],
-          "weight": 30
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides Yahoo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 38,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL"
-        ],
-        "interpretation": [
-          "Matched screening categories: regulatory_or_legal",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear"
-      }
-    },
-    {
-      "id": "ab6d7cf8ecbd3ade08bc839a",
-      "title": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders - Yahoo Finance",
-      "summary": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxvWkJObC1oaldNM0hXbkVxZVRhTXpwZ3BubWdCZGphRG1PUWN0NVFZd24wdEowVkFhakc3SVEyb1R4X25JNW9HbkZ3R2xNUHJrV3g2WHFZbjZsa2RILTVtYVlpeE9KSlB6cnFmTFBFbEpET2Zwd3FQUm04cFlfcll5NGN1dFlSekNYdUNfblJLRGpxcmpFX2dRYTEtd3Z3?oc=5",
-      "published_at": "2026-12-26T01:25:43+00:00",
-      "publisher": "finance.yahoo.com",
-      "publisher_name": "Yahoo Finance",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      },
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai infrastructure"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders Yahoo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T22:39:14.180643+00:00"
     }
   ]
 }
