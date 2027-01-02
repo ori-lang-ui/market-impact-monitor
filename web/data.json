@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:54:43.765088+00:00",
+  "updated_at": "2027-01-02T01:54:13.509312+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 13
       },
       {
         "name": "TSMC official-domain search",
@@ -89,7 +89,7 @@
       {
         "name": "NVIDIA company and market news",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "NVIDIA official-domain search",
@@ -114,7 +114,7 @@
       {
         "name": "Intuitive Surgical official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 3
       },
       {
         "name": "FANUC company and market news",
@@ -139,7 +139,7 @@
       {
         "name": "Qualcomm company and market news",
         "status": "ok",
-        "items_matched": 0
+        "items_matched": 2
       },
       {
         "name": "Qualcomm official-domain search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 15
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -203,17 +203,87 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 18,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 559,
-    "deduplicated_candidates": 181,
-    "unique_candidates_this_run": 378,
-    "historical_records_before_pruning": 518,
+    "candidates_this_run": 565,
+    "deduplicated_candidates": 180,
+    "unique_candidates_this_run": 385,
+    "historical_records_before_pruning": 517,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "002b1bc107a3dc6b609d75ed",
+      "title": "Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco - Interesting Engineering",
+      "summary": "Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGF5cl8wdTF0YkJaNkpfZ3RxcFlWYi1nZTFZdWZtVGlIX2hGZ1ZOS2xlUlNHdVNaRnFGVkZWUUc5dUh6QTduUDkzTnFlMkJrendRbnFWZ2pTeENTeGt2c1p4YkpNbll4X1pMOWdNUnlDcVVnd24xU1hNMkVLSzEyakZ6U2I4Q0dPc19UZjF4R3M?oc=5",
+      "published_at": "2027-01-02T00:22:00+00:00",
+      "publisher": "interestingengineering.com",
+      "publisher_name": "Interesting Engineering",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco Interesting Engineering",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T01:54:13.509312+00:00"
+    },
     {
       "id": "0439649468ee7ff0a9c2c72a",
       "title": "Why America's AI data center boom is facing growing resistance - DW.com",
@@ -553,6 +623,66 @@
         ]
       },
       "detected_at": "2027-01-01T16:20:08.209974+00:00"
+    },
+    {
+      "id": "f49579d5dbc77f131dea6eaf",
+      "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance",
+      "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
+      "published_at": "2027-01-01T14:37:14+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "News discovery feed",
+      "source_feed": "NVIDIA company and market news",
+      "symbols": [
+        "NVDA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 42,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "earnings_or_guidance",
+          "matched_terms": [
+            "earnings"
+          ],
+          "weight": 34
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 42,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA"
+        ],
+        "interpretation": [
+          "Matched screening categories: earnings_or_guidance",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T01:54:13.509312+00:00"
     },
     {
       "id": "ecaeca6e1f9d89beac750ed3",
@@ -12992,8 +13122,8 @@
         ],
         "interpretation": [
           "Matched screening categories: earnings_or_guidance",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -22920,8 +23050,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33823,146 +33953,6 @@
       "analysis_mode": "Transparent rule-based screening",
       "analysis": {
         "what_happened": "Turkish tech firm to unveil homegrown humanoid robot by late 2027 TRT World",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "59368cbaea36bff5540e63ff",
-      "title": "Tesla Optimus humanoid robot learns from watching humans - Startup Fortune",
-      "summary": "Tesla Optimus humanoid robot learns from watching humans Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVBxZ3ZNMVlVY1duSlotX3huMXI3TEdGV2tOQzREZjBjYlVsZi1ESkZGbl9oN3VvbkoyQXRyMFhKR2VTZS1RTi1Fa3VfdlA5WWtiZXFUTFRBaHpaMHFWMDFoWHRlQVZJTGdMdXVVVDgwQXNIOUdPeVdRTGNBZTUzRHBCaHN2cDUxMFBabC1qX3BHUQ?oc=5",
-      "published_at": "2026-12-25T17:52:30+00:00",
-      "publisher": "startupfortune.com",
-      "publisher_name": "Startup Fortune",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "TSLA",
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla Optimus humanoid robot learns from watching humans Startup Fortune",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, ISRG, 6954.T, SYM, TER, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear"
-      }
-    },
-    {
-      "id": "a4311b278e2f90b60cf55dc4",
-      "title": "Türkiye’s Altinay Group to unveil humanoid robot in 2027 - US Muslims",
-      "summary": "Türkiye’s Altinay Group to unveil humanoid robot in 2027 US Muslims",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjhHQkhrMm94RmJyUjRuRXVGakpXWm51NFJyM0xaUFQzeVJHelBhakQtdnhwUW95S3lqRUtuTzFzci1RbExadzlPTWNVLU9OUVdZQjdWNXo3dERXN1VEZWNNUmR1T3A3U1d1RExHYUxhQlJzZzRtWEdtZjdWcGNBQzlyLTZjM3R5NjZYTVFickk1Q2FOQzhsR9IBqAFBVV95cUxQZDRBTW5MOGdKekVyNkVwenRvMGNZbWpabkR1N05Vb3lTY2VVM3BUcDRtSEN5NjliMUlOcXVVT3J4MjlCclNEei0yMmhPTERXVkZxSE43UzVtYV9xYWNkbnZjOHN1V3pWcFBYWkh5MFBDdVZ2VjEtRi1VS3NaWmlTVk8zMFRjWDAtYk1wREY1Yk53djJLT1NyU3JScHNjZFF2dkNybjJSZXY?oc=5",
-      "published_at": "2026-12-25T14:56:09+00:00",
-      "publisher": "usmuslims.com",
-      "publisher_name": "US Muslims",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Türkiye’s Altinay Group to unveil humanoid robot in 2027 US Muslims",
         "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
         "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
         "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
