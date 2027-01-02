@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:40:53.157109+00:00",
+  "updated_at": "2027-01-02T06:51:14.419630+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 12
+        "items_matched": 13
       },
       {
         "name": "TSMC official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 14
+        "items_matched": 16
       },
       {
         "name": "US BIS official policy search",
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -199,21 +199,81 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 89
+        "items_matched": 90
       }
     ],
     "errors": [],
     "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 565,
+    "candidates_this_run": 568,
     "deduplicated_candidates": 180,
-    "unique_candidates_this_run": 385,
+    "unique_candidates_this_run": 388,
     "historical_records_before_pruning": 517,
     "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "9443e36fced2e0b644ed8ce0",
+      "title": "US Tightens AI Chip Controls On China Amid Nvidia Scandal - WE News English",
+      "summary": "US Tightens AI Chip Controls On China Amid Nvidia Scandal WE News English",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQlpWVEZ2VzMwMDFWWjdaOFhxRmlwVXpNeXFYRVpRYmRFNGlkTlZuVktmaEJNQm9wbHdDNTIzcTJMWDhOdkI4RjhIWEVEU3FZT3VRYjdheE8yeEZzTWJKNTVFLWhING1yZVdSWmJ1WDBYMUxZSXlKTUFCUWtHZVN5OUc1R1dCdzRmMGVmWg?oc=5",
+      "published_at": "2027-01-02T06:43:26+00:00",
+      "publisher": "wenewsenglish.com",
+      "publisher_name": "WE News English",
+      "source_type": "Policy and regulatory discovery",
+      "source_feed": "Semiconductor export controls and regulation",
+      "symbols": [
+        "NVDA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 50,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "geopolitical_or_export_control",
+          "matched_terms": [
+            "chip controls"
+          ],
+          "weight": 42
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "US Tightens AI Chip Controls On China Amid Nvidia Scandal WE News English",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 50,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA"
+        ],
+        "interpretation": [
+          "Matched screening categories: geopolitical_or_export_control",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T06:51:14.419630+00:00"
+    },
     {
       "id": "b71ffbc50d2528e84ea7a7f7",
       "title": "Torso 4 humanoid robot puts fluid-driven artificial muscles to work - Interesting Engineering",
@@ -619,8 +679,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -701,6 +761,78 @@
         ]
       },
       "detected_at": "2027-01-01T20:37:08.667570+00:00"
+    },
+    {
+      "id": "a8814c2c9840f82b0a974a52",
+      "title": "Opendoor Launches Rails, the AI infrastructure for title for enterprises and developers - Yahoo Finance",
+      "summary": "Opendoor Launches Rails, the AI infrastructure for title for enterprises and developers Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjJLZlNsemxpZll0cXg3OFVfb0paR3lDNVVIdlJ2b3N3bERVVE95TTE0RGNwaUR4Q0RSczRmT3Bab1JQWmRkdDZxQ1NhWE9WbGR2cWo5OUhKdDJLRlVqWk1nYkVBLTlOWmZ5aVJFSXEzcWdOaHI1cFV2RUNDeE5VYzd5NW53azVNVk5BdjFiQXNVcy1ubVluQXBSejh2RGIxaHZaWWZ3?oc=5",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai infrastructure"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Opendoor Launches Rails, the AI infrastructure for title for enterprises and developers Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T06:51:14.419630+00:00"
     },
     {
       "id": "99b751a4fc4cabb415afdaa2",
@@ -33882,126 +34014,6 @@
         ]
       },
       "detected_at": "2026-12-30T22:39:14.180643+00:00"
-    },
-    {
-      "id": "15407111176e978778fdab17",
-      "title": "Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027 - TradingView",
-      "summary": "Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN00wTVplTmNuSUdselliYXYtTnNyaFJBYXRRaVE1ODdCZnZwTlk0Ym1YeDNxeURMVV9aMlRhT0d1SDNFRnp5dGx1ZFN5UE03Q3ViM1E4SU4tMHhoTmhTYXczOHZBcG84SmZqOW5UdFpaZ0p6UzNQV3l0a3gwbWpWVjZwTTNBMk5oa3pmem40Wjd0U0JKMDQxd0ZEeFlDUFRKdmFickpKTXd4YzRGZ18yeTRhZS1ycUtHTkdvRVJ1NG1xVWxzempJOTRfVi03eGNhWFl6RzlRemF1a0lfMUZQYWE2UWFpdw?oc=5",
-      "published_at": "2026-12-26T01:00:00+00:00",
-      "publisher": "tradingview.com",
-      "publisher_name": "TradingView",
-      "source_type": "News discovery feed",
-      "source_feed": "TSMC company and market news",
-      "symbols": [
-        "TSMC"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 28,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "technology_or_product",
-          "matched_terms": [
-            "2nm"
-          ],
-          "weight": 20
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027 TradingView",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 28,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: technology_or_product",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-26T01:54:54.899486+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "60e620be1b833a6c2969cd05",
-      "title": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape - BigGo Finance",
-      "summary": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5",
-      "published_at": "2026-12-25T23:35:00+00:00",
-      "publisher": "finance.biggo.com",
-      "publisher_name": "BigGo Finance",
-      "source_type": "News discovery feed",
-      "source_feed": "TSMC company and market news",
-      "symbols": [
-        "TSMC"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 28,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "technology_or_product",
-          "matched_terms": [
-            "2nm"
-          ],
-          "weight": 20
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape BigGo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 28,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: technology_or_product",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-29T09:26:06.032895+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
-      }
     }
   ]
 }
