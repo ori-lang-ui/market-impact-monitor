@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:45:49.683490+00:00",
+  "updated_at": "2027-01-02T03:44:33.280843+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -39,7 +39,7 @@
       {
         "name": "VWCE and Vanguard fund news",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 6
       },
       {
         "name": "Vanguard and FTSE Russell official-domain search",
@@ -49,7 +49,7 @@
       {
         "name": "Semiconductor export controls and regulation",
         "status": "ok",
-        "items_matched": 15
+        "items_matched": 14
       },
       {
         "name": "US BIS official policy search",
@@ -94,12 +94,12 @@
       {
         "name": "NVIDIA official-domain search",
         "status": "ok",
-        "items_matched": 0
+        "items_matched": 1
       },
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -199,21 +199,165 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 87
+        "items_matched": 86
       }
     ],
     "errors": [],
-    "new_events_this_run": 17,
+    "new_events_this_run": 18,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 563,
-    "deduplicated_candidates": 180,
+    "candidates_this_run": 564,
+    "deduplicated_candidates": 181,
     "unique_candidates_this_run": 383,
-    "historical_records_before_pruning": 517,
-    "stale_candidates_ignored": 41,
+    "historical_records_before_pruning": 518,
+    "stale_candidates_ignored": 42,
     "last_run_status": "ok"
   },
   "events": [
+    {
+      "id": "0759909aa377323bdee3a41c",
+      "title": "The FCC has approved two AI data center constellations, more are coming - Space Explored",
+      "summary": "The FCC has approved two AI data center constellations, more are coming Space Explored",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDNwUl8wQ2dYbUc3RlN6T0tsQ2FUVHNwMW1qV3owUFFBbFdtdFNwYkQ2M2h6b292YmtxUTE1czd0YnczbXJIMGxRV05rNzNPcU8xNnVhSTgzbFdLa29ib0p6VUlUQTZpVGN1WUM4UExpVlZHVGNlb2VGT1NPd2pfa0laaFNfUDN0c0hkdVpXdXJ1VzNFbFRsWUVtQzlyUXFmVVhiNEpJU0tXN0tJ?oc=5",
+      "published_at": "2027-01-02T02:53:00+00:00",
+      "publisher": "spaceexplored.com",
+      "publisher_name": "Space Explored",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "The FCC has approved two AI data center constellations, more are coming Space Explored",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T03:44:33.280843+00:00"
+    },
+    {
+      "id": "2f61beab40fd7d6293b4954d",
+      "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure - Yahoo Finance",
+      "summary": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR1MydW1EUFF1eUVCUEJxdm5GSFNKUXhjX0x5WmVRUUJsajdXVmdNQXF3aHVELWViMU1QYVgwekJzcTBDbU5wd3lQeFpLVzBQd3c1cDM2ZF9GNEVNeWNndkZQZ2xoNG5vSlhldTk1NHY4VWJrTGpwUFhZWEE4Q2RHVXlzU2M?oc=5",
+      "published_at": "2027-01-02T01:28:56+00:00",
+      "publisher": "finance.yahoo.com",
+      "publisher_name": "Yahoo Finance",
+      "source_type": "AI industry discovery feed",
+      "source_feed": "AI infrastructure and accelerator demand",
+      "symbols": [
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "QCOM",
+        "ASML",
+        "TSMC",
+        "AMAT"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "NVDA": "unclear",
+        "GOOGL": "unclear",
+        "AMZN": "unclear",
+        "QCOM": "unclear",
+        "ASML": "unclear",
+        "TSMC": "unclear",
+        "AMAT": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "ai_infrastructure_and_demand",
+          "matched_terms": [
+            "ai data center"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure Yahoo Finance",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
+        ],
+        "interpretation": [
+          "Matched screening categories: ai_infrastructure_and_demand",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T03:44:33.280843+00:00"
+    },
     {
       "id": "002b1bc107a3dc6b609d75ed",
       "title": "Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco - Interesting Engineering",
@@ -33851,140 +33995,6 @@
       ],
       "symbol_directions": {
         "NVDA": "unclear"
-      }
-    },
-    {
-      "id": "53ce3a39cb6121e34a162e3f",
-      "title": "China warns of impact of tighter US semiconductor export controls - سانا",
-      "summary": "China warns of impact of tighter US semiconductor export controls سانا",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDQ3p5Ti1sUW9wcVg5N3hWVmdoa0JwUXcxZGtGLVR6SDQxZ1NTcTY3ODlZQXVWVVdrYjdzZjM2NmNiQm9LbDZ1WVFHdUtBLWRZU2dr?oc=5",
-      "published_at": "2026-12-25T19:42:57+00:00",
-      "publisher": "sana.sy",
-      "publisher_name": "سانا",
-      "source_type": "Policy and regulatory discovery",
-      "source_feed": "Semiconductor export controls and regulation",
-      "symbols": [
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 50,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "geopolitical_or_export_control",
-          "matched_terms": [
-            "export control"
-          ],
-          "weight": 42
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "China warns of impact of tighter US semiconductor export controls سانا",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 50,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: geopolitical_or_export_control",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-25T20:37:36.192082+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "e0deea9336d53ab270a15712",
-      "title": "Turkish tech firm to unveil homegrown humanoid robot by late 2027 - TRT World",
-      "summary": "Turkish tech firm to unveil homegrown humanoid robot by late 2027 TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ralY1WTI5bDNXV0FMcG1sTVlZb1FJY3FPV0hTSkRwMkZwSDFVaF9rZ3FZWlRwc0EtWGRZcFZRSE5yRWZ3bXNaWUZRd2JDNEtSVVNleXdKR1E?oc=5",
-      "published_at": "2026-12-25T18:37:28+00:00",
-      "publisher": "trtworld.com",
-      "publisher_name": "TRT World",
-      "source_type": "Robotics industry discovery feed",
-      "source_feed": "Industrial and warehouse robotics",
-      "symbols": [
-        "ISRG",
-        "6954.T",
-        "SYM",
-        "TER",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "robotics_and_automation",
-          "matched_terms": [
-            "humanoid robot"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Turkish tech firm to unveil homegrown humanoid robot by late 2027 TRT World",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: robotics_and_automation",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "ISRG": "unclear",
-        "6954.T": "unclear",
-        "SYM": "unclear",
-        "TER": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
       }
     }
   ]
