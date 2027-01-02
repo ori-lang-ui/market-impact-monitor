@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:45:46.373066+00:00",
+  "updated_at": "2027-01-02T05:40:53.157109+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -19,7 +19,7 @@
       {
         "name": "TSMC company and market news",
         "status": "ok",
-        "items_matched": 13
+        "items_matched": 12
       },
       {
         "name": "TSMC official-domain search",
@@ -79,7 +79,7 @@
       {
         "name": "Semiconductor industry capacity and demand",
         "status": "ok",
-        "items_matched": 5
+        "items_matched": 6
       },
       {
         "name": "Taiwan Strait and semiconductor supply chain risk",
@@ -99,7 +99,7 @@
       {
         "name": "Alphabet and Google company and market news",
         "status": "ok",
-        "items_matched": 8
+        "items_matched": 9
       },
       {
         "name": "Alphabet and Google official-domain search",
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -184,12 +184,12 @@
       {
         "name": "Tesla and autonomous mobility official-domain search",
         "status": "ok",
-        "items_matched": 2
+        "items_matched": 1
       },
       {
         "name": "AI infrastructure and accelerator demand",
         "status": "ok",
-        "items_matched": 90
+        "items_matched": 89
       },
       {
         "name": "Industrial and warehouse robotics",
@@ -203,14 +203,14 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 19,
+    "new_events_this_run": 17,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 567,
-    "deduplicated_candidates": 182,
+    "candidates_this_run": 565,
+    "deduplicated_candidates": 180,
     "unique_candidates_this_run": 385,
-    "historical_records_before_pruning": 519,
-    "stale_candidates_ignored": 42,
+    "historical_records_before_pruning": 517,
+    "stale_candidates_ignored": 41,
     "last_run_status": "ok"
   },
   "events": [
@@ -273,8 +273,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -553,6 +553,72 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T04:45:46.373066+00:00"
+    },
+    {
+      "id": "607bffffb0d7fbac928fc9fd",
+      "title": "Tesla's Robotaxis Were Supposed To Be The Future. But On New Year's Eve, They Couldn't Even Move. - Yahoo",
+      "summary": "Tesla's Robotaxis Were Supposed To Be The Future. But On New Year's Eve, They Couldn't Even Move. Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaTk0OXdfMTZMMDh0MFlLdGtBRUs3VWZxdmlycWREWFpPUU5ucGhtNXJ4V0k4dC1OUGs2TUVzZ0hiTUtCYUhNRGpaZlcyYmpnUHB2dENKd29QSWp3NS1EcWZ5WGx2MUQtYnM0WlFiZVBwdVdzN2ZkaEpGZjVWWHp6MXo3WmZXaE53UUE2QTFGUnNDajNZV0E?oc=5",
+      "published_at": "2027-01-01T20:41:40+00:00",
+      "publisher": "yahoo.com",
+      "publisher_name": "Yahoo",
+      "source_type": "Autonomous mobility discovery feed",
+      "source_feed": "Robotaxi and autonomous mobility",
+      "symbols": [
+        "TSLA",
+        "GOOGL",
+        "QCOM",
+        "005380.KS"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 30,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "TSLA": "unclear",
+        "GOOGL": "unclear",
+        "QCOM": "unclear",
+        "005380.KS": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "autonomous_mobility",
+          "matched_terms": [
+            "robotaxi"
+          ],
+          "weight": 22
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Tesla's Robotaxis Were Supposed To Be The Future. But On New Year's Eve, They Couldn't Even Move. Yahoo",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 30,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
+        ],
+        "interpretation": [
+          "Matched screening categories: autonomous_mobility",
           "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
           "Impact score is a prioritisation heuristic, not a forecast or probability."
         ],
@@ -562,7 +628,7 @@
           "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
         ]
       },
-      "detected_at": "2027-01-02T04:45:46.373066+00:00"
+      "detected_at": "2027-01-02T05:40:53.157109+00:00"
     },
     {
       "id": "0439649468ee7ff0a9c2c72a",
@@ -9418,8 +9484,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33935,72 +34001,6 @@
       ],
       "symbol_directions": {
         "TSMC": "unclear"
-      }
-    },
-    {
-      "id": "f03873f171273876a4c41051",
-      "title": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi - Hoodline",
-      "summary": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVh5NlNBZGZ6STNCQlVLNnZ3YVlNRXpkQUZTZU44NVhFY1lkTHMwZGtGa3doU2xDZi1wM2VseHlRQXNlRlgtRFA2dEVFR0VjT0RPbTlTb2U4elJiM2lIWElTZGl5OHJnUlVjaFhBMHdkNzVpSnB4YVp5M2Z6dXh6dXMxOGZHZGZabHNPWElQUDlZYjZGWU9qUEh5QnZwRnhh?oc=5",
-      "published_at": "2026-12-25T22:58:55+00:00",
-      "publisher": "hoodline.com",
-      "publisher_name": "Hoodline",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "GOOGL",
-        "QCOM",
-        "005380.KS",
-        "TSLA"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi Hoodline",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: GOOGL, QCOM, 005380.KS, TSLA"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:54:04.365638+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear",
-        "TSLA": "unclear"
       }
     }
   ]
