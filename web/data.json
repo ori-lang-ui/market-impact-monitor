@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:46:31.379652+00:00",
+  "updated_at": "2027-01-02T13:44:31.125062+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -169,7 +169,7 @@
       {
         "name": "Hyundai and Boston Dynamics company and market news",
         "status": "ok",
-        "items_matched": 17
+        "items_matched": 16
       },
       {
         "name": "Hyundai and Boston Dynamics official-domain search",
@@ -199,7 +199,7 @@
       {
         "name": "Robotaxi and autonomous mobility",
         "status": "ok",
-        "items_matched": 88
+        "items_matched": 89
       }
     ],
     "errors": [],
@@ -207,8 +207,8 @@
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
     "candidates_this_run": 565,
-    "deduplicated_candidates": 182,
-    "unique_candidates_this_run": 383,
+    "deduplicated_candidates": 180,
+    "unique_candidates_this_run": 385,
     "historical_records_before_pruning": 521,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -3052,6 +3052,76 @@
       "detected_at": "2027-01-01T13:34:11.262517+00:00"
     },
     {
+      "id": "e295770fe4f4d6ba0901f3a2",
+      "title": "XPeng expects humanoid robot business to outpace car profits within four years - Asaase Radio",
+      "summary": "XPeng expects humanoid robot business to outpace car profits within four years Asaase Radio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS245WkZEMUFaRV9DN1NBVnRKY2tFeUp1c095R2V5N1pyWGwxdi1aaDI0TjJsSjJRa2EzRnRYejBDS2VmcHBzQXI0QVVoejhUemhjZ3lfUGp6eUZUQ3JCaEVFRUxBQ2ItV29vN3MzdmdnUmhIRWlUM09acFNwTF91LS0xekhCcnVTOUVqU1A2bjRTb2VrTV82UjVsZEFUYlJXYjVSSlpB?oc=5",
+      "published_at": "2027-01-01T00:29:42+00:00",
+      "publisher": "asaaseradio.com",
+      "publisher_name": "Asaase Radio",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "unclear",
+      "direction_basis": [
+        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "XPeng expects humanoid robot business to outpace car profits within four years Asaase Radio",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "unclear",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T13:44:31.125062+00:00"
+    },
+    {
       "id": "ac139c0dbb5e3324aa42e61f",
       "title": "Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years - TradingView",
       "summary": "Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years TradingView",
@@ -4490,8 +4560,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -17017,6 +17087,76 @@
         "005380.KS": "unclear",
         "TSLA": "unclear"
       }
+    },
+    {
+      "id": "cd31904a6182212be1d4a135",
+      "title": "UNI CHEM shares surge on humanoid robot business expansion hopes - Chosunbiz",
+      "summary": "UNI CHEM shares surge on humanoid robot business expansion hopes Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW1lYllWNTlGYVUwcXhWNk9LR0Y2V2xDY1N0MVFnbjFheVJHNW01Y2pUdXVtcDdDem9laE1UQjNrc1dHLTlFcUdVWnRoaXpXVDVJSHZGQ08yUGlLbHFKT09xUWRrR3o0cGJ4Q0ZGUW5PUWZSN0Y2X1RESTlJVEtkTtIBlAFBVV95cUxOVU5vbm1UMDFqbC0tWW9Sa1VpT3BaZDU4dnRzYVU2R3RuTWxDMTZHNGpELTN0cnRObTZoclhVQWVSaUV3NHJ5U1hCYzRvOG52YWpnN3lSc1dJSXM3V1VMOXc3YmRlUnJoVWlJbW1DLVNHdW52SlVON3JnQ1d1RktUemxqM2o3NkZrblFJM29XSVM1SXIt?oc=5",
+      "published_at": "2026-12-30T00:20:00+00:00",
+      "publisher": "biz.chosun.com",
+      "publisher_name": "Chosunbiz",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "positive",
+      "direction_basis": [
+        "Positive cues: shares surge"
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "UNI CHEM shares surge on humanoid robot business expansion hopes Chosunbiz",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "positive",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: Positive cues: shares surge",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T13:44:31.125062+00:00"
     },
     {
       "id": "42a8ce1bdcb1fb4ffce384d1",
@@ -33901,144 +34041,6 @@
         ]
       },
       "detected_at": "2026-12-31T19:43:28.981713+00:00"
-    },
-    {
-      "id": "11e87af6a19d3b730e764b54",
-      "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched - The Hill",
-      "summary": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched The Hill",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRNRnFDeGw0UEg2SzhwTnEzU3l3TnRXTkJWcGpXdEV1QzlZZ2llc0lPSGR4Vk5xeFRRZHhlYnBPOTByQm5PN21FY19WLWhEel90Z3RZQ1B3aGdCUjEyZE9GMmxYd3BiM1dKNVVXZTAtb0NpazQzWENjSmdJVVpIV3dWZmVRZ9IBiwFBVV95cUxOWU5Jd1pKLWE0ZG5ySlF2cXN0bm9oUThtU3FDNkhETGUyUndpWlBoRjNrM25HeHZ6eGJnaE5iTTd3TlZCTzk1Z2Zqc0YwbWhidjhwUW90OGF5UlotWnNua1g4UWxsTWZ4TnY4ZFI0VW00Z1ByYVM3Unhlam9oWWpLSVVwV0VqMktucjBz?oc=5",
-      "published_at": "2026-12-26T14:24:00+00:00",
-      "publisher": "thehill.com",
-      "publisher_name": "The Hill",
-      "source_type": "AI industry discovery feed",
-      "source_feed": "AI infrastructure and accelerator demand",
-      "symbols": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "QCOM",
-        "ASML",
-        "TSMC",
-        "AMAT"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 32,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "ai_infrastructure_and_demand",
-          "matched_terms": [
-            "ai infrastructure"
-          ],
-          "weight": 24
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched The Hill",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 32,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: NVDA, GOOGL, AMZN, QCOM, ASML, TSMC, AMAT"
-        ],
-        "interpretation": [
-          "Matched screening categories: ai_infrastructure_and_demand",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "NVDA": "unclear",
-        "GOOGL": "unclear",
-        "AMZN": "unclear",
-        "QCOM": "unclear",
-        "ASML": "unclear",
-        "TSMC": "unclear",
-        "AMAT": "unclear"
-      }
-    },
-    {
-      "id": "1a96b4156ba5c74bccd9a00a",
-      "title": "Tesla Robotaxi drives on bare wheel after losing tire in Miami - Interesting Engineering",
-      "summary": "Tesla Robotaxi drives on bare wheel after losing tire in Miami Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZS1yTjJ6bElZQ1ZFMmFQVl96ZmZqNDd1aWpkVmZ6WThVdW1PVDc5OGJtOGkzUWFOTmJ6RENiTlNBa0V1MHNGbmJWN0RWd25SM1hPVTFKNTZfZVRwWGJqS0phTGhTbXRvTWtUcHRCQjR6LXpjRnZHRTEyUE1wUng3UDRPeDY0eFlzUkE?oc=5",
-      "published_at": "2026-12-26T13:49:00+00:00",
-      "publisher": "interestingengineering.com",
-      "publisher_name": "Interesting Engineering",
-      "source_type": "Autonomous mobility discovery feed",
-      "source_feed": "Robotaxi and autonomous mobility",
-      "symbols": [
-        "TSLA",
-        "GOOGL",
-        "QCOM",
-        "005380.KS"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 30,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "autonomous_mobility",
-          "matched_terms": [
-            "robotaxi"
-          ],
-          "weight": 22
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Tesla Robotaxi drives on bare wheel after losing tire in Miami Interesting Engineering",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 30,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSLA, GOOGL, QCOM, 005380.KS"
-        ],
-        "interpretation": [
-          "Matched screening categories: autonomous_mobility",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-30T17:52:52.488674+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSLA": "unclear",
-        "GOOGL": "unclear",
-        "QCOM": "unclear",
-        "005380.KS": "unclear"
-      }
     }
   ]
 }
