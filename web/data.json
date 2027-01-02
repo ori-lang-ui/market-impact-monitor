@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:02:25.526438+00:00",
+  "updated_at": "2027-01-02T16:36:11.870451+00:00",
   "system": {
     "mode": "free-rule-based",
     "ai_api_enabled": false,
@@ -179,7 +179,7 @@
       {
         "name": "Tesla and autonomous mobility company and market news",
         "status": "ok",
-        "items_matched": 16
+        "items_matched": 15
       },
       {
         "name": "Tesla and autonomous mobility official-domain search",
@@ -203,13 +203,13 @@
       }
     ],
     "errors": [],
-    "new_events_this_run": 26,
+    "new_events_this_run": 23,
     "historical_direction_changes": 0,
     "sentiment_rules_version": 2,
-    "candidates_this_run": 567,
-    "deduplicated_candidates": 180,
+    "candidates_this_run": 566,
+    "deduplicated_candidates": 179,
     "unique_candidates_this_run": 387,
-    "historical_records_before_pruning": 526,
+    "historical_records_before_pruning": 523,
     "stale_candidates_ignored": 40,
     "last_run_status": "ok"
   },
@@ -275,8 +275,8 @@
         ],
         "interpretation": [
           "Matched screening categories: ai_infrastructure_and_demand",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -607,8 +607,8 @@
         ],
         "interpretation": [
           "Matched screening categories: capital_and_capacity",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -749,8 +749,8 @@
         ],
         "interpretation": [
           "Matched screening categories: robotics_and_automation",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -8479,6 +8479,76 @@
       "detected_at": "2026-12-30T22:39:14.180643+00:00"
     },
     {
+      "id": "e020a81ad2808869fb2d6eea",
+      "title": "Agility Robotics Stock Sinks 10% as Humanoid Robot Rally Unravels Days Before Its Big CES Digit 5 Reveal - International Business Times Australia",
+      "summary": "Agility Robotics Stock Sinks 10% as Humanoid Robot Rally Unravels Days Before Its Big CES Digit 5 Reveal International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUdjdXU1VEp1MU83N3VyRTlNeU5PaXQ5Si1KQ3J5R1RzZ0xMb01zZHIyTjNNUGpVSm52WXVvWFUxSFlpRllxcHIyVEdxaUUxdXlvRVdtZFdLcVFHZVU2XzlrbTRPd3hPaUJMN0IwM3FfWTFHZlhoMW9QbTVwbXZ4ZHRkRS1rdl9DNy1EWg?oc=5",
+      "published_at": "2026-12-30T22:12:05+00:00",
+      "publisher": "ibtimes.com.au",
+      "publisher_name": "International Business Times Australia",
+      "source_type": "Robotics industry discovery feed",
+      "source_feed": "Industrial and warehouse robotics",
+      "symbols": [
+        "ISRG",
+        "6954.T",
+        "SYM",
+        "TER",
+        "005380.KS",
+        "TSLA"
+      ],
+      "source_quality": "Unverified",
+      "source_quality_note": "Publisher has not been independently assessed by this rule set",
+      "impact_score": 32,
+      "severity": "ROUTINE",
+      "direction": "positive",
+      "direction_basis": [
+        "Positive cues: share price rebounds or rallies"
+      ],
+      "symbol_directions": {
+        "ISRG": "unclear",
+        "6954.T": "unclear",
+        "SYM": "unclear",
+        "TER": "unclear",
+        "005380.KS": "unclear",
+        "TSLA": "unclear"
+      },
+      "confidence": 35,
+      "matched_signals": [
+        {
+          "category": "robotics_and_automation",
+          "matched_terms": [
+            "humanoid robot"
+          ],
+          "weight": 24
+        }
+      ],
+      "analysis_mode": "Transparent rule-based screening",
+      "analysis": {
+        "what_happened": "Agility Robotics Stock Sinks 10% as Humanoid Robot Rally Unravels Days Before Its Big CES Digit 5 Reveal International Business Times Australia",
+        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
+        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
+        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
+        "direction": "positive",
+        "impact_score_0_100": 32,
+        "confidence_0_100": 35,
+        "facts": [
+          "Collected headline and publisher metadata; open the source for the complete disclosure.",
+          "Matched monitored exposure: ISRG, 6954.T, SYM, TER, 005380.KS, TSLA"
+        ],
+        "interpretation": [
+          "Matched screening categories: robotics_and_automation",
+          "Sentiment evidence: Positive cues: share price rebounds or rallies",
+          "Impact score is a prioritisation heuristic, not a forecast or probability."
+        ],
+        "limitations": [
+          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
+          "A positive or negative keyword is not proof of a positive or negative financial impact.",
+          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
+        ]
+      },
+      "detected_at": "2027-01-02T16:36:11.870451+00:00"
+    },
+    {
       "id": "bc3f4fc955161907c58e5fb9",
       "title": "humanoid robot profit vs car margin - Startup Fortune",
       "summary": "humanoid robot profit vs car margin Startup Fortune",
@@ -12378,8 +12448,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -12779,8 +12849,8 @@
         ],
         "interpretation": [
           "Matched screening categories: autonomous_mobility",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear.",
-          "Impact score is a prioritisation heuristic, not a forecast or probability."
+          "Impact score is a prioritisation heuristic, not a forecast or probability.",
+          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
         ],
         "limitations": [
           "No paid AI service is used. The system does not independently verify claims or infer financial results.",
@@ -33996,66 +34066,6 @@
         "TER": "unclear",
         "005380.KS": "unclear",
         "TSLA": "unclear"
-      }
-    },
-    {
-      "id": "916b2f110a7dd2384abd7df5",
-      "title": "Sony and TSMC Plan $6.3 Billion Joint Venture to Produce Next-Gen Image Sensors in Japan - BigGo Finance",
-      "summary": "Sony and TSMC Plan $6.3 Billion Joint Venture to Produce Next-Gen Image Sensors in Japan BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01ZnBWWktNRXFDdFNWYmxhTmZ2S1g4ZzEtZ3M4anp4WndJa3kwSV9vWEp3dDlUbm9EVTFra2NTV19SZ1dMREREZzhLU3F1Rk14Rl9abDZ2OVp6SVJxbWthY3dyN2NOUG1vV0hsQ3BseG85WmR2d3c?oc=5",
-      "published_at": "2026-12-27T04:37:35+00:00",
-      "publisher": "finance.biggo.com",
-      "publisher_name": "BigGo Finance",
-      "source_type": "News discovery feed",
-      "source_feed": "TSMC company and market news",
-      "symbols": [
-        "TSMC"
-      ],
-      "source_quality": "Unverified",
-      "source_quality_note": "Publisher has not been independently assessed by this rule set",
-      "impact_score": 36,
-      "severity": "ROUTINE",
-      "direction": "unclear",
-      "confidence": 35,
-      "matched_signals": [
-        {
-          "category": "corporate_transaction",
-          "matched_terms": [
-            "joint venture"
-          ],
-          "weight": 28
-        }
-      ],
-      "analysis_mode": "Transparent rule-based screening",
-      "analysis": {
-        "what_happened": "Sony and TSMC Plan $6.3 Billion Joint Venture to Produce Next-Gen Image Sensors in Japan BigGo Finance",
-        "financial_relevance": "Potential relevance is inferred from the monitored company and the matched event categories. This rule set does not estimate revenue, earnings, valuation or share-price changes.",
-        "short_term_implications": "Manual review required. Check whether the information is new, confirmed, already expected and reflected in the market price.",
-        "long_term_implications": "Assess persistence, customer exposure, competitive position, capacity, margins and management commentary using the original disclosure.",
-        "direction": "unclear",
-        "impact_score_0_100": 36,
-        "confidence_0_100": 35,
-        "facts": [
-          "Collected headline and publisher metadata; open the source for the complete disclosure.",
-          "Matched monitored exposure: TSMC"
-        ],
-        "interpretation": [
-          "Matched screening categories: corporate_transaction",
-          "Impact score is a prioritisation heuristic, not a forecast or probability.",
-          "Sentiment evidence: No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-        ],
-        "limitations": [
-          "No paid AI service is used. The system does not independently verify claims or infer financial results.",
-          "A positive or negative keyword is not proof of a positive or negative financial impact.",
-          "Publisher credibility is a coarse domain rule and does not validate the article's accuracy."
-        ]
-      },
-      "detected_at": "2026-12-28T10:52:42.702914+00:00",
-      "direction_basis": [
-        "No explicit positive or negative business-impact phrase was found in the available headline or snippet; direction remains unclear."
-      ],
-      "symbol_directions": {
-        "TSMC": "unclear"
       }
     }
   ]
